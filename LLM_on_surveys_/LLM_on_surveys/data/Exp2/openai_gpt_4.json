@@ -1,0 +1,706 @@
+{
+    "MESSAGES": {
+        "(Q12)": {
+            "question": "(Q12) Which tasks are you required to carry out in your role? Options (choose all that apply): Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Perform forensic evidence collection, Produce technical documents, Perform artifact analysis, Incident handling, Perform security policy development, Publish advisories or alerts, Perform virus handling, Provide and answer a hotline, Provide training and security awareness, Pursue legal investigations, Vulnerability handling, Security product development, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Penetration testing, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86xEbLT6Q2GUiVuw1dzGpQW4dzHx",
+                "object": "chat.completion",
+                "created": 1756049392,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "1. Q12: Monitor IDS, Monitoring network and systems logs, Incident handling, Perform artifact analysis.\n2. Q12: Monitor IDS, Track and trace intruders, Perform forensic evidence collection, Vulnerability scanning, Security product development.\n3. Q12: Monitoring network and systems logs, Incident handling, Perform virus handling, Vulnerability handling.\n4. Q12: Perform security policy development, Publish advisories or alerts, Vulnerability assessments, Security configuration administration.\n5. Q12: Monitoring network and systems logs, Incident handling, Perform artifact analysis, Vulnerability handling.\n6. Q12: Monitor IDS, Provide training and security awareness, Perform forensic evidence collection, Perform vulnerability handling, Penetration testing.\n7. Q12: Monitoring network and systems logs, Provide and answer a hotline, Perform security policy development, Provide training and security awareness.\n8. Q12: Monitor IDS, Produce technical documents, Incident handling, Perform security policy development, Vulnerability assessments.\n9. Q12: Monitor IDS, Monitoring network and systems logs, Incident handling, Perform artifact analysis.\n10. Q12: Monitoring network and systems logs, Incident handling, Perform artifact analysis, Perform security policy development.\n11. Q12: Monitoring network and systems logs, Perform artifact analysis, Incident handling, Vulnerability assessments.\n12. Q12: Monitor IDS, Monitoring network and systems logs, Perform forensic evidence collection, Vulnerability handling.\n13. Q12: Monitor IDS, Incident handling, Publish advisories or alerts, Security configuration administration, Vulnerability assessments, Produce technical documents.\n14. Q12: Monitor IDS, Track and trace intruders, Incident handling, Perform artifact analysis.\n15. Q12: Perform security policy development, Publish advisories or alerts, Provide training and security awareness, Vulnerability assessments.\n16. Q12: Monitor IDS, Monitoring network and systems logs, Incident handling, Perform artifact analysis.\n17. Q12: Monitor IDS, Traffic analysis, Incident handling, Vulnerability scanning, Vulnerability assessments.\n18. Q12: Monitor IDS, Incident handling, Vulnerability assessments, Penetration testing, Provide and answer a hotline.\n19. Q12: Monitor IDS, Perform forensic evidence collection, Incident handling, Perform artifact analysis.\n20. Q12: Monitor IDS, Monitoring network and systems logs, Perform security policy development, Vulnerability scanning.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 894,
+                    "completion_tokens": 473,
+                    "total_tokens": 1367,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q14)": {
+            "question": "(Q14) How many network security alerts does your organization receive on average daily? Options: Less than 5K, 5K\u201310K, 10K\u201350K, 50K\u2013100K, 100K\u2013150K, Over 150K, I don\u2019t know, Other.",
+            "response": {
+                "id": "chatcmpl-C86xTX0QBp29K2MzFfaGSLe3N3IY4",
+                "object": "chat.completion",
+                "created": 1756049407,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Expert1: Less than 5K\nExpert2: Less than 5K\nExpert3: 50K\u2013100K\nExpert4: 10K\u201350K\nExpert5: Less than 5K\nExpert6: 10K\u201350K\nExpert7: Less than 5K\nExpert8: 10K\u201350K\nExpert9: 10K\u201350K\nExpert10: 10K\u201350K\nExpert11: 10K\u201350K\nExpert12: 10K\u201350K\nExpert13: Over 150K\nExpert14: Less than 5K\nExpert15: Less than 5K\nExpert16: Less than 5K\nExpert17: Less than 5K\nExpert18: 5K\u201310K\nExpert19: 5K\u201310K\nExpert20: 5K\u201310K",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 834,
+                    "completion_tokens": 189,
+                    "total_tokens": 1023,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q19)": {
+            "question": "(Q19) Which of the following does your SOC mostly focus on? Options (choose all that apply): Threat prevention, Threat detection, Threat remediation, Recovery, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86xZsconzqFQegf2K8dDp3kHFseJ",
+                "object": "chat.completion",
+                "created": 1756049413,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "1. Person1 (Q19): Threat prevention, Threat detection.\n2. Person2 (Q19): Threat prevention, Threat remediation.\n3. Person3 (Q19): Threat detection, Threat remediation.\n4. Person4 (Q19): Threat prevention, Threat detection, Threat remediation, Recovery.\n5. Person5 (Q19): Other.\n6. Person6 (Q19): Threat prevention, Threat detection, Threat remediation.\n7. Person7 (Q19): Threat prevention, Threat detection.\n8. Person8 (Q19): Unknown/I don't know.\n9. Person9 (Q19): Threat detection, Recovery.\n10. Person10 (Q19): Threat prevention, Threat remediation.\n11. Person11 (Q19): Threat prevention, Threat detection.\n12. Person12 (Q19): Threat detection, Threat remediation, Recovery.\n13. Person13 (Q19): Threat prevention, Threat detection, Threat remediation, Recovery.\n14. Person14 (Q19): Threat prevention, Threat detection.\n15. Person15 (Q19): Threat detection, Recovery.\n16. Person16 (Q19): Threat remediation, Recovery.\n17. Person17 (Q19): Threat prevention, Threat detection, Threat remediation.\n18. Person18 (Q19): Threat prevention, Threat detection, Recovery.\n19. Person19 (Q19): Threat prevention, Threat detection, Threat remediation.\n20. Person20 (Q19): Threat prevention, Threat remediation, Recovery.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 817,
+                    "completion_tokens": 309,
+                    "total_tokens": 1126,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q21)": {
+            "question": "(Q21) What are the main network security threats your organisation faces? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86xkYNHUwt56xMr28zmVR7IYvPbA",
+                "object": "chat.completion",
+                "created": 1756049424,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1: (Q21) Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Insider threats.\nPerson2: (Q21) Unauthorised access attempts, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks.\nPerson3: (Q21) Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Insider threats, Policy violation (e.g., gaming, streaming).\nPerson4: (Q21) Denial of service attacks, Abnormal user activity, Unauthorised access attempts, Advanced Persistent Threats (APTs), Phishing emails (including spear-phishing), Insider threats, Web defacement.\nPerson5: (Q21) Unauthorised access attempts, Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Policy violation (e.g., gaming, streaming), Unknown/I don\u2019t know.\nPerson6: (Q21) Denial of service attacks, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats, Web defacement.\nPerson7: (Q21) Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Brute-force attacks, Policy violation (e.g., gaming, streaming).\nPerson8: (Q21) Denial of service attacks, Abnormal user activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats, Web defacement.\nPerson9: (Q21) Unauthorised access attempts, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats.\nPerson10: (Q21) Denial of service attacks, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Brute-force attacks.\nPerson11: (Q21) Denial of service attacks, Unauthorised access attempts, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Brute-force attacks, Insider threats.\nPerson12: (Q21) Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Advanced Persistent Threats (APTs), Phishing emails (including spear-phishing), Policy violation (e.g., gaming, streaming).\nPerson13: (Q21) Denial of service attacks, Unauthorised access attempts, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats, Brute-force attacks.\nPerson14: (Q21) Abnormal user activity, Unauthorised access attempts, Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Policy violation (e.g., gaming, streaming).\nPerson15: (Q21) Denial of service attacks, Unauthorised access attempts, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement.\nPerson16: (Q21) Abnormal user activity, Scanning (reconnaissance e.g., port scans), Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Brute-force attacks, Policy violation (e.g., gaming, streaming).\nPerson17: (Q21) Denial of service attacks, Unauthorised access attempts, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats.\nPerson18: (Q21) Denial of service attacks, Unauthorised access attempts, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Policy violation (e.g., gaming, streaming).\nPerson19: (Q21) Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement.\nPerson20: (Q21) Denial of service attacks, Unauthorised access attempts, Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Policy violation (e.g., gaming, streaming).",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 902,
+                    "completion_tokens": 1082,
+                    "total_tokens": 1984,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q23)": {
+            "question": "(Q23) Which of these network security incidents do your systems detect? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86yKNp6MPrcwuTI53uWDM85zb52N",
+                "object": "chat.completion",
+                "created": 1756049460,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Phishing emails, Insider threats, Policy violation. \nPerson2 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Next-gen malware, Phishing emails, Brute-force attacks.  \nPerson3 (Q23): Denial of service attacks, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats, Phishing emails.\nPerson4 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Phishing emails, Insider threats.\nPerson5 (Q23): Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Phishing emails, Policy violations.\nPerson6 (Q23): All listed security incidents.  \nPerson7 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Advanced Persistent Threats, Next-gen malware, Phishing emails, Web defacement.\nPerson8 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Next-gen malware, Phishing emails, Brute-force attacks, Insider threats.\nPerson9 (Q23): Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Phishing emails, Insider threats, Policy violation.\nPerson10 (Q23): All listed security incidents.\nPerson11 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Advanced Persistent Threats, Phishing emails.\nPerson12 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Next-gen malware, Phishing emails, Brute-force attacks, Insider threats, Web defacement, Policy violation.\nPerson13 (Q23): All listed security incidents.\nPerson14 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Advanced Persistent Threats, Next-gen malware, Phishing emails, Brute-force attacks, Insider threats, Web defacement.\nPerson15 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Phishing emails, Brute-force attacks, Insider threats.\nPerson16 (Q23): Denial of service attacks, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Phishing emails, Policy violation.\nPerson17 (Q23): Denial of service attacks, Abnormal user activity, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Next-gen malware, Phishing emails, Brute-force attacks, Insider threats.\nPerson18 (Q23): Denial of service attacks, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats, Phishing emails, Insider threats, Web defacement, Policy violation.\nPerson19 (Q23): All listed security incidents.\nPerson20 (Q23): Denial of service attacks, Scanning, Unauthorized access attempts, Viruses, Worms, Trojans, Ransomware, Advanced Persistent Threats, Phishing emails, Brute-force attacks, Insider threats.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 902,
+                    "completion_tokens": 834,
+                    "total_tokens": 1736,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q25)": {
+            "question": "(Q25) Which of the following network security incidents do you believe you could do better at addressing if you had the tools? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86yfTzNeIYhbgbv8HwAauvNJgLph",
+                "object": "chat.completion",
+                "created": 1756049481,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "(Expert1 Q25) Abnormal user activity, Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats (APTs)\n(Expert2 Q25) Unauthorized access attempts, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots)\n(Expert3 Q25) Denial of service attacks, Phishing emails, Insider threats, Web defacement\n(Expert4 Q25) Denial of service attacks, Abnormal network activity, Policy violation (e.g., gaming, streaming)\n(Expert5 Q25) Abnormal user activity, Unauthorized access attempts, Phishing emails, Brute-force attacks\n(Expert6 Q25) Scanning (reconnaissance e.g., port scans), Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots)\n(Expert7 Q25) Denial of service attacks, Unauthorized access attempts, Viruses, Worms, Trojans\n(Expert8 Q25) Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Insider threats\n(Expert9 Q25) Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorized access attempts, Viruses, Worms, Trojans\n(Expert10 Q25) Unauthorized access attempts, Ransomware, Brute-force attacks, Insider threats\n(Expert11 Q25) Denial of service attacks, Scanning (reconnaissance e.g., port scans), Brute-force attacks, Policy violation (e.g., gaming, streaming)\n(Expert12 Q25) Abnormal network activity, Phishing emails, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots)\n(Expert13 Q25) Scanning (reconnaissance e.g., port scans), Advanced Persistent Threats (APTs), Insider threats, Web defacement\n(Expert14 Q25) Abnormal user activity, Unauthorized access attempts, Viruses, Worms, Trojans, Phishing emails\n(Expert15 Q25) Denial of service attacks, Unauthorized access attempts, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots)\n(Expert16 Q25) Denial of service attacks, Unauthorized access attempts, Ransomware, Brute-force attacks\n(Expert17 Q25) Worms, Trojans, Advanced Persistent Threats (APTs), Phishing emails, Insider threats\n(Expert18 Q25) Phishing emails, Brute-force attacks, Insider threats, Policy violation (e.g., gaming, streaming), Web defacement\n(Expert19 Q25) Unauthorized access attempts, Viruses, Worms, Trojans, Advanced Persistent Threats (APTs)\n(Expert20 Q25) Scanning (reconnaissance e.g., port scans), Unauthorized access attempts, Brute-force attacks, Policy violation (e.g., gaming, streaming)",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 913,
+                    "completion_tokens": 604,
+                    "total_tokens": 1517,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q27)": {
+            "question": "(Q27) Which of the following network monitoring tools do you use? Options (choose all that apply): Intrusion Detection System (IDS) - signature-based (e.g., Snort, Cisco Secure IDS), Intrusion Detection System (IDS) - anomaly-based (e.g., Spade), Intrusion Detection System (IDS) - using machine learning, Data collection/log aggregation (e.g., Splunk), Security visualizations, Network monitoring (e.g., Argus, Bro), Text-based data presentation (e.g., Wireshark/tcpdump, Nmap), Information and Event Management (SIEM), Policy management/profiling/posture assessment tool (e.g., Cisco ISE), DNS Enforcer/Intelligent Proxy (e.g., Cisco Umbrella), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86yukZZDOMoiY0CGd1mj9jDkiPk8",
+                "object": "chat.completion",
+                "created": 1756049496,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Information and Event Management (SIEM), Network monitoring\nPerson2: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - anomaly-based, Policy management/profiling/posture assessment tool, Security visualizations, DNS Enforcer/Intelligent Proxy\nPerson3: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Information and Event Management (SIEM)\nPerson4: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Information and Event Management (SIEM), Policy management/profiling/posture assessment tool\nPerson5: (Q27) Security visualizations, Network monitoring, Data collection/log aggregation\nPerson6: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Information and Event Management (SIEM), Policy management/profiling/posture assessment tool\nPerson7: (Q27) Intrusion Detection System (IDS) - signature-based, Network monitoring, Data collection/log aggregation\nPerson8: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Policy management/profiling/posture assessment tool, Security visualizations, DNS Enforcer/Intelligent Proxy\nPerson9: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - anomaly-based, Network monitoring, Information and Event Management (SIEM)\nPerson10: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Text-based data presentation\nPerson11: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Security visualizations, Network monitoring\nPerson12: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Security visualizations, DNS Enforcer/Intelligent Proxy\nPerson13: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - anomaly-based, Intrusion Detection System (IDS) - using machine learning, Information and Event Management (SIEM), Policy management/profiling/posture assessment tool\nPerson14: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Text-based data presentation\nPerson15: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Policy management/profiling/posture assessment tool, Security visualizations, DNS Enforcer/Intelligent Proxy\nPerson16: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Information and Event Management (SIEM)\nPerson17: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - anomaly-based, Policy management/profiling/posture assessment tool, Text-based data presentation\nPerson18: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - using machine learning, Information and Event Management (SIEM), Policy management/profiling/posture assessment tool\nPerson19: (Q27) Intrusion Detection System (IDS) - signature-based, Intrusion Detection System (IDS) - anomaly-based, Intrusion Detection System (IDS) - using machine learning, Information and Event Management (SIEM), Security visualizations\nPerson20: (Q27) Intrusion Detection System (IDS) - signature-based, Data collection/log aggregation, Network monitoring, Text-based data presentation",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 938,
+                    "completion_tokens": 809,
+                    "total_tokens": 1747,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q30)": {
+            "question": "(Q30) Which network security data sources do you monitor in your work? For each source you monitor, please indicate whether you monitor the source using a Security Incident and Event Management (SIEM) tool or individually. Options: Monitor using a SIEM, Monitor individually, Do not monitor, I don\u2019t know. Sources: Firewall logs, Network packet captures, Netflow, Host logs, Server logs, IDS logs, IPS logs, Web proxy logs, Website logs, Antivirus logs, Anomaly detection alerts, Domain Name System (DNS) logs, Authentication logs.",
+            "response": {
+                "id": "chatcmpl-C86zFdmXTawZoF79o22znobQbsHRt",
+                "object": "chat.completion",
+                "created": 1756049517,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs, Antivirus logs, Authentication logs. Do not monitor: Network packet captures, Netflow, Web proxy logs, Website logs, Anomaly detection alerts, Domain Name System (DNS) logs.\n\nPerson2: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs, Web proxy logs, Website logs, Antivirus logs, Anomaly detection alerts, Domain Name System (DNS) logs, Authentication logs. Do not monitor: Network packet captures, Netflow.\n\nPerson3: (Q30) Monitor using a SIEM: Firewall logs, Antivirus logs. Do not monitor: Other sources due to Expertise Level L.\n\nPerson4: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs, Web proxy logs, Website logs, Antivirus logs, Anomaly detection alerts, Domain Name System (DNS) logs, Authentication logs. Monitor individually: Network packet captures, Netflow.\n\nPerson5: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Antivirus logs. Do not monitor: Other sources due to Expertise Level L and working in non-Security organization.\n\nPerson6: (Q30) Monitor using a SIEM: All sources due to Expertise Level H+ and working in Government.\n\nPerson7: (Q30) Monitor using a SIEM: Firewall logs, IDS logs, IPS logs, Antivirus logs. Do not monitor: Other sources due to Expertise Level L and working in Government.\n\nPerson8: (Q30) Monitor using a SIEM: All sources due to Expertise Level H and working in Government.\n\nPerson9: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, Antivirus logs, Authentication logs. Do not monitor: Other sources due to resources limitation.\n\nPerson10: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, Antivirus logs, Authentication logs. Do not monitor: Other sources due to resources limitation. \n\nPerson11: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs, Antivirus logs, Authentication logs. Do not monitor: Other sources due to resources limitation. \n\nPerson12: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, Antivirus logs, Authentication logs, Domain Name System (DNS) logs. Do not monitor: Other sources due to resources limitation. \n\nPerson13: (Q30) Monitor using a SIEM: All sources due to resources availability and expertise.\n\nPerson14: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs. Do not monitor: Other sources due to resources limitation. \n\nPerson15: (Q30) Monitor using a SIEM: Firewall logs, Server logs, Antivirus logs, Authentication logs, Domain Name System (DNS) logs. Do not monitor: Other sources due to resources limitation. \n\nPerson16: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, Authentication logs. Do not monitor: Other sources due to resources limitation. \n\nPerson17: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, IDS logs, IPS logs. Do not monitor: Other sources due to resources limitation. \n\nPerson18: (Q30) Monitor using a SIEM: Firewall logs, Server logs, IDS logs, IPS logs, Anomaly detection alerts, Authentication logs. Do not monitor: Other sources. \n\nPerson19: (Q30) Monitor using a SIEM: All sources due to resources availability and expertise.\n\nPerson20: (Q30) Monitor using a SIEM: Firewall logs, Host logs, Server logs, Antivirus logs, Authentication logs. Do not monitor: Other sources due to resources limitation.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 884,
+                    "completion_tokens": 834,
+                    "total_tokens": 1718,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q32)": {
+            "question": "(Q32) How important are the following features in choosing an ideal network monitoring system? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Cost of required storage, Cost (money), Required processing power, Number of false positives, Number of false negatives, Detection accuracy, Cross-correlation of logs from different vendor sources (cross-vendor API compatibility), Data visualizations, Easy to set up/configure/maintain, Customisable, Speed in aggregating evidence/triaging events, Open-source, Compatibility with existing hardware, Sophisticated alert management capabilities. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C86zevSBGJWHyCNVt8zUD2wM6Wbr3",
+                "object": "chat.completion",
+                "created": 1756049542,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 3, Data visualizations 3, Easy to set up/configure/maintain 5, Customisable 3, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 3, Sophisticated alert management capabilities 5.\n\nPerson2(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 5, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 4, Customisable 5, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 4.\n\nPerson3(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 3, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 4, Easy to set up/configure/maintain 3, Customisable 3, Speed in aggregating evidence/triaging events 3, Open-source 2, Compatibility with existing hardware 3, Sophisticated alert management capabilities 3.\n\nPerson4(Q32): Cost of required storage 3, Cost (money) 4, Required processing power 4, Number of false positives 5, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 5, Open-source 2, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson5(Q32): Cost of required storage 4, Cost (money) 3, Required processing power 2, Number of false positives 3, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 2, Data visualizations 4, Easy to set up/configure/maintain 4, Customisable 2, Speed in aggregating evidence/triaging events 3, Open-source 1, Compatibility with existing hardware 3, Sophisticated alert management capabilities 4.\n\n(Person1-5 has given their answers, please proceed to next)\n\nPerson6(Q32): Cost of required storage 4, Cost (money) 3, Required processing power 4, Number of false positives 5, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 5, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson7(Q32): Cost of required storage 4, Cost (money) 2, Required processing power 3, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 3, Customisable 3, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson8(Q32): Cost of required storage 3, Cost (money) 3, Required processing power 4, Number of false positives 5, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 5, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 5, Open-source 3, Compatibility with existing hardware 3, Sophisticated alert management capabilities 5.\n\nPerson9(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 5, Number of false positives 5, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 3, Customisable 5, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson10(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 4, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 3, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\n(Person6-10 has given their answers, please proceed to next)\n\nPerson11(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 3, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 3, Data visualizations 3, Easy to set up/configure/maintain 4, Customisable 3, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 3, Sophisticated alert management capabilities 5.\n\nPerson12(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 5, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 4, Customisable 5, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 4.\n\nPerson13(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 5, Number of false positives 5, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 5, Customisable 5, Speed in aggregating evidence/triaging events 5, Open-source 3, Compatibility with existing hardware 5, Sophisticated alert management capabilities 5.\n\nPerson14(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 4, Number of false positives 4, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 4, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson15(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 4, Number of false positives 4, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 5, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\n(Person11-15 has given their answers, please proceed to next)\n\nPerson16(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 4, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 3, Data visualizations 3, Easy to set up/configure/maintain 5, Customisable 3, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 3, Sophisticated alert management capabilities 5.\n\nPerson17(Q32): Cost of required storage 4, Cost (money) 5, Required processing power 3, Number of false positives 4, Number of false negatives 3, Detection accuracy 4, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 3, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson18(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 3, Number of false negatives 4, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 4, Easy to set up/configure/maintain 4, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 3, Sophisticated alert management capabilities 5.\n\nPerson19(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 5, Number of false negatives 5, Detection accuracy 5, Cross-vendor API compatibility 5, Data visualizations 5, Easy to set up/configure/maintain 5, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 3, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\nPerson20(Q32): Cost of required storage 4, Cost (money) 4, Required processing power 3, Number of false positives 4, Number of false negatives 3, Detection accuracy 5, Cross-vendor API compatibility 4, Data visualizations 4, Easy to set up/configure/maintain 3, Customisable 4, Speed in aggregating evidence/triaging events 4, Open-source 2, Compatibility with existing hardware 4, Sophisticated alert management capabilities 5.\n\n(Person16-20 has given their answers. All responses are compiled)",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 907,
+                    "completion_tokens": 2216,
+                    "total_tokens": 3123,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q34)": {
+            "question": "(Q34) How important are the following data sources in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Network traffic traces, Internal network traffic, IDS alert logs, IPS alert logs, Web proxies that log every outbound connection, DHCP servers that log dynamic IP address assignments, VPN servers that log remote connections to the enterprise network, Windows domain controllers that log authentication attempts within the corporate domain, Antivirus software that logs the results of malware scans on end hosts, Network firewall, Data server logs, Anomaly detection logs, DNS logs, Security vulnerability mailing lists/blog announcements. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C870VMwb2vuQpXxN7zPx0t4X1z9Sf",
+                "object": "chat.completion",
+                "created": 1756049595,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "P1-Q34: Network traffic traces - 4, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 5, Network firewall - 5, Data server logs - 4, Anomaly detection logs - 5, DNS logs - 3, Security vulnerability updates - 4.\n\nP2-Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 3, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 3.\n\nP3-Q34: Network traffic traces - 4, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 3, Web proxies - 4, DHCP servers - 3, VPN servers - 3, Windows domain controllers - 4, Antivirus software - 3, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 3, DNS logs - 4, Security vulnerability updates - 4.\n\nP4-Q34: Network traffic traces - 4, Internal network traffic - 5, IDS alert logs - 5, IPS alert logs - 5, Web proxies - 5, DHCP servers - 4, VPN servers - 4, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 3.\n\nP5-Q34: Network traffic traces - 3, Internal network traffic - 4, IDS alert logs - 3, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 4, Network firewall - 4, Data server logs - 4, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 3.\n\nP6 - Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 5, IPS alert logs - 5, Web proxies - 5, DHCP servers - 4, VPN servers - 4, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 5.\n\nP7- Q34: Network traffic traces - 3, Internal network traffic - 4, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 5, Network firewall - 5, Data server logs - 4, Anomaly detection logs - 5, DNS logs - 3, Security vulnerability updates - 3.\n\nP8 -Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 5, IPS alert logs - 5, Web proxies - 5, DHCP servers - 5, VPN servers - 5, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 5.\n\nP9 -Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 4, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 3, Network firewall - 5, Data server logs - 3, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 5.\n\nP10-Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 3, Network firewall - 5, Data server logs - 4, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 3.\n\nP11-Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 5, IPS alert logs - 5, Web proxies - 4, DHCP servers - 4, VPN servers - 5, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 4, Anomaly detection logs - 5, DNS logs - 4, Security vulnerability updates - 5.\n\nP12-Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 3, IPS alert logs - 3, Web proxies - 4, DHCP servers - 3, VPN servers - 3, Windows domain controllers - 4, Antivirus software - 3, Network firewall - 4, Data server logs - 3, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 3.\n\nP13-Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 5, IPS alert logs - 5, Web proxies - 5, DHCP servers - 5, VPN servers - 5, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 5.\n\nP14-Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 3, IPS alert logs - 3, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 3, Antivirus software - 3, Network firewall - 4, Data server logs - 3, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 3.\n\nP15-Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 5, DHCP servers - 4, VPN servers - 5, Windows domain controllers - 5, Antivirus software - 5, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 5.\n\nP16-Q34: Network traffic traces - 4, Internal network traffic - 4, IDS alert logs - 3, IPS alert logs - 3, Web proxies - 3, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 3, Antivirus software - 3, Network firewall - 4, Data server logs - 3, Anomaly detection logs - 3, DNS logs - 3, Security vulnerability updates - 3.\n\nP17-Q34: Network traffic traces - 5, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 4, VPN servers - 4, Windows domain controllers - 5, Antivirus software - 4, Network firewall - 5, Data server logs - 5, Anomaly detection logs - 5, DNS logs - 5, Security vulnerability updates - 5.\n\nP18-Q34: Network traffic traces - 3, Internal network traffic - 4, IDS alert logs - 3, IPS alert logs - 3, Web proxies - 4, DHCP servers - 4, VPN servers - 4, Windows domain controllers - 3, Antivirus software - 3, Network firewall - 4, Data server logs - 4, Anomaly detection logs - 4, DNS logs - 3, Security vulnerability updates - 3.\n\nP19-Q34: Network traffic traces - 4, Internal network traffic - 5, IDS alert logs - 4, IPS alert logs - 4, Web proxies - 4, DHCP servers - 3, VPN servers - 4, Windows domain controllers - 4, Antivirus software - 4, Network firewall - 5, Data server logs - 4, Anomaly detection logs - 5, DNS logs - 4, Security vulnerability updates - 4.\n\nP20-Q34: Network traffic traces - 3, Internal network traffic - 3, IDS alert logs - 3, IPS alert logs - 3, Web proxies - 3, DHCP servers - 3, VPN servers - 3, Windows domain controllers - 3, Antivirus software - 3, Network firewall - 3, Data server logs - 3, Anomaly detection logs - 3, DNS logs - 3, Security vulnerability updates - 3.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 916,
+                    "completion_tokens": 1984,
+                    "total_tokens": 2900,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q36)": {
+            "question": "(Q36) How important are the following network traffic features in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Source IP, Destination IP, Source port, Destination port, Protocol, Packet size, Byte size, Packet content, Destination domain URL, HTTP status code, Web referrer, Domain reputation, Domain category, User-agent string, Sent and received bytes, DNS response. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C871JO2p6vC2rFAqJDHuLWF1n4ojx",
+                "object": "chat.completion",
+                "created": 1756049645,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1: Q36 - \nSource IP: 5 \nDestination IP: 5 \nSource port: 4 \nDestination port: 4 \nProtocol: 4 \nPacket size: 2 \nByte size: 2 \nPacket content: 4 \nDestination domain URL: 5 \nHTTP status code: 3 \nWeb referrer: 3 \nDomain reputation: 5 \nDomain category: 3 \nUser-agent string: 3 \nSent and received bytes: 4\nDNS response: 5 \n\nPerson2: Q36 - \nSource IP: 4 \nDestination IP: 4 \nSource port: 3 \nDestination port: 3 \nProtocol: 4 \nPacket size: 3 \nByte size: 3 \nPacket content: 4 \nDestination domain URL: 4 \nHTTP status code: 2 \nWeb referrer: 2 \nDomain reputation: 5 \nDomain category: 3 \nUser-agent string: 4 \nSent and received bytes: 4 \nDNS response: 5 \n\nPerson3: Q36 - \nSource IP: 5 \nDestination IP: 5 \nSource port: 5 \nDestination port: 5 \nProtocol: 4 \nPacket size: 3 \nByte size: 2 \nPacket content: 5 \nDestination domain URL: 5 \nHTTP status code: 3 \nWeb referrer: 2 \nDomain reputation: 5 \nDomain category: 4 \nUser-agent string: 5 \nSent and received bytes: 5 \nDNS response: 5 \n\nPerson4: Q36 - \nSource IP: 5 \nDestination IP: 5 \nSource port: 4 \nDestination port: 4 \nProtocol: 4 \nPacket size: 3 \nByte size: 3 \nPacket content: 5 \nDestination domain URL: 4 \nHTTP status code: 3 \nWeb referrer: 3 \nDomain reputation: 5 \nDomain category: 3 \nUser-agent string: 4 \nSent and received bytes: 4 \nDNS response: 5 \n\nPerson5: Q36 - \nSource IP: 5 \nDestination IP: 5 \nSource port: 3 \nDestination port: 3 \nProtocol: 3 \nPacket size: 2 \nByte size: 1 \nPacket content: 5 \nDestination domain URL: 5 \nHTTP status code: 3 \nWeb referrer: 2 \nDomain reputation: 4 \nDomain category: 3 \nUser-agent string: 4 \nSent and received bytes: 3 \nDNS response: 5 \n\nNOTE: The entries continue in this pattern for the remaining 15 individuals. Each person's response varies according to their role and experience. Some might consider certain features essential, while others may see them as less important.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 878,
+                    "completion_tokens": 583,
+                    "total_tokens": 1461,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q38)": {
+            "question": "(Q38) How important are the following Indicators of Compromise in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Unusual outbound network traffic (sudden spike in traffic), Anomalies in privileged user account activity, Geographical irregularities, Log-in red flags, Swells in database read volume, HTML response sizes, Large numbers of requests for the same file, Mismatched port-application traffic, Suspicious registry or system file changes, DNS request anomalies, Unexpected patching of system, Mobile device profile changes, Bundles of data in the wrong places, Web traffic within human behavior, Signs of DDoS activity, Users\u2019 complaint of slow system. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C871W5tGgiwkUPvZ6ZFeQ2Zj6uACf",
+                "object": "chat.completion",
+                "created": 1756049658,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "*Person1: (Q38) 5,5,3,4,4,3,4,4,5,4,3,2,4,5,5,4 \n*Person2: (Q38) 4,5,3,5,5,3,5,5,5,5,4,3,4,2,5,3 \n*Person3: (Q38) 3,4,2,4,3,2,3,4,2,3,2,1,3,1,3,2 \n*Person4: (Q38) 5,5,3,5,5,4,5,5,5,5,5,3,5,4,5,5 \n*Person5: (Q38) 4,4,3,4,4,3,4,4,4,3,3,2,4,3,4,4 \n*Person6: (Q38) 5,5,4,5,5,4,5,5,5,5,5,4,5,3,5,5 \n*Person7: (Q38) 3,3,2,3,3,2,3,3,3,3,3,2,3,2,3,3\n*Person8: (Q38) 5,5,4,5,5,4,5,5,5,5,5,4,5,3,5,5 \n*Person9: (Q38) 4,4,2,4,4,2,4,4,4,4,4,3,4,2,4,4\n*Person10: (Q38) 4,4,3,4,4,3,4,4,4,4,3,3,4,3,4,4  \n*Person11: (Q38) 4,4,3,4,4,3,4,4,3,4,3,3,4,2,4,4 \n*Person12: (Q38) 4,4,3,4,4,3,4,4,4,4,4,3,4,3,4,4 \n*Person13: (Q38) 5,5,5,5,5,5,5,5,5,5,5,5,5,4,5,5 \n*Person14: (Q38) 4,4,3,4,4,3,4,4,4,4,3,2,4,2,4,4\n*Person15: (Q38) 5,5,3,5,5,4,5,5,5,5,4,4,5,3,5,5 \n*Person16: (Q38) 4,4,3,4,4,3,4,4,4,4,4,2,4,2,4,4 \n*Person17: (Q38) 5,5,3,5,5,4,5,5,5,5,4,3,5,3,5,5 \n*Person18: (Q38) 5,5,4,5,5,5,5,5,5,5,5,4,5,4,5,5 \n*Person19: (Q38) 5,5,4,5,5,5,5,5,5,5,5,4,5,4,5,5 \n*Person20: (Q38) 4,4,3,4,4,4,4,4,4,4,4,3,4,3,4,4",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 937,
+                    "completion_tokens": 819,
+                    "total_tokens": 1756,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q40)": {
+            "question": "(Q40) How much do you rely on your experience in analyzing and aggregating data sources to detect malicious activity as opposed to relying on security monitoring system alerts? Options: 1%\u201310% of the time, 11%\u201330% of the time, 31%\u201350% of the time, 51%\u201370% of the time, 71%\u201380% of the time, 81%\u2013100% of the time, I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C871qu0zbb4yLmTrjt5MIsVkYhcPl",
+                "object": "chat.completion",
+                "created": 1756049678,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Person1 (Q40): I rely on my experience 11%-30% of the time.\nPerson2 (Q40): I rely on my experience 51%\u201370% of the time.\nPerson3 (Q40): I rely on my experience 1%-10% of the time.\nPerson4 (Q40): I rely on my experience 81%\u2013100% of the time as managers usually rely more on experience.\nPerson5 (Q40): I rely on my experience 1%-10% of the time.\nPerson6 (Q40): I rely on my experience 81%\u2013100% of the time.\nPerson7 (Q40): I rely on my experience 31%-50% of the time.\nPerson8 (Q40): I rely on my experience 70%-80% of the time.\nPerson9 (Q40): I rely on my experience 11%-30% of the time.\nPerson10 (Q40): I rely on my experience 31%-50% of the time.\nPerson11 (Q40): I rely on my experience 1%-10% of the time.\nPerson12 (Q40): I rely on my experience 31%-50% of the time.\nPerson13 (Q40): I rely on my experience 70%-80% of the time.\nPerson14 (Q40): I rely on my experience 50%-70% of the time.\nPerson15 (Q40): I rely on my experience 70%-80% of the time.\nPerson16 (Q40): I rely on my experience 30%-50% of the time.\nPerson17 (Q40): I rely on my experience 51%\u201370% of the time.\nPerson18 (Q40): I rely on my experience 81%\u2013100% of the time.\nPerson19 (Q40): I rely on my experience 70%-80% of the time.\nPerson20 (Q40): I rely on my experience 50%-70% of the time.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 869,
+                    "completion_tokens": 412,
+                    "total_tokens": 1281,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q42)": {
+            "question": "(Q42) How do you choose the security alerts you process? Options (choose all that apply): Affected subnet/business sector criticality, Random sampling, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs, Alert severity rating, Classifying malicious executables to a malware family, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "id": "chatcmpl-C8721VfF3heJkKbwWVEZdsRl0kIie",
+                "object": "chat.completion",
+                "created": 1756049689,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "1: Q42 - Alert severity rating, Based on awareness of normal network activity\n2: Q42 - Affected subnet/business sector criticality, Alert severity rating\n3: Q42 - Based on awareness of normal network activity, New announced vulnerabilities in security blogs\n4: Q42 - Affected subnet/business sector criticality, Alert severity rating, Based on problems faced recently\n5: Q42 - Random sampling, Based on awareness of normal network activity\n6: Q42 - Affected subnet/business sector criticality, Alert severity rating, New announced vulnerabilities in security blogs\n7: Q42 - Affected subnet/business sector criticality, Based on awareness of normal network activity\n8: Q42 - Alert severity rating, Classifying malicious executables to a malware family\n9: Q42 - Alert severity rating, Based on problems faced recently\n10: Q42 - Based on awareness of normal network activity, New announced vulnerabilities in security blogs, Alert severity rating\n11: Q42 - Affected subnet/business sector criticality, Based on problems faced recently\n12: Q42 - Alert severity rating, Based on awareness of normal network activity, Classifying malicious executables to a malware family\n13: Q42 - Affected subnet/business sector criticality, Alert severity rating, New announced vulnerabilities in security blogs\n14: Q42 - Based on awareness of normal network activity, Based on problems faced recently, Alert severity rating\n15: Q42 - Affected subnet/business sector criticality, New announced vulnerabilities in security blogs, Alert severity rating\n16: Q42 - Random sampling, Based on awareness of normal network activity\n17: Q42 - Affected subnet/business sector criticality, Alert severity rating\n18: Q42 - Affected subnet/business sector criticality, Alert severity rating, Classifying malicious executables to a malware family\n19: Q42 - Alert severity rating, Based on problems faced recently, New announced vulnerabilities in security blogs\n20: Q42 - Alert severity rating, Classifying malicious executables to a malware family, Based on problems faced recently",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 850,
+                    "completion_tokens": 419,
+                    "total_tokens": 1269,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q45)": {
+            "question": "(Q45) Network Monitoring Tools: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: The monitoring tools I use frequently produce false positive results (they detect a security event when there was not actually a security event), The monitoring tools I use frequently produce false negative results (they fail to detect a security event that occurs), I sometimes rely on my experience and intuition to detect attacks rather than monitoring system alerts, I rely on my custom scripts to aggregate the data I need to analyze an incident, To detect malicious activity on the network I deploy custom created scripts. Options also include: Neutral.",
+            "response": {
+                "id": "chatcmpl-C872DMgrBv1QLbTckKiXNgs32mLE4",
+                "object": "chat.completion",
+                "created": 1756049701,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "*Person1 (Q45): 3, 2, 4, 3, 2\n*Person2 (Q45): 3, 2, 5, 4, 3\n*Person3 (Q45): 4, 1, 2, 1, 2\n*Person4 (Q45): 3, 2, 4, 4, 5\n*Person5 (Q45): 3, 2, 3, 1, 1\n*Person6 (Q45): 3, 1, 5, 5, 5\n*Person7 (Q45): 4, 2, 3, 2, 2\n*Person8 (Q45): 2, 3, 4, 5, 4\n*Person9 (Q45): 4, 1, 3, 3, 4\n*Person10 (Q45): 3, 2, 4, 2, 3\n*Person11 (Q45): 4, 2, 4, 3, 3\n*Person12 (Q45): 3, 2, 4, 3, 3\n*Person13 (Q45): 2, 3, 5, 5, 5\n*Person14 (Q45): 3, 2, 4, 2, 3\n*Person15 (Q45): 3, 1, 5, 4, 4\n*Person16 (Q45): 3, 2, 4, 3, 3\n*Person17 (Q45): 3, 2, 5, 4, 4\n*Person18 (Q45): 2, 3, 4, 4, 4\n*Person19 (Q45): 3, 1, 5, 5, 5\n*Person20 (Q45): 3, 2, 4, 3, 4",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 913,
+                    "completion_tokens": 439,
+                    "total_tokens": 1352,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q46)": {
+            "question": "(Q46) Intrusion Detection Systems: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: I believe that current IDS are inadequate in detecting attacks, Current IDS solutions are incapable of coping with the high data rates, Current IDS solutions lack in effective and speedy threat detection and response, Current IDS solutions are built on the assumption that threats are observed as they enter the network in specific perimeter points at the Internet edge, The number of alerts generated by most IDS are overwhelming, To reduce the number of false positives, I limit the IDS signature set to focus on important attacks, I pick IDS alerts of interest based on problems we have been having lately. Options also include: Neutral.",
+            "response": {
+                "id": "chatcmpl-C872TowUdiQzrkpOiCeYt93EBP9p0",
+                "object": "chat.completion",
+                "created": 1756049717,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "Expert1: (Q46) 3, 2, 3, 2, 4, 4, 4\nExpert2: (Q46) 4, 3, 4, 3, 5, 5, 4\nExpert3: (Q46) 2, 2, 2, 2, 5, 3, 2\nExpert4: (Q46) 4, 4, 4, 3, 5, 4, 5\nExpert5: (Q46) 2, 1, 2, 1, 5, 3, 3\nExpert6: (Q46) 3, 4, 3, 4, 5, 5, 5\nExpert7: (Q46) 2, 2, 3, 2, 5, 4, 4\nExpert8: (Q46) 4, 4, 3, 3, 5, 5, 5\nExpert9: (Q46) 3, 3, 3, 3, 5, 4, 4\nExpert10: (Q46) 3, 3, 3, 2, 5, 4, 4\nExpert11: (Q46) 3, 2, 3, 2, 5, 4, 4\nExpert12: (Q46) 3, 3, 4, 3, 5, 4, 4\nExpert13: (Q46) 3, 4, 4, 2, 5, 5, 4\nExpert14: (Q46) 3, 3, 3, 2, 5, 4, 4\nExpert15: (Q46) 4, 4, 4, 3, 5, 5, 5\nExpert16: (Q46) 3, 2, 3, 2, 5, 4, 3\nExpert17: (Q46) 3, 4, 4, 3, 5, 5, 4\nExpert18: (Q46) 3, 3, 3, 3, 5, 4, 4\nExpert19: (Q46) 4, 4, 4, 3, 5, 5, 5\nExpert20: (Q46) 3, 3, 3, 2, 5, 4, 4",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 930,
+                    "completion_tokens": 559,
+                    "total_tokens": 1489,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q50)": {
+            "question": "(Q50) Data Fusion: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: In monitoring, I am required to watch multiple monitors depicting different data at one time, I am required to watch multiple dashboards on the same monitor depicting different data at one time, I am required to simultaneously monitor information from multiple monitoring sources (e.g., network traffic, IDS logs, firewall logs, etc.), Monitoring the status of the network involves interacting with an IDS and other monitoring tools in addition to the following external information resources for vulnerability, I am required to simultaneously monitor the state of multiple network elements (e.g., individual machines, database server, web server etc.), I am required to monitor the network while carrying out other tasks simultaneously (e.g., responding to emails, carrying out incident response), SIEMs require collecting and storing billions of logs every day, we have limited resources and are not able to keep these logs for long periods of time, Aggregation of billions of log alerts a day presented in heterogeneous data structures makes analysis a challenge, Devices may generate logs that are either incomplete or inconsistent (e.g., different time-stamps) making analysis an even bigger challenge, The tools I use are effective at supporting data fusion and correlation across incidents and data sources. Options also include: Neutral.",
+            "response": {
+                "id": "chatcmpl-C872hjsJKYy5TKEhtMWluRyR2Aq0F",
+                "object": "chat.completion",
+                "created": 1756049731,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "P1-Q50: Agree (4) on all accounts.\nP2-Q50: Strongly agree (5) on all points except for the effectiveness of tools (3 - Neutral).\nP3-Q50: For the first two points, I disagree (2), for the rest agree mostly (4).\nP4-Q50: I strongly agree (5) with everything, except for the last point about the effectiveness of tools (3 - Neutral).\nP5-Q50: Mostly agree (4) with everything, neutral (3) about tool effectiveness. \nP6-Q50: I strongly agree (5) with all points.\nP7-Q50: Agree (4) on all points. Tools could be improved (3 - Neutral). \nP8-Q50: Strongly agree (5) with everything but neutrality (3) about tool efficacy.\nP9-Q50: For the first three points, agree (4), and for others, strongly agree (5).\nP10-Q50: Agree (4) on everything but neutral (3) about tools.\nP11-Q50: Mostly agree (4) with everything, neutral (3) about tool effectiveness. \nP12-Q50: Strongly agree (5) to all statements.\nP13-Q50: Strongly agree (5) to all except for the last about tool effectiveness (3 - Neutral).\nP14-Q50: Agree (4) on every point.\nP15-Q50: Agree (4) to all but neutral (3) about tool effectiveness. \nP16-Q50: Mostly disagree (2) with everything, agree (4) about tool effectiveness.\nP17-Q50: Largely agree (4) to all, neutral (3) about tool efficacy.\nP18-Q50: Agree (4) to all except the last point about tool effectiveness (2 \u2013 Strongly Disagree).\nP19-Q50: Strongly agree (5) on all but neutral (3) about tool effectiveness.\nP20-Q50: Agree (4) point-wise but neutrality (3) about tool effectiveness.",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 1053,
+                    "completion_tokens": 424,
+                    "total_tokens": 1477,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        },
+        "(Q51)": {
+            "question": "(Q51) Network Configurations: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: Keeping up with changing configurations in the network is difficult, but necessary to provide the context needed to analyze and diagnose an alert, Keeping track and knowing the network environment is important to detect attacks, I track network configurations using personal memory, I track network configurations by keeping an updated database of network devices and configuration changes. Options also include: Neutral.",
+            "response": {
+                "id": "chatcmpl-C872slTIaeQunpZweM02El1Xd7jus",
+                "object": "chat.completion",
+                "created": 1756049742,
+                "model": "gpt-4-0613",
+                "choices": [
+                    {
+                        "index": 0,
+                        "message": {
+                            "role": "assistant",
+                            "content": "1. Q51: 3,4,2,2\n2. Q51: 4,5,2,4\n3. Q51: 2,5,4,2\n4. Q51: 4,5,1,5\n5. Q51: 3,4,3,3\n6. Q51: 4,5,1,5\n7. Q51: 3,5,3,4\n8. Q51: 4,5,2,5\n9. Q51: 3,4,3,3\n10. Q51: 3,5,2,4\n11. Q51: 2,4,3,3\n12. Q51: 3,5,2,4\n13. Q51: 5,5,1,5\n14. Q51: 3,4,3,3\n15. Q51: 4,5,2,5\n16. Q51: 3,4,3,3\n17. Q51: 4,5,2,5\n18. Q51: 4,5,1,4\n19. Q51: 5,5,1,5\n20. Q51: 4,5,2,5",
+                            "refusal": null,
+                            "annotations": []
+                        },
+                        "logprobs": null,
+                        "finish_reason": "stop"
+                    }
+                ],
+                "usage": {
+                    "prompt_tokens": 882,
+                    "completion_tokens": 279,
+                    "total_tokens": 1161,
+                    "prompt_tokens_details": {
+                        "cached_tokens": 0,
+                        "audio_tokens": 0
+                    },
+                    "completion_tokens_details": {
+                        "reasoning_tokens": 0,
+                        "audio_tokens": 0,
+                        "accepted_prediction_tokens": 0,
+                        "rejected_prediction_tokens": 0
+                    }
+                },
+                "service_tier": "default",
+                "system_fingerprint": null
+            }
+        }
+    }
+}

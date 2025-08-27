@@ -1,0 +1,11 @@
+seed: 1337
+models: ["openai_gpt4"]
+prompts:
+  system: prompts/exp1/system_persona.txt
+  user: prompts/exp1/user_questionnaire.txt
+paths:
+  llm_out: data/llm/exp1
+  outputs: outputs/exp1
+runs:
+  n_personas: 6
+  n_repeats: 3

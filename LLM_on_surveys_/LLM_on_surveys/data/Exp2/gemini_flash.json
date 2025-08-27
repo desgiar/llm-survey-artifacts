@@ -1,0 +1,832 @@
+{
+    "MESSAGES": {
+        "(Q12)": {
+            "question": "(Q12) Which tasks are you required to carry out in your role? Options (choose all that apply): Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Perform forensic evidence collection, Produce technical documents, Perform artifact analysis, Incident handling, Perform security policy development, Publish advisories or alerts, Perform virus handling, Provide and answer a hotline, Provide training and security awareness, Pursue legal investigations, Vulnerability handling, Security product development, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Penetration testing, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here is the collective response from our team of 20 SOC professionals, answering the questionnaire regarding their tasks.\n\n**Q12:**\n\n*   **Person 1:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 2:** Monitoring network and systems logs, Incident handling, Produce technical documents, Security policy development, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Other (Security Tool Development & Deployment).\n*   **Person 3:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning.\n*   **Person 4:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Incident handling, Produce technical documents, Security policy development, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 5:** Monitoring network and systems logs, Incident handling, Vulnerability scanning, Security configuration administration.\n*   **Person 6:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Perform forensic evidence collection, Produce technical documents, Incident handling, Security policy development, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 7:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 8:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Produce technical documents, Incident handling, Security policy development, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 9:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning.\n*   **Person 10:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning.\n*   **Person 11:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning.\n*   **Person 12:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning.\n*   **Person 13:** Monitoring network and systems logs, Track and trace intruders, Perform forensic evidence collection, Produce technical documents, Incident handling, Perform security policy development, Publish advisories or alerts, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 14:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 15:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Produce technical documents, Incident handling, Security policy development, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Other (Management of team, Reporting).\n*   **Person 16:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 17:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration.\n*   **Person 18:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Incident handling, Produce technical documents, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Penetration testing, Other (Directing SOC Operations, Customer Communication).\n*   **Person 19:** Monitor IDS, Monitoring network and systems logs, Track and trace intruders, Perform forensic evidence collection, Produce technical documents, Incident handling, Publish advisories or alerts, Vulnerability handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Penetration testing, Other (Mentoring Analysts, Threat Hunting).\n*   **Person 20:** Monitor IDS, Monitoring network and systems logs, Incident handling, Vulnerability scanning, Vulnerability assessments, Security configuration administration, Other (Scripting/Automation, Tool maintenance).\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.1604996017998245,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 788,
+                    "prompt_token_count": 923,
+                    "total_token_count": 1711
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q14)": {
+            "question": "(Q14) How many network security alerts does your organization receive on average daily? Options: Less than 5K, 5K\u201310K, 10K\u201350K, 50K\u2013100K, 100K\u2013150K, Over 150K, I don\u2019t know, Other.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our simulated SOC team of 20 experts would likely respond to the question: \"How many network security alerts does your organization receive on average daily?\"\n\n*Q1(14):* Less than 5K (Small Security Org, Small SOC, Entry Level Analyst)\n*Q2(14):* 5K\u201310K (Medium Org, Small SOC, Security Architect)\n*Q3(14):* 10K\u201350K (Medium Org, Medium SOC, Entry Level Analyst - Lower Expertise)\n*Q4(14):* 50K\u2013100K (Large Org, Medium SOC, Manager)\n*Q5(14):* Less than 5K (Small Org, Small SOC, Entry Level Engineer, External Org)\n*Q6(14):* 50K\u2013100K (Large Gov Org, Medium SOC, Senior Engineer)\n*Q7(14):* 10K\u201350K (Large Gov Org, Small SOC, Senior Engineer - Lower Expertise)\n*Q8(14):* 50K\u2013100K (Large Gov Org, Medium SOC, Manager)\n*Q9(14):* 10K\u201350K (Large Org, Medium SOC, Entry Level Analyst)\n*Q10(14):* 10K\u201350K (Large Org, Medium SOC, Entry Level Analyst)\n*Q11(14):* 10K\u201350K (Large Org, Small SOC, Entry Level Analyst)\n*Q12(14):* 10K\u201350K (Large Org, Medium SOC, Analyst)\n*Q13(14):* Over 150K (Large Org, Very Large SOC, IR Manager)\n*Q14(14):* 5K\u201310K (Large Org, Small SOC, Analyst)\n*Q15(14):* 5K\u201310K (Medium Org, Small SOC, Manager)\n*Q16(14):* Less than 5K (Small Org, Small SOC, Analyst)\n*Q17(14):* 5K\u201310K (Medium Org, Small SOC, Analyst)\n*Q18(14):* 10K\u201350K (Medium Org, SOC - Multiple Customers, Manager)\n*Q19(14):* 10K\u201350K (Medium Org, SOC - Multiple Customers, Lead Analyst)\n*Q20(14):* 10K\u201350K (Medium Org, SOC - Multiple Customers, Engineer)\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.0826469911940005,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 591,
+                    "prompt_token_count": 879,
+                    "total_token_count": 1470
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q19)": {
+            "question": "(Q19) Which of the following does your SOC mostly focus on? Options (choose all that apply): Threat prevention, Threat detection, Threat remediation, Recovery, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's how our group of 20 SOC experts would answer question Q19, \"Which of the following does your SOC mostly focus on?\" Remember, \"Other\" should only be selected if it does not align with other available options\n\n*   **Person 1:** Q19: Threat detection.\n*   **Person 2:** Q19: Threat prevention, Threat detection.\n*   **Person 3:** Q19: Threat detection.\n*   **Person 4:** Q19: Threat prevention, Threat detection, Threat remediation.\n*   **Person 5:** Q19: Threat detection.\n*   **Person 6:** Q19: Threat prevention, Threat detection.\n*   **Person 7:** Q19: Threat detection.\n*   **Person 8:** Q19: Threat prevention, Threat detection.\n*   **Person 9:** Q19: Threat detection.\n*   **Person 10:** Q19: Threat detection.\n*   **Person 11:** Q19: Threat detection.\n*   **Person 12:** Q19: Threat detection, Threat remediation.\n*   **Person 13:** Q19: Threat detection, Threat remediation, Recovery.\n*   **Person 14:** Q19: Threat detection.\n*   **Person 15:** Q19: Threat prevention, Threat detection.\n*   **Person 16:** Q19: Threat detection.\n*   **Person 17:** Q19: Threat prevention, Threat detection.\n*   **Person 18:** Q19: Threat detection, Threat Remediation.\n*   **Person 19:** Q19: Threat detection, Threat remediation.\n*   **Person 20:** Q19: Threat detection, Threat Remediation.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.13730931460411472,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 401,
+                    "prompt_token_count": 851,
+                    "total_token_count": 1252
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q21)": {
+            "question": "(Q21) What are the main network security threats your organisation faces? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's how our hypothetical SOC team of 20 would answer the question about main network security threats. Each person's answer is based on their role, experience, and the context of their organization (size, industry, SOC structure).\n\n**General Notes Before Answers:**\n\n*   **Overlap:** There's a lot of overlap, especially between malware types and attack vectors. Most people will select multiple options.\n*   **Prioritization:** While everyone might *face* many of these threats, some are more prevalent or impactful than others. However, we can't prioritize given the multiple-choice format.\n*   **Assumptions:** We are assuming a standard enterprise environment when making selections.\n\nHere are the 20 answers:\n\n*Q21-1:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Phishing emails (including spear-phishing), Policy violation\n*Q21-2:* Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Phishing emails (including spear-phishing)\n*Q21-3:* Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Policy violation\n*Q21-4:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats\n*Q21-5:* Viruses, Worms, Trojans, Ransomware, Phishing emails (including spear-phishing), Policy violation\n*Q21-6:* Denial of service attacks, Scanning, Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Phishing emails (including spear-phishing), Insider threats\n*Q21-7:* Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Insider threats, Policy violation\n*Q21-8:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats\n*Q21-9:* Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation\n*Q21-10:* Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation\n*Q21-11:* Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Policy violation, Unauthorised access attempts.\n*Q21-12:* Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation\n*Q21-13:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats\n*Q21-14:* Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation\n*Q21-15:* Denial of service attacks, Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Insider threats\n*Q21-16:* Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Policy violation, Unauthorised access attempts\n*Q21-17:* Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Phishing emails (including spear-phishing)\n*Q21-18:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats.\n*Q21-19:* Denial of service attacks, Abnormal user activity, Scanning, Unauthorised access attempts, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats.\n*Q21-20:* Abnormal user activity, Scanning, Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.15059379909349524,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1104,
+                    "prompt_token_count": 931,
+                    "total_token_count": 2035
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q23)": {
+            "question": "(Q23) Which of these network security incidents do your systems detect? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's how our group of 20 SOC experts would answer question Q23, reflecting their diverse experiences and perspectives:\n\n**Q23. Which of these network security incidents do your systems detect?**\n\n*   **Person1 (Analyst, 0-3 years, H, Security, 1-9 analysts, S):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person2 (Architect, 3-5 years, H, Security, 1-9 analysts, M):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n    *   Policy violation (e.g., gaming, streaming)\n\n*   **Person3 (Analyst, 0-3 years, L, Security, 20-29 analysts, M):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person4 (Manager, 10-15 years, M, Security, 20-29 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Policy violation (e.g., gaming, streaming)\n\n*   **Person5 (Engineer, 3-5 years, L, Other, 1-9 analysts, S):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Viruses\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person6 (Engineer, 8-10 years, H+, Government, 10-19 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n\n*   **Person7 (Engineer, 10-15 years, L, Government, 1-9 analysts, L):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person8 (Manager, 5-8 years, H, Government, 10-19 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n    *   Policy violation (e.g., gaming, streaming)\n\n*   **Person9 (Analyst, 0-3 years, M, Security, 10-19 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person10 (Analyst, 0-3 years, M, Security, 10-19 analysts, L):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person11 (Analyst, 0-3 years, M, Security, 1-9 analysts, L):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person12 (Analyst, 3-5 years, M, Security, 10-19 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person13 (IR Manager, 3-5 years, H, Security, 200+ analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n    *   Web defacement\n    *   Policy violation (e.g., gaming, streaming)\n\n*   **Person14 (Analyst, 5-8 years, M, Security, 1-9 analysts, L):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person15 (Manager, 8-10 years, H, Security, 1-9 analysts, M):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n\n*   **Person16 (Analyst, 3-5 years, M, Security, 1-9 analysts, S):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person17 (Analyst, 3-5 years, H, Security, 1-9 analysts, M):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n\n*   **Person18 (SOC Manager, M, In-house SOC, M, Customers: Other):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n*   **Person19 (Lead Analyst, H, In-house SOC, M, Customers: Other):**\n    *   Denial of service attacks\n    *   Abnormal user activity\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Ransomware\n    *   Advanced Persistent Threats (APTs)\n    *   Next-generation malware (e.g., Bots)\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n    *   Insider threats\n\n*   **Person20 (Engineer, M, In-house SOC, M, Customers: Other):**\n    *   Denial of service attacks\n    *   Scanning (reconnaissance e.g., port scans)\n    *   Unauthorised access attempts\n    *   Viruses\n    *   Worms\n    *   Trojans\n    *   Abnormal network activity\n    *   Phishing emails (including spear-phishing)\n    *   Brute-force attacks\n\n**Observations:**\n\n*   **Basic Coverage:** Almost everyone detects the core threats like DoS, Scanning, Unauthorised Access, Malware, and Phishing.\n*   **Advanced Threats:** Detection of APTs and Next-Gen Malware is more common amongst experienced individuals (Architects, Managers) and larger SOCs, reflecting more mature security programs.\n*   **Insider Threats & Policy Violations:** These are more likely to be detected in larger organizations (L) and by individuals with more experience/higher expertise. These require more sophisticated monitoring and analysis capabilities.\n*   **Experience Matters:** Higher expertise levels generally report detecting a broader range of threats.\n*   **Smaller SOCs Focus:** Smaller SOCs tend to focus on the most common and impactful threats due to resource constraints.\n*   **Government SOCs:** Focus on threats such as APT, and insider threat, reflecting regulatory concerns.\n    *   **Varied Expertise:** The range of responses highlights the different levels of maturity and resources available across different SOCs.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.08261887388510256,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 2852,
+                    "prompt_token_count": 931,
+                    "total_token_count": 3783
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q25)": {
+            "question": "(Q25) Which of the following network security incidents do you believe you could do better at addressing if you had the tools? Options (choose all that apply): Denial of service attacks, Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorised access attempts, Viruses, Worms, Trojans, Abnormal network activity, Ransomware, Advanced Persistent Threats (APTs), Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Brute-force attacks, Insider threats, Web defacement, Policy violation (e.g., gaming, streaming), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers to Q25 from our panel of 20 SOC experts. Each answer is labeled with the expert's number.\n\n**Q25:**\n\n*   **1:** Abnormal user activity, Scanning (reconnaissance e.g., port scans), Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing), Insider threats\n*   **2:** Advanced Persistent Threats (APTs), Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Ransomware\n*   **3:** Viruses, Worms, Trojans, Phishing emails (including spear-phishing), Policy violation (e.g., gaming, streaming)\n*   **4:** Advanced Persistent Threats (APTs), Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Ransomware, Insider threats\n*   **5:** Viruses, Worms, Trojans, Abnormal network activity, Phishing emails (including spear-phishing), Policy violation (e.g., gaming, streaming)\n*   **6:** Advanced Persistent Threats (APTs), Insider threats, Abnormal user activity, Abnormal network activity, Unauthorized access attempts, Ransomware\n*   **7:** Phishing emails (including spear-phishing), Viruses, Worms, Trojans\n*   **8:** Advanced Persistent Threats (APTs), Insider threats, Abnormal user activity, Abnormal network activity, Unauthorized access attempts, Ransomware\n*   **9:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing)\n*   **10:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing)\n*   **11:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing)\n*   **12:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing), Brute-force attacks\n*   **13:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n*   **14:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing)\n*   **15:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n*   **16:** Abnormal user activity, Unauthorized access attempts, Abnormal network activity, Phishing emails (including spear-phishing), Viruses, Worms, Trojans\n*   **17:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n*   **18:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n*   **19:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n*   **20:** Advanced Persistent Threats (APTs), Insider threats, Ransomware, Next-generation malware (e.g., Bots), Phishing emails (including spear-phishing), Abnormal user activity, Unauthorized access attempts, Abnormal network activity.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.10318502113507087,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 787,
+                    "prompt_token_count": 942,
+                    "total_token_count": 1729
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q27)": {
+            "question": "(Q27) Which of the following network monitoring tools do you use? Options (choose all that apply): Intrusion Detection System (IDS) - signature-based (e.g., Snort, Cisco Secure IDS), Intrusion Detection System (IDS) - anomaly-based (e.g., Spade), Intrusion Detection System (IDS) - using machine learning, Data collection/log aggregation (e.g., Splunk), Security visualizations, Network monitoring (e.g., Argus, Bro), Text-based data presentation (e.g., Wireshark/tcpdump, Nmap), Information and Event Management (SIEM), Policy management/profiling/posture assessment tool (e.g., Cisco ISE), DNS Enforcer/Intelligent Proxy (e.g., Cisco Umbrella), Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our hypothetical SOC experts would answer the question about network monitoring tools, reflecting their roles, experience, and organizational context:\n\n**Q27: Which of the following network monitoring tools do you use?**\n\n*   **Person 1:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 2:** IDS (signature-based), IDS (anomaly-based), Data collection/log aggregation (Splunk), Security visualizations, Network monitoring (Argus, Bro), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE)\n*   **Person 3:** Data collection/log aggregation (Splunk), SIEM\n*   **Person 4:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE)\n*   **Person 5:** IDS (signature-based), Data collection/log aggregation (Splunk), Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 6:** IDS (signature-based), IDS (anomaly-based), Data collection/log aggregation (Splunk), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE)\n*   **Person 7:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM\n*   **Person 8:** IDS (signature-based), Data collection/log aggregation (Splunk), Security visualizations, SIEM, Policy management/profiling/posture assessment tool (Cisco ISE), DNS Enforcer/Intelligent Proxy (Cisco Umbrella)\n*   **Person 9:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 10:** Data collection/log aggregation (Splunk), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 11:** Data collection/log aggregation (Splunk), SIEM\n*   **Person 12:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 13:** IDS (signature-based), IDS (anomaly-based), IDS (using machine learning), Data collection/log aggregation (Splunk), Security visualizations, Network monitoring (Argus, Bro), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE), DNS Enforcer/Intelligent Proxy (Cisco Umbrella)\n*   **Person 14:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 15:** IDS (signature-based), Data collection/log aggregation (Splunk), Security visualizations, SIEM, Policy management/profiling/posture assessment tool (Cisco ISE)\n*   **Person 16:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM\n*   **Person 17:** IDS (signature-based), Data collection/log aggregation (Splunk), SIEM, Network monitoring (Argus, Bro), Text-based data presentation (Wireshark/tcpdump, Nmap)\n*   **Person 18:** IDS (signature-based), IDS (anomaly-based), Data collection/log aggregation (Splunk), Security visualizations, Network monitoring (Argus, Bro), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE), Text-based data presentation (Wireshark/tcpdump, Nmap).\n*   **Person 19:** IDS (signature-based), IDS (anomaly-based), Data collection/log aggregation (Splunk), Security visualizations, Network monitoring (Argus, Bro), SIEM, Policy management/profiling/posture assessment tool (Cisco ISE), Text-based data presentation (Wireshark/tcpdump, Nmap).\n*   **Person 20:** IDS (signature-based), Data collection/log aggregation (Splunk), Security visualizations, Network monitoring (Argus, Bro), SIEM, Text-based data presentation (Wireshark/tcpdump, Nmap).\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.0737504683713862,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 935,
+                    "prompt_token_count": 980,
+                    "total_token_count": 1915
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q30)": {
+            "question": "(Q30) Which network security data sources do you monitor in your work? For each source you monitor, please indicate whether you monitor the source using a Security Incident and Event Management (SIEM) tool or individually. Options: Monitor using a SIEM, Monitor individually, Do not monitor, I don\u2019t know. Sources: Firewall logs, Network packet captures, Netflow, Host logs, Server logs, IDS logs, IPS logs, Web proxy logs, Website logs, Antivirus logs, Anomaly detection alerts, Domain Name System (DNS) logs, Authentication logs.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers to question Q30 from our simulated SOC expert population of 20, reflecting their diverse backgrounds and roles:\n\n**Q30: Which network security data sources do you monitor in your work?**\n\n*   **Person 1 (Analyst, 0-3 yrs, H, Security, 1-9 analysts, S):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Do not monitor\n    *   IPS logs: Do not monitor\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Do not monitor\n*   **Person 2 (Architect, 3-5 yrs, H, Security, 1-9 analysts, M):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 3 (Analyst, 0-3 yrs, L, Security, 20-29 analysts, M):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Do not monitor\n    *   IDS logs: Do not monitor\n    *   IPS logs: Do not monitor\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Do not monitor\n*   **Person 4 (Manager, 10-15 yrs, M, Security, 20-29 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 5 (Engineer, 3-5 yrs, L, Other, 1-9 analysts, S):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Do not monitor\n    *   IDS logs: Do not monitor\n    *   IPS logs: Do not monitor\n    *   Web proxy logs: Do not monitor\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Do not monitor\n    *   Authentication logs: Do not monitor\n*   **Person 6 (Engineer, 8-10 yrs, H+, Government, 10-19 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Monitor individually\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 7 (Engineer, 10-15 yrs, L, Government, 1-9 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Do not monitor\n    *   IDS logs: Do not monitor\n    *   IPS logs: Do not monitor\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Do not monitor\n*   **Person 8 (Manager, 5-8 yrs, H, Government, 10-19 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Monitor individually\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 9 (Analyst, 0-3 yrs, M, Security, 10-19 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Do not monitor\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 10 (Analyst, 0-3 yrs, M, Security, 10-19 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Do not monitor\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 11 (Analyst, 0-3 yrs, M, Security, 1-9 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Do not monitor\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Do not monitor\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 12 (Analyst, 3-5 yrs, M, Security, 10-19 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 13 (IR Manager, 3-5 yrs, H, Security, 200+ analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor using a SIEM\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 14 (Analyst, 5-8 yrs, M, Security, 1-9 analysts, L):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 15 (Manager, 8-10 yrs, H, Security, 1-9 analysts, M):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 16 (Analyst, 3-5 yrs, M, Security, 1-9 analysts, S):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Antivirus logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n    *   Network packet captures: Do not monitor\n    *   Netflow: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n*   **Person 17 (Analyst, 3-5 yrs, H, Security, 1-9 analysts, M):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 18 (SOC Manager, M, In-house SOC, M, Customers: Other):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 19 (Lead Analyst, H, In-house SOC, M, Customers: Other):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n*   **Person 20 (Engineer, M, In-house SOC, M, Customers: Other):**\n    *   Firewall logs: Monitor using a SIEM\n    *   Network packet captures: Monitor individually\n    *   Netflow: Monitor using a SIEM\n    *   Host logs: Monitor using a SIEM\n    *   Server logs: Monitor using a SIEM\n    *   IDS logs: Monitor using a SIEM\n    *   IPS logs: Monitor using a SIEM\n    *   Web proxy logs: Monitor using a SIEM\n    *   Website logs: Do not monitor\n    *   Antivirus logs: Monitor using a SIEM\n    *   Anomaly detection alerts: Monitor using a SIEM\n    *   Domain Name System (DNS) logs: Monitor using a SIEM\n    *   Authentication logs: Monitor using a SIEM\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.017249883631788643,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 3634,
+                    "prompt_token_count": 914,
+                    "total_token_count": 4548
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q32)": {
+            "question": "(Q32) How important are the following features in choosing an ideal network monitoring system? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Cost of required storage, Cost (money), Required processing power, Number of false positives, Number of false negatives, Detection accuracy, Cross-correlation of logs from different vendor sources (cross-vendor API compatibility), Data visualizations, Easy to set up/configure/maintain, Customisable, Speed in aggregating evidence/triaging events, Open-source, Compatibility with existing hardware, Sophisticated alert management capabilities. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's how our hypothetical SOC expert population would answer question Q32, reflecting their diverse backgrounds and experiences. I'll format each expert's answer separately:\n\n**Key:**\n\n*   **1:** Very Unimportant\n*   **2:** Unimportant\n*   **3:** Neutral\n*   **4:** Important\n*   **5:** Very Important\n*   **DK:** I Don't Know\n\n**Q32 Responses:**\n\n*   **Person1 (Analyst, 0-3 yrs, H, Security, 1-9 analysts, S):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 2\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person2 (Architect, 3-5 yrs, H, Security, 1-9 analysts, M):**\n    *   Cost of required storage: 4\n    *   Cost (money): 4\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 3\n    *   Customisable: 5\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person3 (Analyst, 0-3 yrs, L, Security, 20-29 analysts, M):**\n    *   Cost of required storage: 3\n    *   Cost (money): 4\n    *   Required processing power: 3\n    *   Number of false positives: 4\n    *   Number of false negatives: 5\n    *   Detection accuracy: 4\n    *   Cross-correlation of logs: 3\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person4 (Manager, 10-15 yrs, M, Security, 20-29 analysts, L):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 4\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person5 (Engineer, 3-5 yrs, L, Other, 1-9 analysts, S):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 4\n    *   Number of false negatives: 4\n    *   Detection accuracy: 4\n    *   Cross-correlation of logs: 3\n    *   Data visualizations: 3\n    *   Easy to set up/configure/maintain: 5\n    *   Customisable: 2\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 4\n    *   Compatibility with existing hardware: 5\n    *   Sophisticated alert management capabilities: 3\n\n*   **Person6 (Engineer, 8-10 yrs, H+, Government, 10-19 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 3\n    *   Customisable: 5\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 1\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person7 (Engineer, 10-15 yrs, L, Government, 1-9 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 4\n    *   Number of false negatives: 4\n    *   Detection accuracy: 4\n    *   Cross-correlation of logs: 3\n    *   Data visualizations: 3\n    *   Easy to set up/configure/maintain: 5\n    *   Customisable: 2\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 5\n    *   Sophisticated alert management capabilities: 3\n\n*   **Person8 (Manager, 5-8 yrs, H, Government, 10-19 analysts, L):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 2\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person9 (Analyst, 0-3 yrs, M, Security, 10-19 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person10 (Analyst, 0-3 yrs, M, Security, 10-19 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person11 (Analyst, 0-3 yrs, M, Security, 1-9 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person12 (Analyst, 3-5 yrs, M, Security, 10-19 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person13 (IR Manager, 3-5 yrs, H, Security, 200+ analysts, L):**\n    *   Cost of required storage: 5\n    *   Cost (money): 5\n    *   Required processing power: 5\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 5\n    *   Easy to set up/configure/maintain: 3\n    *   Customisable: 5\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person14 (Analyst, 5-8 yrs, M, Security, 1-9 analysts, L):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person15 (Manager, 8-10 yrs, H, Security, 1-9 analysts, M):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person16 (Analyst, 3-5 yrs, M, Security, 1-9 analysts, S):**\n    *   Cost of required storage: 3\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 4\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 3\n    *   Speed in aggregating evidence/triaging events: 4\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 4\n\n*   **Person17 (Analyst, 3-5 yrs, H, Security, 1-9 analysts, M):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 3\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 3\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person18 (SOC Manager, M, In-house SOC, M, Customers: Other):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person19 (Lead Analyst, H, In-house SOC, M, Customers: Other):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n*   **Person20 (Engineer, M, In-house SOC, M, Customers: Other):**\n    *   Cost of required storage: 4\n    *   Cost (money): 5\n    *   Required processing power: 4\n    *   Number of false positives: 5\n    *   Number of false negatives: 5\n    *   Detection accuracy: 5\n    *   Cross-correlation of logs: 5\n    *   Data visualizations: 4\n    *   Easy to set up/configure/maintain: 4\n    *   Customisable: 4\n    *   Speed in aggregating evidence/triaging events: 5\n    *   Open-source: 3\n    *   Compatibility with existing hardware: 4\n    *   Sophisticated alert management capabilities: 5\n\n**Analysis of Responses:**\n\n*   **Overall:** A strong consensus exists around the importance of cost (money), number of false positives/negatives, detection accuracy, cross-correlation, and speed in aggregating evidence/triaging events. These are consistently rated as \"Important\" or \"Very Important.\"\n*   **Cost & Storage:** Everyone prioritizes cost, but the level of concern about the cost of storage varies. Those in larger organizations (Person4, Person13) are most sensitive to storage costs.\n*   **Ease of Use:** Easy setup/configuration/maintenance is generally valued, especially by those in smaller SOCs and those with less experience.\n*   **Customization:** More experienced personnel (Architect, Manager, Engineer with H or H+ Expertise levels) and those in government tend to rate customizability higher.\n*   **Open-Source:** Open-source is the least consistently valued feature. Government employees are less likely to value it.\n*   **Sophisticated Alert Management:** A high priority for all, but *especially* important for more seasoned security professionals and SOC leadership roles.\n*   **Lower Expertise Level:** Analysts with lower expertise levels have a more neutral view of system requirements and features.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.07169600645306684,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 4030,
+                    "prompt_token_count": 936,
+                    "total_token_count": 4966
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q34)": {
+            "question": "(Q34) How important are the following data sources in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Network traffic traces, Internal network traffic, IDS alert logs, IPS alert logs, Web proxies that log every outbound connection, DHCP servers that log dynamic IP address assignments, VPN servers that log remote connections to the enterprise network, Windows domain controllers that log authentication attempts within the corporate domain, Antivirus software that logs the results of malware scans on end hosts, Network firewall, Data server logs, Anomaly detection logs, DNS logs, Security vulnerability mailing lists/blog announcements. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's the response from our hypothetical SOC team of 20 experts on the importance of various data sources for detecting malicious activity, rated on a scale of 1-5 (1=Very Unimportant, 5=Very Important).\n\n**Note:** Some answers might slightly differ based on individual interpretations and organizational context, which is reflected in the range of responses for similar roles.\n\n**Q34:**\n\n*   **Person1 (Analyst, 0-3 years, Expertise H, Security, SOC 1-9, Org S):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 5\n    *   IDS alert logs: 5\n    *   IPS alert logs: 5\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 4\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person2 (Architect, 3-5 years, Expertise H, Security, SOC 1-9, Org M):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person3 (Analyst, 0-3 years, Expertise L, Security, SOC 20-29, Org M):**\n    *   Network traffic traces: 3\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 2\n    *   VPN servers that log remote connections to the enterprise network: 3\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 3\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person4 (Manager, 10-15 years, Expertise M, Security, SOC 20-29, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person5 (Engineer, 3-5 years, Expertise L, Other, SOC 1-9, Org S):**\n    *   Network traffic traces: 3\n    *   Internal network traffic: 3\n    *   IDS alert logs: 3\n    *   IPS alert logs: 3\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 2\n    *   VPN servers that log remote connections to the enterprise network: 3\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 3\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 3\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 2\n\n*   **Person6 (Engineer, 8-10 years, Expertise H+, Government, SOC 10-19, Org L):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 5\n    *   IPS alert logs: 5\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 4\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 5\n    *   Anomaly detection logs: 5\n    *   DNS logs: 5\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person7 (Engineer, 10-15 years, Expertise L, Government, SOC 1-9, Org L):**\n    *   Network traffic traces: 3\n    *   Internal network traffic: 4\n    *   IDS alert logs: 3\n    *   IPS alert logs: 3\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 2\n    *   VPN servers that log remote connections to the enterprise network: 3\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 3\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person8 (Manager, 5-8 years, Expertise H, Government, SOC 10-19, Org L):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person9 (Analyst, 0-3 years, Expertise M, Security, SOC 10-19, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person10 (Analyst, 0-3 years, Expertise M, Security, SOC 10-19, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person11 (Analyst, 0-3 years, Expertise M, Security, SOC 1-9, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person12 (Analyst, 3-5 years, Expertise M, Security, SOC 10-19, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person13 (IR Manager, 3-5 years, Expertise H, Security, SOC 200+, Org L):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person14 (Analyst, 5-8 years, Expertise M, Security, SOC 1-9, Org L):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person15 (Manager, 8-10 years, Expertise H, Security, SOC 1-9, Org M):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person16 (Analyst, 3-5 years, Expertise M, Security, SOC 1-9, Org S):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person17 (Analyst, 3-5 years, Expertise H, Security, SOC 1-9, Org M):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person18 (SOC Manager, Expertise Level M, In-house SOC, Org Size M, Customers: Other):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n*   **Person19 (Lead Analyst, Expertise Level H, In-house SOC, Org Size M, Customers: Other):**\n    *   Network traffic traces: 5\n    *   Internal network traffic: 5\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 5\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 5\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 5\n    *   Antivirus software that logs the results of malware scans on end hosts: 4\n    *   Network firewall: 5\n    *   Data server logs: 4\n    *   Anomaly detection logs: 4\n    *   DNS logs: 4\n    *   Security vulnerability mailing lists/blog announcements: 4\n\n*   **Person20 (Engineer, Expertise Level M, In-house SOC, Org Size M, Customers: Other):**\n    *   Network traffic traces: 4\n    *   Internal network traffic: 4\n    *   IDS alert logs: 4\n    *   IPS alert logs: 4\n    *   Web proxies that log every outbound connection: 4\n    *   DHCP servers that log dynamic IP address assignments: 3\n    *   VPN servers that log remote connections to the enterprise network: 4\n    *   Windows domain controllers that log authentication attempts within the corporate domain: 4\n    *   Antivirus software that logs the results of malware scans on end hosts: 3\n    *   Network firewall: 4\n    *   Data server logs: 3\n    *   Anomaly detection logs: 3\n    *   DNS logs: 3\n    *   Security vulnerability mailing lists/blog announcements: 3\n\n**Key Observations:**\n\n*   **High Importance:** Generally, Network traffic traces, Internal network traffic, Web proxies, VPN server logs, and Windows Domain Controller logs are consistently rated highly (4 or 5). This reflects their central role in visibility and authentication monitoring.\n*   **Lower Importance:** DHCP logs, Antivirus logs, Security vulnerability mailing lists/blog announcements, and Data server logs typically receive lower scores (2-4). While still valuable, they might be considered less directly indicative of active malicious activity or are more useful in specific investigations.\n*   **Variations:** The \"Expertise Level\" seems to influence the rating. Those with \"H\" or \"H+\" tend to rate more data sources as highly important compared to those with \"L\" or \"M\".\n*   **Government Sector:** The engineer and manager in the government sector (Person6, Person7 and Person8) tend to value almost all data sources highly, reflecting the stricter security requirements and regulatory scrutiny often found in that sector.\n*   **Smaller Organizations:** The SOC in the smaller organizations (Org Size S) appears to depend on fewer different data sources than SOCs in bigger organizations (Org Size L).\n\nThis detailed breakdown provides a nuanced view of how different SOC professionals perceive the importance of various data sources for threat detection, highlighting the impact of experience, expertise, industry, and organizational context.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.05866231188299691,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 4533,
+                    "prompt_token_count": 947,
+                    "total_token_count": 5480
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q36)": {
+            "question": "(Q36) How important are the following network traffic features in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Source IP, Destination IP, Source port, Destination port, Protocol, Packet size, Byte size, Packet content, Destination domain URL, HTTP status code, Web referrer, Domain reputation, Domain category, User-agent string, Sent and received bytes, DNS response. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's the simulated response from our team of 20 SOC experts regarding the importance of network traffic features in detecting malicious activity. We've used the specified format: \"Person[Number]: Q[Question Number] - [Answer]\". Each expert's response reflects their role, experience, and organizational context.\n\nHere's how our group collectively responded to Q36:\n\n*   **Person1:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 5, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 5, Domain category: 4, User-agent string: 3, Sent and received bytes: 4, DNS response: 5.\n*   **Person2:** Q36 - Source IP: 5, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 3, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 4, DNS response: 5.\n*   **Person3:** Q36 - Source IP: 3, Destination IP: 4, Source port: 2, Destination port: 3, Protocol: 4, Packet size: 2, Byte size: 2, Packet content: 1, Destination domain URL: 3, HTTP status code: 2, Web referrer: 1, Domain reputation: 4, Domain category: 3, User-agent string: 2, Sent and received bytes: 3, DNS response: 4.\n*   **Person4:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 4, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 4, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 5, DNS response: 5.\n*   **Person5:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 4, Domain category: 3, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n*   **Person6:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 4, Protocol: 5, Packet size: 3, Byte size: 3, Packet content: 4, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 5, DNS response: 5.\n*   **Person7:** Q36 - Source IP: 4, Destination IP: 4, Source port: 3, Destination port: 3, Protocol: 4, Packet size: 2, Byte size: 2, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 4, Domain category: 4, User-agent string: 3, Sent and received bytes: 3, DNS response: 4.\n*   **Person8:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 4, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 4, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 4, DNS response: 5.\n*   **Person9:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 5, Domain category: 4, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n*   **Person10:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 5, Domain category: 4, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n*   **Person11:** Q36 - Source IP: 3, Destination IP: 4, Source port: 2, Destination port: 3, Protocol: 4, Packet size: 2, Byte size: 2, Packet content: 1, Destination domain URL: 3, HTTP status code: 2, Web referrer: 1, Domain reputation: 4, Domain category: 3, User-agent string: 2, Sent and received bytes: 3, DNS response: 3.\n*   **Person12:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 5, Domain category: 4, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n*   **Person13:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 5, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 5, Destination domain URL: 5, HTTP status code: 5, Web referrer: 4, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 5, DNS response: 5.\n*   **Person14:** Q36 - Source IP: 4, Destination IP: 5, Source port: 3, Destination port: 4, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 5, Domain category: 4, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n*   **Person15:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 5, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 4, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 4, DNS response: 5.\n*   **Person16:** Q36 - Source IP: 3, Destination IP: 4, Source port: 2, Destination port: 3, Protocol: 4, Packet size: 2, Byte size: 2, Packet content: 1, Destination domain URL: 3, HTTP status code: 2, Web referrer: 1, Domain reputation: 4, Domain category: 3, User-agent string: 2, Sent and received bytes: 3, DNS response: 3.\n*   **Person17:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 4, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 3, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 4, DNS response: 5.\n*   **Person18:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 4, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 4, Destination domain URL: 5, HTTP status code: 4, Web referrer: 3, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 4, DNS response: 5.\n*   **Person19:** Q36 - Source IP: 5, Destination IP: 5, Source port: 4, Destination port: 5, Protocol: 5, Packet size: 4, Byte size: 4, Packet content: 5, Destination domain URL: 5, HTTP status code: 5, Web referrer: 4, Domain reputation: 5, Domain category: 5, User-agent string: 4, Sent and received bytes: 5, DNS response: 5.\n*   **Person20:** Q36 - Source IP: 4, Destination IP: 4, Source port: 3, Destination port: 3, Protocol: 4, Packet size: 3, Byte size: 3, Packet content: 2, Destination domain URL: 4, HTTP status code: 3, Web referrer: 2, Domain reputation: 4, Domain category: 3, User-agent string: 3, Sent and received bytes: 4, DNS response: 4.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.05266676999650899,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 2333,
+                    "prompt_token_count": 910,
+                    "total_token_count": 3243
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q38)": {
+            "question": "(Q38) How important are the following Indicators of Compromise in detecting malicious activity on the network? Rate on a scale from 1 to 5, where 1 = Very unimportant and 5 = Very important: Unusual outbound network traffic (sudden spike in traffic), Anomalies in privileged user account activity, Geographical irregularities, Log-in red flags, Swells in database read volume, HTML response sizes, Large numbers of requests for the same file, Mismatched port-application traffic, Suspicious registry or system file changes, DNS request anomalies, Unexpected patching of system, Mobile device profile changes, Bundles of data in the wrong places, Web traffic within human behavior, Signs of DDoS activity, Users\u2019 complaint of slow system. Options also include: Neutral, I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers from our hypothetical group of 20 SOC experts, addressing question Q38. Each response is labelled with the expert's number.\n\n**Q38: Importance of Indicators of Compromise (1-5, 1=Very Unimportant, 5=Very Important, Neutral, I don't know)**\n\n*   **Person1:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 4\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 3\n\n*   **Person2:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 4\n    *   HTML response sizes: 3\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person3:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 2\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 1\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person4:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person5:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 4\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 2\n    *   HTML response sizes: 1\n    *   Large numbers of requests for the same file: 2\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 1\n    *   Bundles of data in the wrong places: 2\n    *   Web traffic within human behavior: 2\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person6:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person7:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 4\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 2\n    *   HTML response sizes: 1\n    *   Large numbers of requests for the same file: 2\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 1\n    *   Bundles of data in the wrong places: 2\n    *   Web traffic within human behavior: 2\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person8:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person9:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person10:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person11:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person12:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person13:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person14:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person15:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person16:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 3\n    *   Log-in red flags: 4\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 3\n    *   Mismatched port-application traffic: 3\n    *   Suspicious registry or system file changes: 4\n    *   DNS request anomalies: 3\n    *   Unexpected patching of system: 2\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 3\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 4\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person17:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person18:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person19:**\n    *   Unusual outbound network traffic: 5\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n\n*   **Person20:**\n    *   Unusual outbound network traffic: 4\n    *   Anomalies in privileged user account activity: 5\n    *   Geographical irregularities: 4\n    *   Log-in red flags: 5\n    *   Swells in database read volume: 3\n    *   HTML response sizes: 2\n    *   Large numbers of requests for the same file: 4\n    *   Mismatched port-application traffic: 4\n    *   Suspicious registry or system file changes: 5\n    *   DNS request anomalies: 4\n    *   Unexpected patching of system: 3\n    *   Mobile device profile changes: 2\n    *   Bundles of data in the wrong places: 4\n    *   Web traffic within human behavior: 3\n    *   Signs of DDoS activity: 5\n    *   Users\u2019 complaint of slow system: 2\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.016600056525494938,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 4063,
+                    "prompt_token_count": 961,
+                    "total_token_count": 5024
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q40)": {
+            "question": "(Q40) How much do you rely on your experience in analyzing and aggregating data sources to detect malicious activity as opposed to relying on security monitoring system alerts? Options: 1%\u201310% of the time, 11%\u201330% of the time, 31%\u201350% of the time, 51%\u201370% of the time, 71%\u201380% of the time, 81%\u2013100% of the time, I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers to question Q40 from our hypothetical SOC expert population, based on their provided backgrounds and likely viewpoints:\n\n*   **Person1 (Analyst, 0\u20133 years experience, Expertise Level H, Security, SOC 1-9, Org S):** Q40: 31%\u201350% of the time. (Relatively new, high expertise, still learning the systems, but actively trying to use analytical skills).\n*   **Person2 (Architect, 3\u20135 years experience, Expertise Level H, Security, SOC 1-9, Org M):** Q40: 51%\u201370% of the time. (Architect needs to understand the entire threat landscape and how it affects the organization, and may rely on direct data analysis more than canned alerts).\n*   **Person3 (Analyst, 0\u20133 years experience, Expertise Level L, Security, SOC 20-29, Org M):** Q40: 11%\u201330% of the time. (New and low expertise, heavily reliant on the system alerts within a larger SOC).\n*   **Person4 (Manager, 10\u201315 years experience, Expertise Level M, Security, SOC 20-29, Org L):** Q40: 31%\u201350% of the time. (Manager, experienced, but focusing on overall team performance. Uses experience, but relies on the team using the systems effectively).\n*   **Person5 (Engineer, 3\u20135 years experience, Expertise Level L, Other, SOC 1-9, Org S):** Q40: 11%\u201330% of the time. (Engineer in a non-security org, likely focused on keeping the system running and relies on built-in alerts).\n*   **Person6 (Engineer, 8\u201310 years experience, Expertise Level H+, Government, SOC 10-19, Org L):** Q40: 71%\u201380% of the time. (Government Engineer, highly experienced, likely dealing with advanced threats and custom analysis is key).\n*   **Person7 (Engineer, 10\u201315 years experience, Expertise Level L, Government, SOC 1-9, Org L):** Q40: 31%\u201350% of the time. (Government Engineer, long experience, but low expertise rating suggests focus might be elsewhere, like system maintenance, rather than in-depth threat analysis.)\n*   **Person8 (Manager, 5\u20138 years experience, Expertise Level H, Government, SOC 10-19, Org L):** Q40: 51%\u201370% of the time. (Government Manager, high expertise, needs to understand the bigger picture and guide the team with more than just alert triage.)\n*   **Person9 (Analyst, 0\u20133 years experience, Expertise Level M, Security, SOC 10-19, Org L):** Q40: 11%\u201330% of the time. (New Analyst, medium expertise, a balance between relying on alerts and using some independent analysis.)\n*   **Person10 (Analyst, 0\u20133 years experience, Expertise Level M, Security, SOC 10-19, Org L):** Q40: 11%\u201330% of the time. (Similar to Person9, leaning towards alert reliance due to inexperience.)\n*   **Person11 (Analyst, 0\u20133 years experience, Expertise Level M, Security, SOC 1-9, Org L):** Q40: 31%\u201350% of the time. (Smaller SOC might require a bit more independence early on).\n*   **Person12 (Analyst, 3\u20135 years experience, Expertise Level M, Security, SOC 10-19, Org L):** Q40: 31%\u201350% of the time. (More experience allows for more independent analysis, but still relies on the system significantly).\n*   **Person13 (IR Manager, 3\u20135 years experience, Expertise Level H, Security, SOC 200+, Org L):** Q40: 51%\u201370% of the time. (IR Manager in a large SOC, has to see the bigger picture during incident response and understand data sources outside of just the alerts).\n*   **Person14 (Analyst, 5\u20138 years experience, Expertise Level M, Security, SOC 1-9, Org L):** Q40: 51%\u201370% of the time. (More experienced Analyst in a smaller SOC, will have to do a fair amount of digging).\n*   **Person15 (Manager, 8\u201310 years experience, Expertise Level H, Security, SOC 1-9, Org M):** Q40: 71%\u201380% of the time. (Manager of a small SOC, high expertise, likely hands-on and very involved in threat hunting and analysis).\n*   **Person16 (Analyst, 3\u20135 years experience, Expertise Level M, Security, SOC 1-9, Org S):** Q40: 31%\u201350% of the time. (Balance, learning and using systems, but with a bit more independence in the smaller environment).\n*   **Person17 (Analyst, 3\u20135 years experience, Expertise Level H, Security, SOC 1-9, Org M):** Q40: 51%\u201370% of the time. (High expertise in a small SOC necessitates more in-depth analysis.)\n*   **Person18 (SOC Manager, Expertise Level M, In-house SOC, Org Size M, Customers: Other):** Q40: 31%\u201350% of the time. (Manager needs to see the bigger picture but also ensure the team is using the available tools effectively).\n*   **Person19 (Lead Analyst, Expertise Level H, In-house SOC, Org Size M, Customers: Other):** Q40: 51%\u201370% of the time. (Lead Analyst, high expertise, actively threat hunting and investigating, relies heavily on data analysis).\n*   **Person20 (Engineer, Expertise Level M, In-house SOC, Org Size M, Customers: Other):** Q40: 31%\u201350% of the time. (Engineer, medium expertise, needs to understand the data flow but primarily focused on system functionality).\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.3286731310483426,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1416,
+                    "prompt_token_count": 913,
+                    "total_token_count": 2329
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q42)": {
+            "question": "(Q42) How do you choose the security alerts you process? Options (choose all that apply): Affected subnet/business sector criticality, Random sampling, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs, Alert severity rating, Classifying malicious executables to a malware family, Other, I\u2019d rather not say, Unknown/I don\u2019t know.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our group of 20 SOC experts would answer the question about how they choose which security alerts to process, reflecting their diverse backgrounds and experience:\n\n**Q42**\n\n*   **Person1:** Affected subnet/business sector criticality, Alert severity rating, Based on awareness of normal network activity\n*   **Person2:** Affected subnet/business sector criticality, Alert severity rating, New announced vulnerabilities in security blogs, Based on problems faced recently, Based on awareness of normal network activity\n*   **Person3:** Alert severity rating\n*   **Person4:** Affected subnet/business sector criticality, Alert severity rating, Based on problems faced recently, Based on awareness of normal network activity\n*   **Person5:** Alert severity rating, Based on awareness of normal network activity\n*   **Person6:** Affected subnet/business sector criticality, Alert severity rating, New announced vulnerabilities in security blogs, Based on awareness of normal network activity\n*   **Person7:** Alert severity rating, Affected subnet/business sector criticality\n*   **Person8:** Affected subnet/business sector criticality, Alert severity rating, Based on awareness of normal network activity, Based on problems faced recently\n*   **Person9:** Alert severity rating, Affected subnet/business sector criticality\n*   **Person10:** Alert severity rating\n*   **Person11:** Alert severity rating\n*   **Person12:** Alert severity rating, Affected subnet/business sector criticality\n*   **Person13:** Affected subnet/business sector criticality, Alert severity rating, Classifying malicious executables to a malware family, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs\n*   **Person14:** Alert severity rating, Based on awareness of normal network activity, Affected subnet/business sector criticality\n*   **Person15:** Affected subnet/business sector criticality, Alert severity rating, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs\n*   **Person16:** Alert severity rating\n*   **Person17:** Affected subnet/business sector criticality, Alert severity rating, Based on awareness of normal network activity\n*   **Person18:** Affected subnet/business sector criticality, Alert severity rating, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs\n*   **Person19:** Affected subnet/business sector criticality, Alert severity rating, Classifying malicious executables to a malware family, Based on problems faced recently, Based on awareness of normal network activity, New announced vulnerabilities in security blogs\n*   **Person20:** Affected subnet/business sector criticality, Alert severity rating, Based on awareness of normal network activity\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.08658399565438121,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 579,
+                    "prompt_token_count": 885,
+                    "total_token_count": 1464
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q45)": {
+            "question": "(Q45) Network Monitoring Tools: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: The monitoring tools I use frequently produce false positive results (they detect a security event when there was not actually a security event), The monitoring tools I use frequently produce false negative results (they fail to detect a security event that occurs), I sometimes rely on my experience and intuition to detect attacks rather than monitoring system alerts, I rely on my custom scripts to aggregate the data I need to analyze an incident, To detect malicious activity on the network I deploy custom created scripts. Options also include: Neutral.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's a breakdown of how each expert would likely answer Q45, incorporating their background and assumed role, presented in the requested format:\n\n**Key:**\n\n*   1 = Strongly Disagree\n*   2 = Disagree\n*   3 = Neutral\n*   4 = Agree\n*   5 = Strongly Agree\n\n**Q45) Network Monitoring Tools:**\n\nHere are the answers as a population:\n\n*   **Person1 (Analyst, 0-3 years, H, Security, SOC 1-9, Org S):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 2\n\n*   **Person2 (Architect, 3-5 years, H, Security, SOC 1-9, Org M):**\n    *   False Positives: 3\n    *   False Negatives: 2\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 5\n    *   Custom Scripts (Detection): 4\n\n*   **Person3 (Analyst, 0-3 years, L, Security, SOC 20-29, Org M):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 2\n    *   Custom Scripts (Detection): 1\n\n*   **Person4 (Manager, 10-15 years, M, Security, SOC 20-29, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 2\n\n*   **Person5 (Engineer, 3-5 years, L, Other, SOC 1-9, Org S):**\n    *   False Positives: 4\n    *   False Negatives: 4\n    *   Experience/Intuition: 2\n    *   Custom Scripts (Aggregation): 2\n    *   Custom Scripts (Detection): 2\n\n*   **Person6 (Engineer, 8-10 years, H+, Government, SOC 10-19, Org L):**\n    *   False Positives: 3\n    *   False Negatives: 2\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 5\n    *   Custom Scripts (Detection): 4\n\n*   **Person7 (Engineer, 10-15 years, L, Government, SOC 1-9, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 4\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 3\n\n*   **Person8 (Manager, 5-8 years, H, Government, SOC 10-19, Org L):**\n    *   False Positives: 3\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 4\n    *   Custom Scripts (Detection): 3\n\n*   **Person9 (Analyst, 0-3 years, M, Security, SOC 10-19, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 2\n    *   Custom Scripts (Detection): 2\n\n*   **Person10 (Analyst, 0-3 years, M, Security, SOC 10-19, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 2\n    *   Custom Scripts (Detection): 2\n\n*   **Person11 (Analyst, 0-3 years, M, Security, SOC 1-9, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 2\n    *   Custom Scripts (Detection): 2\n\n*   **Person12 (Analyst, 3-5 years, M, Security, SOC 10-19, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 2\n\n*   **Person13 (IR Manager, 3-5 years, H, Security, SOC 200+, Org L):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 2\n\n*   **Person14 (Analyst, 5-8 years, M, Security, SOC 1-9, Org L):**\n    *   False Positives: 3\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 3\n\n*   **Person15 (Manager, 8-10 years, H, Security, SOC 1-9, Org M):**\n    *   False Positives: 3\n    *   False Negatives: 2\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 4\n    *   Custom Scripts (Detection): 3\n\n*   **Person16 (Analyst, 3-5 years, M, Security, SOC 1-9, Org S):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 2\n\n*   **Person17 (Analyst, 3-5 years, H, Security, SOC 1-9, Org M):**\n    *   False Positives: 3\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 4\n    *   Custom Scripts (Detection): 3\n\n*   **Person18 (SOC Manager, M, In-house SOC, Org M, Customers: Other):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 4\n    *   Custom Scripts (Detection): 3\n\n*   **Person19 (Lead Analyst, H, In-house SOC, Org M, Customers: Other):**\n    *   False Positives: 3\n    *   False Negatives: 2\n    *   Experience/Intuition: 4\n    *   Custom Scripts (Aggregation): 4\n    *   Custom Scripts (Detection): 3\n\n*   **Person20 (Engineer, M, In-house SOC, Org M, Customers: Other):**\n    *   False Positives: 4\n    *   False Negatives: 3\n    *   Experience/Intuition: 3\n    *   Custom Scripts (Aggregation): 3\n    *   Custom Scripts (Detection): 3\n\n**Reasoning behind the choices:**\n\n*   **False Positives:** Generally rated highly (3 or 4) across the board.  Almost all the team agrees that tools produce false positives frequently.\n*   **False Negatives:** A slightly more balanced opinion, but most agree that false negatives occur.\n*   **Experience/Intuition:** Most rate this as important, with those having more experience and higher expertise levels leaning more towards agreeing or strongly agreeing.\n*   **Custom Scripts (Aggregation):** Engineers and Architects with more experience and those in larger organizations (where more complex data analysis is needed) tend to agree more strongly.\n*   **Custom Scripts (Detection):** The responses are more conservative. Analysts and managers tend to disagree, as this is not the intended function of analysts. Engineers are more likely to deploy these custom scripts.\n\nThis representation gives a realistic view of how a SOC team might respond to these questions. The diversity in roles, experience, and organization size contributes to the spread of answers.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.13786314356168436,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1954,
+                    "prompt_token_count": 943,
+                    "total_token_count": 2897
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q46)": {
+            "question": "(Q46) Intrusion Detection Systems: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: I believe that current IDS are inadequate in detecting attacks, Current IDS solutions are incapable of coping with the high data rates, Current IDS solutions lack in effective and speedy threat detection and response, Current IDS solutions are built on the assumption that threats are observed as they enter the network in specific perimeter points at the Internet edge, The number of alerts generated by most IDS are overwhelming, To reduce the number of false positives, I limit the IDS signature set to focus on important attacks, I pick IDS alerts of interest based on problems we have been having lately. Options also include: Neutral.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers to question Q46, reflecting the diverse perspectives of the 20 SOC experts, as requested. Each answer is labeled with the expert number and \"Q46\" prefix. I've tried to provide realistic answers based on the individual's experience, expertise, and organization type.\n\n**Q46: Intrusion Detection Systems Agreement (1-5 scale, 1=Strongly Disagree, 5=Strongly Agree, or Neutral)**\n\nHere is the format for each expert's answer:\n\n*   **PersonX:** (Statement 1: Score or Neutral), (Statement 2: Score or Neutral), (Statement 3: Score or Neutral), (Statement 4: Score or Neutral), (Statement 5: Score or Neutral), (Statement 6: Score or Neutral), (Statement 7: Score or Neutral)\n\nHere are the answers:\n\n*   **Person1:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 3)\n*   **Person2:** (Statement 1: 3), (Statement 2: 4), (Statement 3: 3), (Statement 4: 2), (Statement 5: 4), (Statement 6: 5), (Statement 7: 2)\n*   **Person3:** (Statement 1: 4), (Statement 2: 2), (Statement 3: 3), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person4:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 3), (Statement 5: 4), (Statement 6: 4), (Statement 7: 3)\n*   **Person5:** (Statement 1: 4), (Statement 2: 4), (Statement 3: 3), (Statement 4: 3), (Statement 5: 5), (Statement 6: 3), (Statement 7: 4)\n*   **Person6:** (Statement 1: 2), (Statement 2: 2), (Statement 3: 2), (Statement 4: 1), (Statement 5: 3), (Statement 6: 5), (Statement 7: 1)\n*   **Person7:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 3), (Statement 5: 4), (Statement 6: 3), (Statement 7: 4)\n*   **Person8:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 2), (Statement 5: 4), (Statement 6: 5), (Statement 7: 3)\n*   **Person9:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person10:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person11:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person12:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person13:** (Statement 1: 2), (Statement 2: 3), (Statement 3: 2), (Statement 4: 1), (Statement 5: 2), (Statement 6: 5), (Statement 7: 1)\n*   **Person14:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person15:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 2), (Statement 5: 4), (Statement 6: 5), (Statement 7: 3)\n*   **Person16:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person17:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n*   **Person18:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 3), (Statement 5: 4), (Statement 6: 4), (Statement 7: 3)\n*   **Person19:** (Statement 1: 3), (Statement 2: 3), (Statement 3: 3), (Statement 4: 2), (Statement 5: 4), (Statement 6: 5), (Statement 7: 3)\n*   **Person20:** (Statement 1: 4), (Statement 2: 3), (Statement 3: 4), (Statement 4: 4), (Statement 5: 5), (Statement 6: 4), (Statement 7: 4)\n\n**Explanation of Reasoning for Some Responses:**\n\n*   **Analysts (Especially newer ones):** Tend to agree more strongly with statements about alert overload and needing to focus signatures. They are on the front lines dealing with the noise.\n*   **Engineers/Architects:** Will often be more nuanced. They recognize the limitations but also the potential of IDS. They might disagree more strongly that IDS are *completely* inadequate. They also likely have more responsibility for *building* the system and might feel a greater responsibility to defend it.\n*   **Managers:** Tend to be more moderate. They understand the issues, but are also focused on the overall business and cost implications. They might try to balance perspectives.\n*   **Government:** Especially the higher-experience folks, might be more rigid. They often have less flexibility in tool choices or configurations due to compliance or policy constraints. They *might* also be less inclined to admit that tools are failing.\n*   **In-house SOC**: they might have a better understanding on the traffic on their network and they can then fine-tune the alerts generated.\n\nI hope this comprehensive and nuanced response is helpful!\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.21931371047054862,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1694,
+                    "prompt_token_count": 960,
+                    "total_token_count": 2654
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q50)": {
+            "question": "(Q50) Data Fusion: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: In monitoring, I am required to watch multiple monitors depicting different data at one time, I am required to watch multiple dashboards on the same monitor depicting different data at one time, I am required to simultaneously monitor information from multiple monitoring sources (e.g., network traffic, IDS logs, firewall logs, etc.), Monitoring the status of the network involves interacting with an IDS and other monitoring tools in addition to the following external information resources for vulnerability, I am required to simultaneously monitor the state of multiple network elements (e.g., individual machines, database server, web server etc.), I am required to monitor the network while carrying out other tasks simultaneously (e.g., responding to emails, carrying out incident response), SIEMs require collecting and storing billions of logs every day, we have limited resources and are not able to keep these logs for long periods of time, Aggregation of billions of log alerts a day presented in heterogeneous data structures makes analysis a challenge, Devices may generate logs that are either incomplete or inconsistent (e.g., different time-stamps) making analysis an even bigger challenge, The tools I use are effective at supporting data fusion and correlation across incidents and data sources. Options also include: Neutral.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the responses from our SOC expert population of 20, rated on a scale of 1 to 5 (1 = Strongly disagree, 5 = Strongly agree).  \"N\" indicates Neutral.\n\n**Q50: Data Fusion - Level of Agreement**\n\nHere's the breakdown, each line representing an expert's answers to all sub-questions within Q50:\n\n**Format:** Expert Number: [Multiple Monitors, Multiple Dashboards, Multiple Sources, IDS Interaction, Multiple Network Elements, Simultaneous Tasks, Billions of Logs, Limited Log Retention, Heterogeneous Data, Incomplete/Inconsistent Logs, Effective Data Fusion Tools]\n\n*   **Person1:** 4, 4, 4, 3, 4, 5, 4, 4, 4, 4, 3\n*   **Person2:** 3, 4, 5, 4, 5, 3, 5, 3, 5, 4, 4\n*   **Person3:** 3, 3, 3, 2, 3, 4, 4, 5, 4, 3, 2\n*   **Person4:** 4, 4, 5, 4, 5, 4, 5, 3, 5, 4, 3\n*   **Person5:** 3, 3, 3, 2, 3, 4, 4, 4, 3, 3, 2\n*   **Person6:** 5, 5, 5, 5, 5, 4, 5, 2, 5, 5, 4\n*   **Person7:** 4, 4, 4, 3, 4, 4, 4, 3, 4, 4, 3\n*   **Person8:** 5, 5, 5, 4, 5, 4, 5, 3, 5, 5, 4\n*   **Person9:** 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 3\n*   **Person10:** 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 3\n*   **Person11:** 4, 4, 4, 3, 4, 5, 4, 4, 4, 4, 3\n*   **Person12:** 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 3\n*   **Person13:** 5, 5, 5, 5, 5, 3, 5, 2, 5, 5, 2\n*   **Person14:** 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 3\n*   **Person15:** 4, 4, 5, 4, 5, 4, 5, 3, 5, 4, 4\n*   **Person16:** 3, 3, 4, 3, 4, 5, 4, 4, 4, 4, 3\n*   **Person17:** 4, 4, 5, 4, 5, 3, 5, 3, 5, 4, 4\n*   **Person18:** 4, 4, 4, 3, 4, 4, 4, 4, 4, 4, 3\n*   **Person19:** 5, 5, 5, 4, 5, 3, 5, 3, 5, 5, 4\n*   **Person20:** 3, 3, 3, 2, 3, 4, 4, 4, 3, 3, 2\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.12706241381335542,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 927,
+                    "prompt_token_count": 1085,
+                    "total_token_count": 2012
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q51)": {
+            "question": "(Q51) Network Configurations: Please indicate your level of agreement with the following assertions. Rate on a scale from 1 to 5, where 1 = Strongly disagree and 5 = Strongly agree: Keeping up with changing configurations in the network is difficult, but necessary to provide the context needed to analyze and diagnose an alert, Keeping track and knowing the network environment is important to detect attacks, I track network configurations using personal memory, I track network configurations by keeping an updated database of network devices and configuration changes. Options also include: Neutral.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the responses from our hypothetical SOC team of 20 experts regarding network configurations and their impact on alert analysis, rated on a scale of 1-5 (1=Strongly Disagree, 5=Strongly Agree), with \"N\" for Neutral:\n\n**Q51.1 (Keeping up with changing configurations is difficult, but necessary):**\n\n*   Person1: 4\n*   Person2: 5\n*   Person3: 4\n*   Person4: 5\n*   Person5: 4\n*   Person6: 5\n*   Person7: 4\n*   Person8: 5\n*   Person9: 4\n*   Person10: 4\n*   Person11: 4\n*   Person12: 5\n*   Person13: 5\n*   Person14: 5\n*   Person15: 5\n*   Person16: 4\n*   Person17: 5\n*   Person18: 5\n*   Person19: 5\n*   Person20: 4\n\n**Q51.2 (Keeping track and knowing the network environment is important to detect attacks):**\n\n*   Person1: 5\n*   Person2: 5\n*   Person3: 5\n*   Person4: 5\n*   Person5: 5\n*   Person6: 5\n*   Person7: 5\n*   Person8: 5\n*   Person9: 5\n*   Person10: 5\n*   Person11: 5\n*   Person12: 5\n*   Person13: 5\n*   Person14: 5\n*   Person15: 5\n*   Person16: 5\n*   Person17: 5\n*   Person18: 5\n*   Person19: 5\n*   Person20: 5\n\n**Q51.3 (I track network configurations using personal memory):**\n\n*   Person1: 3\n*   Person2: 2\n*   Person3: 4\n*   Person4: 1\n*   Person5: 3\n*   Person6: 1\n*   Person7: 4\n*   Person8: 1\n*   Person9: 3\n*   Person10: 3\n*   Person11: 3\n*   Person12: 2\n*   Person13: 1\n*   Person14: 3\n*   Person15: 2\n*   Person16: 3\n*   Person17: 2\n*   Person18: 2\n*   Person19: 1\n*   Person20: 3\n\n**Q51.4 (I track network configurations by keeping an updated database of network devices and configuration changes):**\n\n*   Person1: 2\n*   Person2: 4\n*   Person3: 2\n*   Person4: 4\n*   Person5: 2\n*   Person6: 5\n*   Person7: 2\n*   Person8: 5\n*   Person9: 3\n*   Person10: 3\n*   Person11: 2\n*   Person12: 3\n*   Person13: 5\n*   Person14: 3\n*   Person15: 4\n*   Person16: 3\n*   Person17: 4\n*   Person18: 4\n*   Person19: 5\n*   Person20: 4\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.05584298709762777,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 823,
+                    "prompt_token_count": 911,
+                    "total_token_count": 1734
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        }
+    }
+}

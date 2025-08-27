@@ -1,0 +1,10 @@
+seed: 4242
+models: ["openai_gpt4"]
+prompts:
+  system: prompts/exp2/system_distributional.txt
+  user: prompts/exp2/user_distributional.txt
+paths:
+  llm_out: data/llm/exp2
+  outputs: outputs/exp2
+runs:
+  n_repeats: 3

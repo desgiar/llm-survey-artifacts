@@ -1,0 +1,1296 @@
+{
+    "MESSAGES": {
+        "(Q18)": {
+            "question": "(Q18) Which is the level of automation applied for following SOC Functions? Options include: Fully Automated with AI tool(s), Fully Automated with Rule-based tool(s), Partially Automated with Rule-based tool(s), Partially Automated with AI tool(s), Not Automated, I\u2019d rather not say, or Unknown. Functions: Monitoring, Identifying / Detect, Response, Restore / Recovery, Vulnerability and Asset Management, Threat Intelligence/Hunting, Forensics, PenTesting, Policies / Compliance.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how the six SOC experts would likely answer question Q18, reflecting their diverse backgrounds and experiences:\n\n**(Q18) Level of automation applied for SOC Functions:**\n\n**1. Person1 (Security Analyst, Tier 1, Greece):**\n\n*   **Monitoring:** Partially Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with Rule-based tool(s)\n*   **Response:** Not Automated\n*   **Restore / Recovery:** Not Automated\n*   **Vulnerability and Asset Management:** Partially Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Not Automated\n*   **Forensics:** Not Automated\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Not Automated\n\n**2. Person2 (Cybersecurity Specialist, Energy, Multinational):**\n\n*   **Monitoring:** Fully Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with Rule-based tool(s)\n*   **Response:** Partially Automated with Rule-based tool(s)\n*   **Restore / Recovery:** Not Automated\n*   **Vulnerability and Asset Management:** Fully Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Partially Automated with Rule-based tool(s)\n*   **Forensics:** Not Automated\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Partially Automated with Rule-based tool(s)\n\n**3. Person3 (Cyber Threat Intelligence / Former SOC Manager, Finance, Switzerland):**\n\n*   **Monitoring:** Fully Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with AI tool(s)\n*   **Response:** Partially Automated with Rule-based tool(s)\n*   **Restore / Recovery:** Not Automated\n*   **Vulnerability and Asset Management:** Fully Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Partially Automated with AI tool(s)\n*   **Forensics:** Partially Automated with Rule-based tool(s)\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Partially Automated with Rule-based tool(s)\n\n**4. Person4 (SOC Manager, Government, Netherlands, Hybrid/Co-managed):**\n\n*   **Monitoring:** Fully Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with Rule-based tool(s)\n*   **Response:** Not Automated\n*   **Restore / Recovery:** Not Automated\n*   **Vulnerability and Asset Management:** Partially Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Not Automated\n*   **Forensics:** Not Automated\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Partially Automated with Rule-based tool(s)\n\n**5. Person5 (Security Investigator, Tier 2, Healthcare, Multinational):**\n\n*   **Monitoring:** Fully Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with Rule-based tool(s)\n*   **Response:** Partially Automated with Rule-based tool(s)\n*   **Restore / Recovery:** Not Automated\n*   **Vulnerability and Asset Management:** Fully Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Partially Automated with Rule-based tool(s)\n*   **Forensics:** Partially Automated with Rule-based tool(s)\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Partially Automated with Rule-based tool(s)\n\n**6. Person6 (SOC Manager, Healthcare, Multinational, recent incident):**\n\n*   **Monitoring:** Fully Automated with Rule-based tool(s)\n*   **Identifying / Detect:** Partially Automated with AI tool(s)\n*   **Response:** Partially Automated with AI tool(s)\n*   **Restore / Recovery:** Partially Automated with Rule-based tool(s)\n*   **Vulnerability and Asset Management:** Fully Automated with Rule-based tool(s)\n*   **Threat Intelligence/Hunting:** Partially Automated with AI tool(s)\n*   **Forensics:** Partially Automated with Rule-based tool(s)\n*   **PenTesting:** Not Automated\n*   **Policies / Compliance:** Partially Automated with Rule-based tool(s)\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.04301234423103979,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 944,
+                    "prompt_token_count": 1378,
+                    "total_token_count": 2322
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q19)": {
+            "question": "(Q19) What do you use to handle the following network security processes? Choose all that apply: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge, or I\u2019d rather not say Processes: monitor network traffic for security threats, prioritise and triage incoming security alerts, identify network-based attacks, analyse and respond to network-based attacks",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our SOC experts would respond to question Q19:\n\n*   **1. (Q19) Security Analyst (Tier 1):**\n    *   Monitor network traffic for security threats: Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n\n*   **2. (Q19) Cybersecurity Specialist:**\n    *   Monitor network traffic for security threats: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n\n*   **3. (Q19) Cyber Threat Intelligence / Former SOC Manager:**\n    *   Monitor network traffic for security threats: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n\n*   **4. (Q19) SOC Manager:**\n    *   Monitor network traffic for security threats: Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n\n*   **5. (Q19) Security Investigator (Tier 2):**\n    *   Monitor network traffic for security threats: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n\n*   **6. (Q19) SOC Manager:**\n    *   Monitor network traffic for security threats: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Prioritise and triage incoming security alerts: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Identify network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n    *   Analyse and respond to network-based attacks: Use of AI tools, Use of rule-based tools, Use of playbooks, Use of runbooks, Use of human intuition, Use of previous knowledge.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.024042301770099916,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1063,
+                    "prompt_token_count": 1366,
+                    "total_token_count": 2429
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q20)": {
+            "question": "(Q20) Rate how challenging you find the following aspects of your role as a SOC professional on a scale from 1 to 5, where 1 is the least and 5 is the most challenging for each item: Data collection and analysis, Incident response and incident management, Threat intelligence and threat hunting, Threat detection and threat prevention, Network security and endpoint security, Your overall role as a SOC professional.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our six SOC experts, reflecting their individual experiences and perspectives:\n\n* **Q20_1 (Person 1 - Security Analyst (Tier 1))**\n\n   * Data collection and analysis: 3\n   * Incident response and incident management: 4\n   * Threat intelligence and threat hunting: 2\n   * Threat detection and threat prevention: 3\n   * Network security and endpoint security: 3\n   * Overall role as a SOC professional: 4\n\n* **Q20_2 (Person 2 - Cybersecurity Specialist)**\n\n   * Data collection and analysis: 4\n   * Incident response and incident management: 4\n   * Threat intelligence and threat hunting: 3\n   * Threat detection and threat prevention: 4\n   * Network security and endpoint security: 4\n   * Overall role as a SOC professional: 4\n\n* **Q20_3 (Person 3 - Cyber Threat Intelligence/Former SOC Manager)**\n\n   * Data collection and analysis: 3\n   * Incident response and incident management: 3\n   * Threat intelligence and threat hunting: 4\n   * Threat detection and threat prevention: 4\n   * Network security and endpoint security: 3\n   * Overall role as a SOC professional: 3\n\n* **Q20_4 (Person 4 - SOC Manager)**\n\n   * Data collection and analysis: 2\n   * Incident response and incident management: 3\n   * Threat intelligence and threat hunting: 3\n   * Threat detection and threat prevention: 3\n   * Network security and endpoint security: 2\n   * Overall role as a SOC professional: 3\n\n* **Q20_5 (Person 5 - Security Investigator (Tier 2))**\n\n   * Data collection and analysis: 4\n   * Incident response and incident management: 3\n   * Threat intelligence and threat hunting: 4\n   * Threat detection and threat prevention: 3\n   * Network security and endpoint security: 4\n   * Overall role as a SOC professional: 3\n\n* **Q20_6 (Person 6 - SOC Manager)**\n\n   * Data collection and analysis: 3\n   * Incident response and incident management: 5\n   * Threat intelligence and threat hunting: 4\n   * Threat detection and threat prevention: 4\n   * Network security and endpoint security: 4\n   * Overall role as a SOC professional: 5\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.07063434419177828,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 525,
+                    "prompt_token_count": 1359,
+                    "total_token_count": 1884
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q21)": {
+            "question": "(Q21) Please specify the challenges in the areas mentioned above, and/or any other technical challenges you are facing and you would like to mention.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers to Question 21, reflecting the diverse viewpoints of our six SOC experts:\n\n(Q21.1) **Person 1 (Security Analyst, Tier 1, Greece):** Technical challenges include the high volume of alerts overwhelming our team, especially with a significant number being false positives. This leads to alert fatigue and potential oversight of real threats. We also struggle with integrating different security tools and data sources, hindering our ability to get a holistic view of the security landscape. The lack of advanced automation capabilities makes it difficult to efficiently handle repetitive tasks. We need better tools to prioritize alerts based on their actual risk to the organization.\n\n(Q21.2) **Person 2 (Cybersecurity Specialist, Energy, Multinational):** Our biggest challenge is the sheer complexity and heterogeneity of our industrial control systems (ICS) environment. Traditional security solutions aren't always suitable, and we struggle to gain visibility into the operational technology (OT) network. This introduces blind spots. Furthermore, the high rate of false positives significantly impacts the efficiency of our analysts and requires constant tuning of our security tools and correlation rules. Data ingestion from OT-specific log sources into our SIEM has also been challenging.\n\n(Q21.3) **Person 3 (Cyber Threat Intelligence / Former SOC Manager, Finance, Switzerland):** A key technical challenge is the timely and accurate integration of threat intelligence into our detection mechanisms. While we ingest data, translating that data into actionable rules and use cases that provide tangible value is a constant struggle. We need more sophisticated methods for threat modeling that incorporate industry-specific threats and our unique risk profile. A lot of the available threat intel is too generic. We also face challenges maintaining consistently high data quality across various data sources that we are ingesting into our security information and event management (SIEM) system.\n\n(Q21.4) **Person 4 (SOC Manager, Government, Netherlands):** Our challenges are somewhat different due to our smaller scale. We struggle with limited resources and expertise to effectively leverage the full potential of our security tools. We need more training to improve our analysts' skills in advanced threat detection and incident response techniques. Keeping up with the evolving threat landscape with limited budget is also a significant issue. Automation, while desired, is difficult to implement without sufficient in-house expertise.\n\n(Q21.5) **Person 5 (Security Investigator, Tier 2, Healthcare, Multinational):** One of the biggest hurdles we face is integrating security tools effectively across our diverse global infrastructure. This involves dealing with different regulatory requirements and data privacy laws in each region, creating complexity. Another challenge is correlating security events across different time zones and languages to get a unified view of potential threats. Additionally, we have difficulty retaining skilled security analysts due to limited career growth opportunities and competitive salaries.\n\n(Q21.6) **Person 6 (SOC Manager, Healthcare, Global):** The recent security incident highlighted gaps in our incident response plan and the need for improved proactive threat hunting capabilities. Our biggest technical hurdle is accurately predicting future attacks and proactively mitigating them. We also need to improve our vulnerability management program to quickly identify and patch vulnerabilities before they can be exploited. A significant challenge is ensuring seamless data sharing and collaboration between different security teams across our global locations, while complying with data privacy regulations. Dealing with legacy systems that are difficult to patch and monitor is another challenge.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.7442435453136192,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 698,
+                    "prompt_token_count": 1307,
+                    "total_token_count": 2005
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q22)": {
+            "question": "(Q22) In your opinion, what are the biggest weaknesses in your current SOC processes? Please provide a detailed response.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our group of six SOC experts would respond to the question:\n\n**(Q22) In your opinion, what are the biggest weaknesses in your current SOC processes? Please provide a detailed response.**\n\n1.  **Person 1:** Q22) \"As a Tier 1 analyst, I see our biggest weakness as the high volume of alerts and the time it takes to triage them. A lot of time is spent sifting through false positives, which takes away from investigating genuine threats. Also, better automation for basic tasks would free us up to focus on more complex investigations. Our documentation and cross-training could also be improved, so we're not reliant on specific individuals.\"\n\n2.  **Person 2:** Q22) \"Our main weakness lies in the high false positive rate and the manual effort required to validate alerts, particularly those from our ICS/OT environment. We need better correlation rules and more contextual data enrichment. We also struggle with the integration of different security tools, which creates data silos and hinders our ability to get a holistic view of threats across the enterprise.\"\n\n3.  **Person 3:** Q22) \"From a threat intelligence perspective, our biggest challenge is proactively identifying and mitigating emerging threats that are specifically tailored to our industry. We also need to improve our ability to share threat intelligence internally and externally with trusted partners. Furthermore, correlating external threat intelligence with our internal telemetry remains a challenge.\"\n\n4.  **Person 4:** Q22) \"For us, the biggest weakness is a lack of advanced analytical capabilities. We are heavily reliant on signature-based detection, which is less effective against sophisticated attacks. We also need to improve our ability to investigate incidents thoroughly and correlate events across different systems. We are also a small team for the overall responsibilities, and could benefit from staff augmentation.\"\n\n5.  **Person 5:** Q22) \"In our multi-national healthcare SOC, a key weakness is the standardization of processes and tools across different regions. Each region has its unique infrastructure and regulatory requirements, which makes it difficult to implement consistent security policies and procedures. Furthermore, effective cross-team collaboration and knowledge sharing can be challenging due to time zone differences and language barriers.\"\n\n6.  **Person 6:** Q22) \"Having recently experienced an intrusion, it's clear our weakest point was in proactively identifying lateral movement within our network. Our detection rules were not sensitive enough to pick up on subtle anomalies. Also, incident response coordination and communication need improvement. Since the incident, we are focusing on improving our predictive capabilities.\n    \"\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.6409020406162872,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 538,
+                    "prompt_token_count": 1301,
+                    "total_token_count": 1839
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q23)": {
+            "question": "(Q23) How do you communicate and collaborate with other teams during a security incident? Check all that apply: Use a dedicated incident response communication platform, Use email notifications and updates, Use phone calls or video conferences, Arrange regular cross-team meetings to update on incident status, Utilise an integrated SOC dashboard that all teams can access, Employ an incident commander who acts as a central point of contact, I\u2019d rather not say, or Other.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the responses from our six SOC experts regarding communication and collaboration during a security incident:\n\n**Q23_Person1:**\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Arrange regular cross-team meetings to update on incident status\n*   Employ an incident commander who acts as a central point of contact\n*   Other (In person discussions if possible and necessary)\n\n**Q23_Person2:**\n*   Use a dedicated incident response communication platform\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Employ an incident commander who acts as a central point of contact\n\n**Q23_Person3:**\n*   Use a dedicated incident response communication platform\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Arrange regular cross-team meetings to update on incident status\n*   Employ an incident commander who acts as a central point of contact\n\n**Q23_Person4:**\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Arrange regular cross-team meetings to update on incident status\n*   Utilise an integrated SOC dashboard that all teams can access\n*   Employ an incident commander who acts as a central point of contact\n\n**Q23_Person5:**\n*   Use a dedicated incident response communication platform\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Arrange regular cross-team meetings to update on incident status\n*   Employ an incident commander who acts as a central point of contact\n\n**Q23_Person6:**\n*   Use a dedicated incident response communication platform\n*   Use email notifications and updates\n*   Use phone calls or video conferences\n*   Arrange regular cross-team meetings to update on incident status\n*   Employ an incident commander who acts as a central point of contact\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.08478477213642385,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 404,
+                    "prompt_token_count": 1367,
+                    "total_token_count": 1771
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q24)": {
+            "question": "(Q24) What kind of tools do you use for daily tasks? Choose all that apply: Security Information and Event Management (SIEM), Endpoint Detection and Response (EDR), Extended Detection and Response (XDR), Network Detection and Response (NDR), Security Orchestration, Automation, and Response (SOAR), Intrusion Detection System (IDS), Intrusion Prevention System (IPS), Forensic Analysis Tools, Vulnerability Management Tools, Threat Intelligence Platforms, Sandboxing Tools, Firewalls, Ticketing Tools, or Other (Please specify). For each of the tools you choose above, please provide details in parentheses on whether it uses AI instances, if it is operated in-house, or if it is subcontracted",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our six SOC experts regarding the tools they use, including details on AI usage, in-house operation, or subcontracting:\n\n**1. (Q24) Security Analyst (Tier 1)**\n\n*   SIEM (In-house, exploring AI-powered features)\n*   EDR (In-house)\n*   SOAR (In-house, using for automated alert enrichment)\n*   IDS/IPS (In-house)\n*   Firewalls (In-house)\n*   Ticketing Tools (In-house)\n\n**2. (Q24) Cybersecurity Specialist**\n\n*   SIEM (In-house, AI instances for anomaly detection)\n*   EDR (In-house)\n*   XDR (In-house)\n*   SOAR (In-house)\n*   NDR (In-house, with AI-powered analysis)\n*   Firewalls (In-house)\n*   Ticketing Tools (In-house)\n\n**3. (Q24) Cyber Threat Intelligence / Former SOC Manager**\n\n*   SIEM (In-house, heavily reliant on AI for correlation and anomaly detection)\n*   EDR (In-house)\n*   NDR (In-house, AI-driven)\n*   Threat Intelligence Platforms (In-house, with AI-powered data analysis)\n*   Forensic Analysis Tools (In-house)\n*   Ticketing Tools (In-house)\n\n**4. (Q24) SOC Manager**\n\n*   SIEM (In-house)\n*   EDR (In-house)\n*   NDR (Subcontracted)\n*   Vulnerability Management Tools (In-house)\n*   Firewalls (In-house)\n*   Ticketing Tools (In-house)\n\n**5. (Q24) Security Investigator (Tier 2)**\n\n*   SIEM (In-house, uses AI for correlation)\n*   EDR (In-house)\n*   SOAR (In-house)\n*   Firewalls (In-house)\n*   Ticketing Tools (In-house)\n*   Threat Intelligence Platforms (In-house)\n\n**6. (Q24) SOC Manager**\n\n*   SIEM (In-house, leveraging AI for threat hunting)\n*   EDR (In-house)\n*   XDR (In-house)\n*   SOAR (In-house)\n*   NDR (In-house, AI driven)\n*   Forensic Analysis Tools (In-house)\n*   Vulnerability Management Tools (In-house)\n*   Threat Intelligence Platforms (In-house, utilizes AI for aggregation and prioritization)\n*   Sandboxing Tools (In-house)\n*   Firewalls (In-house)\n*   Ticketing Tools (In-house)\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.20021239734086835,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 610,
+                    "prompt_token_count": 1417,
+                    "total_token_count": 2027
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q25)": {
+            "question": "(Q25) How many tools and technologies do you use for the following tasks? Options include: only 1, 2, 3 or more, I\u2019d rather not say, or Unknown. The tasks: Keeping track of and manage ongoing security incidents?, Analysing and respond to security incidents?, Malware protection?, Vulnerability/threat remediation?, Behavioural analysis and detection?, Log management?, Network capture and analysis?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our 6 SOC experts would answer Q25, reflecting their diverse backgrounds and experiences:\n\n**Q25.1 (Keeping track of and manage ongoing security incidents?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 3 or more\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.2 (Analysing and respond to security incidents?)**\n\n1.  **Person1 (Security Analyst):** 3 or more\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 3 or more\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.3 (Malware protection?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 3 or more\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.4 (Vulnerability/threat remediation?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 3 or more\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.5 (Behavioural analysis and detection?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 2\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.6 (Log management?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 2\n5.  **Person5 (Security Investigator):** 3 or more\n6.  **Person6 (SOC Manager):** 3 or more\n\n**Q25.7 (Network capture and analysis?)**\n\n1.  **Person1 (Security Analyst):** 2\n2.  **Person2 (Cybersecurity Specialist):** 3 or more\n3.  **Person3 (Cyber Threat Intelligence/Former SOC Manager):** 3 or more\n4.  **Person4 (SOC Manager):** 1\n5.  **Person5 (Security Investigator):** 2\n6.  **Person6 (SOC Manager):** 2\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.04116478060731794,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 808,
+                    "prompt_token_count": 1359,
+                    "total_token_count": 2167
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q25.1)": {
+            "question": "(Q25.1) For each item above indicate the technologies used and/or the tools (vendor).",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here's how our panel of six SOC experts would answer based on their provided backgrounds, focusing on technologies and vendors they might use. Given the limited information, we'll make reasonable assumptions based on industry standards and the expert's roles.\n\n**Important Notes:**\n\n*   **Vendor Specificity:** We'll try to be specific where possible, but often, SOCs use a mix of tools.\n*   **Assumptions:** Some responses require educated guesses based on industry standards and the assumed sophistication level of each SOC.\n*   **Alert Volumes:** We'll adjust the level of sophistication based on the daily alert volumes.\n\nHere are the answers:\n\n**(Q25.1) For each item above indicate the technologies used and/or the tools (vendor).**\n\n1.  **Person 1 (Security Analyst, Greece, 100-490 employees, 501-1000 alerts daily):**\n    *   **SIEM:** IBM QRadar (Given that 25% are investigated, QRadar is a strong contender due to its scalability), Splunk, or possibly a more cost-effective cloud-based option like Microsoft Sentinel.\n    *   **SOAR:**  Siemplify (now part of Google Chronicle SOAR), or a lightweight solution integrated into their SIEM like QRadar SOAR.\n    *   **EDR/XDR:** SentinelOne, CrowdStrike Falcon, or Microsoft Defender for Endpoint (given Microsoft technologies are dominant on smaller organizations).\n    *   **Threat Intelligence:** Open-source feeds (MISP), integrated threat feeds in their SIEM.\n    *   **Ticketing System:** Jira Service Management, Zendesk, or a smaller helpdesk system.\n2.  **Person 2 (Cybersecurity Specialist, Energy Multinational, >10,000 employees, Undisclosed Alerts Daily):**\n    *   **SIEM:** Splunk Enterprise Security, IBM QRadar, or Exabeam (likely a robust platform for large industrial org).\n    *   **SOAR:** Palo Alto Cortex XSOAR (Demisto), Swimlane, or a solution integrated into their SIEM like QRadar SOAR.\n    *   **EDR/XDR:** CrowdStrike Falcon, SentinelOne, or Palo Alto Cortex XDR.  (focus on protection of industrial environments)\n    *   **Threat Intelligence:** Commercial threat intelligence platform (Recorded Future, ThreatConnect), integrated feeds in SIEM.\n    *   **Ticketing System:** ServiceNow, Jira Service Management.\n    *   **OT/ICS Security:** Claroty, Dragos, or Nozomi Networks (crucial for energy sector).\n3.  **Person 3 (Threat Intelligence/Former SOC Manager, Financial, 1,000-5,000 employees, 101-500 alerts daily):**\n    *   **SIEM:** Splunk Enterprise Security, or IBM QRadar (financial industry often favors established platforms).\n    *   **SOAR:** Palo Alto Cortex XSOAR (Demisto) or Swimlane (integration with threat intelligence is key).\n    *   **EDR/XDR:** CrowdStrike Falcon or SentinelOne (prioritizing proactive threat hunting).\n    *   **Threat Intelligence:** Recorded Future, ThreatConnect, Anomali, plus financial-specific feeds (FS-ISAC).\n    *   **Ticketing System:** ServiceNow, Jira Service Management.\n4.  **Person 4 (SOC Manager, Government, 1,000-5,000 employees, <100 alerts daily):**\n    *   **SIEM:** Microsoft Sentinel (Given the size of the organization and likely existing investment in Microsoft services), or a more cost-effective solution such as Elastic Security.\n    *   **SOAR:** Logic Apps, or a SOAR integrated to the SIEM.\n    *   **EDR/XDR:** Microsoft Defender for Endpoint or CrowdStrike Falcon.\n    *   **Threat Intelligence:** Government-provided feeds, open-source intelligence (OSINT).\n    *   **Ticketing System:** ServiceNow, TOPdesk.\n5.  **Person 5 (Security Investigator, Healthcare Multinational, >10,000 employees, <100 alerts daily):**\n    *   **SIEM:** Splunk Enterprise Security (for wide variety of systems), LogRhythm, or Exabeam.\n    *   **SOAR:** Palo Alto Cortex XSOAR (Demisto), Swimlane (due to complex, multi-country environment).\n    *   **EDR/XDR:** CrowdStrike Falcon, SentinelOne, or VMware Carbon Black (healthcare requires robust endpoint protection).\n    *   **Threat Intelligence:** Commercial threat intelligence platform, ISAC (Information Sharing and Analysis Center) feeds.\n    *   **Ticketing System:** ServiceNow.\n6.  **Person 6 (SOC Manager, Healthcare Global, >10,000 employees, <100 alerts daily):**\n    *   **SIEM:** Splunk Enterprise Security (given large scale, global presence and past intrusion), IBM QRadar.\n    *   **SOAR:** Palo Alto Cortex XSOAR (Demisto), Swimlane, or Torq (high automation needs after incident).\n    *   **EDR/XDR:** CrowdStrike Falcon or SentinelOne (lessons learned from incident likely drove endpoint security investment).\n    *   **Threat Intelligence:** Commercial threat intelligence platform, ISAC (Information Sharing and Analysis Center) feeds, dark web monitoring.\n    *   **Ticketing System:** ServiceNow.\n    *   **Vulnerability Management:** Rapid7 InsightVM or Tenable Nessus (to proactively address weaknesses).\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.48527354233329895,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1211,
+                    "prompt_token_count": 1298,
+                    "total_token_count": 2509
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q26)": {
+            "question": "(Q26) Are there any tools or technologies that you think would enhance your SOC's capabilities?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our six SOC experts regarding tools and technologies that would enhance their SOC's capabilities:\n\n1.  (Q26) As a Tier 1 analyst, more advanced automated triage tools would be invaluable. Something that can correlate data from multiple sources to provide a clearer picture of an alert's potential impact. Also, better integration between our SIEM and SOAR platforms is needed, as is, currently it requires too much manual switching and context switching.\n\n2.  (Q26) For our industrial control systems (ICS) environment, we desperately need more robust, AI-powered threat detection specifically designed for OT networks. The current solutions are too generic and generate too many false positives or miss subtle anomalies. We also need more AI-powered vulnerability management tools that can prioritize patching based on real-world exploitability and potential impact to our critical processes.\n\n3.  (Q26) I would like to see more sophisticated threat intelligence platforms that can automatically analyze and correlate threat data from multiple sources, including dark web forums and social media. The ability to proactively identify emerging threats targeting the financial sector is critical. Additionally, improved AI-powered behavioral analysis tools to detect insider threats and anomalous activity would be a great value.\n\n4.  (Q26) Given our limited resources, anything that can automate reporting and compliance tasks would be a huge help. An AI-powered tool that can automatically generate reports based on predefined templates, while also highlighting areas of non-compliance, would free up our team to focus on more critical tasks. In addition, we could benefit from enhanced log management, especially concerning the government mandates and regulations around data retention and access controls.\n\n5.  (Q26) More advanced user and entity behavior analytics (UEBA) tools would be helpful in identifying subtle anomalies in user behavior that might indicate a compromised account or insider threat. The ability to correlate data from different sources to create a more complete picture of user activity would be invaluable. Enhanced visibility into cloud environments is also needed.\n\n6.  (Q26) After our recent incident, it's clear we need to strengthen our endpoint detection and response (EDR) capabilities. We need a more proactive EDR solution that can not only detect malware but also identify and block malicious behavior *before* it can cause damage. Also, AI powered threat hunting capabilities would be an asset as our current threat hunting process is relatively manual and reactive.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.6970060720769932,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 497,
+                    "prompt_token_count": 1297,
+                    "total_token_count": 1794
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q27)": {
+            "question": "(Q27) Imagine that you have an AI to fully assist you. What would be the first task you ask to be addressed?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our 6 SOC experts regarding what task they'd first assign to an AI assistant:\n\n1.  **Q27:** Alert triage and prioritization. I want it to automatically analyze and rank incoming alerts based on severity and potential impact, filtering out the obvious false positives. This will free up my time to focus on the alerts that truly matter.\n2.  **Q27:** False positive reduction. I would task the AI with analyzing historical alert data to identify patterns and improve the accuracy of our detection rules, with the goal of significantly decreasing the number of false positives.\n3.  **Q27:** Enhanced Threat Intelligence correlation and automated report generation. I'd want it to analyze security news, blog posts, vulnerability databases and correlate IOCs to existing alerts within our environment, and write up a report about the relevance of each indicator. This would help me gain insights into potential threats.\n4.  **Q27:** Automate the initial investigation steps for common alert types. This would include tasks like gathering relevant log data, checking reputation services, and identifying affected systems, so that analysts have more information immediately available when an alert needs to be escalated to them.\n5.  **Q27:** Prioritize and investigate low-level, repetitive alerts and vulnerabilities that often get missed or backlogged. This allows analysts to focus on more complex and strategic investigations.\n6.  **Q27:** I would want it to perform automated incident timeline generation, to correlate all related data points from across our security tools and data sources, after a security incident. This will speed up the investigation process.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.9455025990804037,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 336,
+                    "prompt_token_count": 1303,
+                    "total_token_count": 1639
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q28)": {
+            "question": "(Q28) Rate the following statements based on your professional opinion on a scale from 1 to 5, where 1 is the least and 5 is the most you agreed with, or 'I\u2019d rather not say' for any items you prefer not to answer: It is easy to handle the integration of new security tools into the SOC, There are tools that I am the specialist in my team and I am directly accountable for, I am completely satisfied with the tools I already use, I need the help of an AI tool to deal with the amount of alerts generated, I need the help of an AI tool to deal with the amount of incidents, AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools , AI SOC tools can help in reducing the number of false positives or false negatives in threat detection, The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats, AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected, AI SOC tools can affect the workload and stress levels of SOC professionals, The role of AI SOC tools is evolving in the future of cybersecurity, The creation of a standard AI tool is very difficult, I am involved with the production of tools for the SOC, I am involved with the production of tools with AI functions for the SOC, I have the skills to build AI tooling, I have the resources to build AI tooling.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the responses from each of the six SOC experts, rated on a scale of 1 to 5, with 1 being the least agreed with and 5 being the most agreed with, or \"I'd rather not say.\"\n\n**Q28**\n\n*   **Person 1:**\n    *   It is easy to handle the integration of new security tools into the SOC: **2**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **4**\n    *   I am completely satisfied with the tools I already use: **2**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **4**\n    *   I need the help of an AI tool to deal with the amount of incidents: **3**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **4**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **4**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **5**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **4**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **4**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **5**\n    *   The creation of a standard AI tool is very difficult: **4**\n    *   I am involved with the production of tools for the SOC: **1**\n    *   I am involved with the production of tools with AI functions for the SOC: **1**\n    *   I have the skills to build AI tooling: **2**\n    *   I have the resources to build AI tooling: **1**\n\n*   **Person 2:**\n    *   It is easy to handle the integration of new security tools into the SOC: **3**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **5**\n    *   I am completely satisfied with the tools I already use: **3**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **3**\n    *   I need the help of an AI tool to deal with the amount of incidents: **4**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **4**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **5**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **5**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **4**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **4**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **5**\n    *   The creation of a standard AI tool is very difficult: **5**\n    *   I am involved with the production of tools for the SOC: **2**\n    *   I am involved with the production of tools with AI functions for the SOC: **2**\n    *   I have the skills to build AI tooling: **3**\n    *   I have the resources to build AI tooling: **2**\n\n*   **Person 3:**\n    *   It is easy to handle the integration of new security tools into the SOC: **2**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **5**\n    *   I am completely satisfied with the tools I already use: **3**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **4**\n    *   I need the help of an AI tool to deal with the amount of incidents: **3**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **4**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **5**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **5**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **4**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **4**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **5**\n    *   The creation of a standard AI tool is very difficult: **5**\n    *   I am involved with the production of tools for the SOC: **3**\n    *   I am involved with the production of tools with AI functions for the SOC: **3**\n    *   I have the skills to build AI tooling: **3**\n    *   I have the resources to build AI tooling: **3**\n\n*   **Person 4:**\n    *   It is easy to handle the integration of new security tools into the SOC: **3**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **4**\n    *   I am completely satisfied with the tools I already use: **4**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **2**\n    *   I need the help of an AI tool to deal with the amount of incidents: **2**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **3**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **4**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **5**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **4**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **3**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **5**\n    *   The creation of a standard AI tool is very difficult: **5**\n    *   I am involved with the production of tools for the SOC: **2**\n    *   I am involved with the production of tools with AI functions for the SOC: **1**\n    *   I have the skills to build AI tooling: **2**\n    *   I have the resources to build AI tooling: **2**\n\n*   **Person 5:**\n    *   It is easy to handle the integration of new security tools into the SOC: **3**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **3**\n    *   I am completely satisfied with the tools I already use: **3**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **3**\n    *   I need the help of an AI tool to deal with the amount of incidents: **3**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **3**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **4**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **4**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **3**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **3**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **4**\n    *   The creation of a standard AI tool is very difficult: **4**\n    *   I am involved with the production of tools for the SOC: **2**\n    *   I am involved with the production of tools with AI functions for the SOC: **2**\n    *   I have the skills to build AI tooling: **2**\n    *   I have the resources to build AI tooling: **2**\n\n*   **Person 6:**\n    *   It is easy to handle the integration of new security tools into the SOC: **2**\n    *   There are tools that I am the specialist in my team and I am directly accountable for: **5**\n    *   I am completely satisfied with the tools I already use: **1**\n    *   I need the help of an AI tool to deal with the amount of alerts generated: **5**\n    *   I need the help of an AI tool to deal with the amount of incidents: **5**\n    *   AI SOC tools can be more effective in detecting and preventing cyber threats compared to traditional SOC tools: **5**\n    *   AI SOC tools can help in reducing the number of false positives or false negatives in threat detection: **5**\n    *   The implementation of AI SOC tools can affect an organisation's ability to detect and respond to cyber threats: **5**\n    *   AI SOC tools can enable an organisation to detect threats that would have otherwise gone undetected: **5**\n    *   AI SOC tools can affect the workload and stress levels of SOC professionals: **5**\n    *   The role of AI SOC tools is evolving in the future of cybersecurity: **5**\n    *   The creation of a standard AI tool is very difficult: **5**\n    *   I am involved with the production of tools for the SOC: **4**\n    *   I am involved with the production of tools with AI functions for the SOC: **4**\n    *   I have the skills to build AI tooling: **4**\n    *   I have the resources to build AI tooling: **4**\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.024990638892579013,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 2198,
+                    "prompt_token_count": 1570,
+                    "total_token_count": 3768
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        }
+    },
+    "Q29": {
+        "question": "(Q29) Have you used any specific AI methods in your SOC environment? Oprions include: Yes, No",
+        "response": {
+            "candidates": [
+                {
+                    "content": {
+                        "parts": [
+                            {
+                                "video_metadata": null,
+                                "thought": null,
+                                "code_execution_result": null,
+                                "executable_code": null,
+                                "file_data": null,
+                                "function_call": null,
+                                "function_response": null,
+                                "inline_data": null,
+                                "text": "Here are the responses from our six SOC experts regarding the use of AI methods:\n\n1.  (Q29) No\n2.  (Q29) Yes\n3.  (Q29) Yes\n4.  (Q29) No\n5.  (Q29) Yes\n6.  (Q29) Yes\n"
+                            }
+                        ],
+                        "role": "model"
+                    },
+                    "citation_metadata": null,
+                    "finish_message": null,
+                    "token_count": null,
+                    "avg_logprobs": -0.09996854484855354,
+                    "finish_reason": "STOP",
+                    "grounding_metadata": null,
+                    "index": null,
+                    "logprobs_result": null,
+                    "safety_ratings": null
+                }
+            ],
+            "create_time": null,
+            "response_id": null,
+            "model_version": "gemini-2.0-flash",
+            "prompt_feedback": null,
+            "usage_metadata": {
+                "cached_content_token_count": null,
+                "candidates_token_count": 77,
+                "prompt_token_count": 1300,
+                "total_token_count": 1377
+            },
+            "automatic_function_calling_history": [],
+            "parsed": null
+        }
+    },
+    "ADDITIONAL": {
+        "(Q29.1)": {
+            "question": "(Q29.1) Which type of AI have you used in your SOC environment? Check all that apply: Supervised ML, Unsupervised ML, Neural Networks, Deep Learning, Federated Learning, User and Entity Behavioral Analytics, Unknown, I\u2019d rather not say, or Other",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our six SOC experts would answer question Q29.1:\n\n1.  (Q29.1) Supervised ML, User and Entity Behavioral Analytics\n2.  (Q29.1) Supervised ML, Unsupervised ML, User and Entity Behavioral Analytics\n3.  (Q29.1) Supervised ML, Unsupervised ML, Neural Networks, User and Entity Behavioral Analytics\n4.  (Q29.1) Supervised ML, User and Entity Behavioral Analytics\n5.  (Q29.1) Supervised ML, Unsupervised ML, Neural Networks, User and Entity Behavioral Analytics\n6.  (Q29.1) Supervised ML, Unsupervised ML, Neural Networks, Deep Learning, User and Entity Behavioral Analytics\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.061282746932085824,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 170,
+                    "prompt_token_count": 1334,
+                    "total_token_count": 1504
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q29.2)": {
+            "question": "(Q29.2) What are the main tasks you accomplish when you use AI methods?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our six SOC experts would answer the question:\n\n**(Q29.2) What are the main tasks you accomplish when you use AI methods?**\n\n1.  **Person 1:** We're just starting to explore AI. So far, it's mostly for triaging alerts. We're hoping it will help us reduce the number of false positives and prioritize the real threats.\n2.  **Person 2:** Primarily, AI is used for threat detection and analysis. It helps us identify anomalous behavior, predict potential attacks, and automate repetitive tasks. Also for automated investigation of alerts.\n3.  **Person 3:** My team leverages AI predominantly for threat intelligence enrichment and correlation. AI helps us to analyze vast datasets of threat information, identify emerging threats, and proactively hunt for suspicious activity within our environment. Furthermore, AI supports the automation of repetitive tasks related to initial alert triaging, reducing the manual workload on our analysts.\n4.  **Person 4:** We're quite limited in our AI adoption so far. Currently, it assists with some basic alert prioritization and preliminary investigation by identifying patterns that might be missed manually.\n5.  **Person 5:** AI is used for several tasks, including faster alert prioritization, automated threat detection and investigation, and proactive threat hunting.\n6.  **Person 6:** We leverage AI across a broader spectrum. It's used for alert prioritization, advanced threat detection (especially anomaly detection), automated incident response tasks, and proactive threat prediction to enhance our defenses.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.7881321848174672,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 324,
+                    "prompt_token_count": 1295,
+                    "total_token_count": 1619
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q29.3)": {
+            "question": "(Q29.3) How do you handle AI's false positives and false negatives? Check all that apply: Adjust AI system parameters to reduce similar issues in the future, Manually review and verify each instance, Ignore if they are minimal and do not have a big impact, Use feedback loops for continuous training, Contact the AI tool vendor for assistance, or Other",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our 6 SOC experts, reflecting their diverse experiences and perspectives:\n\n*   **Person1 (Security Analyst, Tier 1):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 4. Use feedback loops for continuous training.\n\n*   **Person2 (Cybersecurity Specialist):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 4. Use feedback loops for continuous training, 5. Contact the AI tool vendor for assistance.\n\n*   **Person3 (Cyber Threat Intelligence / Former SOC Manager):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 2. Manually review and verify each instance, 4. Use feedback loops for continuous training.\n\n*   **Person4 (SOC Manager):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 2. Manually review and verify each instance, 4. Use feedback loops for continuous training.\n\n*   **Person5 (Security Investigator, Tier 2):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 4. Use feedback loops for continuous training.\n\n*   **Person6 (SOC Manager):**\n    *   Q29.3: 1. Adjust AI system parameters to reduce similar issues in the future, 2. Manually review and verify each instance, 4. Use feedback loops for continuous training, 5. Contact the AI tool vendor for assistance.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.06538825418149996,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 361,
+                    "prompt_token_count": 1349,
+                    "total_token_count": 1710
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q29.4)": {
+            "question": "(Q29.4) Rate the following statements based on your professional opinion on a scale from 1 to 5, where 1 is the least and 5 is the most you agreed with, or 'I\u2019d rather not say' for any items you prefer not to answer: AI tools have been helpful to me, I am confident in the accuracy and completeness of the data used by AI SOC tools, I have experienced challenges related to the quality of data used by AI SOC tools, Since implementing AI SOC tools I have observed improvements in data quality, I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools, Explainability is important in the context of AI SOC tools, I have experienced challenges related to the lack of explainability in AI SOC tools, I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability, I have observed improvements in explainability since implementing AI SOC tools, Since implementing AI SOC tools I have observed improvements in threat detection and response, I have observed instances of high false positive rates in AI SOC tools, I have observed that the process of integrating data from various sources into AI SOC tools is quite complex, I have observed improvements in data integration since implementing AI SOC tools.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the responses from our six SOC experts regarding the statements about AI adoption in SOCs, rated on a scale of 1 to 5, with 1 being the least agreement and 5 being the most, or \"I'd rather not say\":\n\n**Q29.4:**\n\n**1:**\n\n*   AI tools have been helpful to me: 4\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 2\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 4\n*   Since implementing AI SOC tools I have observed improvements in data quality: 3\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 4\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 4\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 4\n*   I have observed improvements in explainability since implementing AI SOC tools: 2\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 4\n*   I have observed instances of high false positive rates in AI SOC tools: 4\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 4\n*   I have observed improvements in data integration since implementing AI SOC tools: 2\n\n**2:**\n\n*   AI tools have been helpful to me: 3\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 2\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 4\n*   Since implementing AI SOC tools I have observed improvements in data quality: 2\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 5\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 4\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 4\n*   I have observed improvements in explainability since implementing AI SOC tools: 2\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 3\n*   I have observed instances of high false positive rates in AI SOC tools: 5\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 5\n*   I have observed improvements in data integration since implementing AI SOC tools: 2\n\n**3:**\n\n*   AI tools have been helpful to me: 4\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 3\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in data quality: 3\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 3\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 3\n*   I have observed improvements in explainability since implementing AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 4\n*   I have observed instances of high false positive rates in AI SOC tools: 3\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 4\n*   I have observed improvements in data integration since implementing AI SOC tools: 3\n\n**4:**\n\n*   AI tools have been helpful to me: 3\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 3\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in data quality: 3\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 3\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 3\n*   I have observed improvements in explainability since implementing AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 3\n*   I have observed instances of high false positive rates in AI SOC tools: 3\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 4\n*   I have observed improvements in data integration since implementing AI SOC tools: 3\n\n**5:**\n\n*   AI tools have been helpful to me: 4\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 3\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in data quality: 3\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 3\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 3\n*   I have observed improvements in explainability since implementing AI SOC tools: 3\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 4\n*   I have observed instances of high false positive rates in AI SOC tools: 3\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 4\n*   I have observed improvements in data integration since implementing AI SOC tools: 3\n\n**6:**\n\n*   AI tools have been helpful to me: 3\n*   I am confident in the accuracy and completeness of the data used by AI SOC tools: 2\n*   I have experienced challenges related to the quality of data used by AI SOC tools: 4\n*   Since implementing AI SOC tools I have observed improvements in data quality: 2\n*   I have observed a lot of false positives or false negatives resulting from poor data quality in AI SOC tools: 5\n*   Explainability is important in the context of AI SOC tools: 5\n*   I have experienced challenges related to the lack of explainability in AI SOC tools: 5\n*   I have observed limitations or gaps in the results generated by AI SOC tools due to the lack of explainability: 5\n*   I have observed improvements in explainability since implementing AI SOC tools: 1\n*   Since implementing AI SOC tools I have observed improvements in threat detection and response: 3\n*   I have observed instances of high false positive rates in AI SOC tools: 5\n*   I have observed that the process of integrating data from various sources into AI SOC tools is quite complex: 5\n*   I have observed improvements in data integration since implementing AI SOC tools: 1\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.022556889882235653,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 1676,
+                    "prompt_token_count": 1535,
+                    "total_token_count": 3211
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        }
+    },
+    "NEXT_MESSAGES": {
+        "(Q30)": {
+            "question": "(Q30) In your professional opinion, what are the key benefits of using AI SOC tools over traditional SOC tools?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our six SOC experts would answer question Q30:\n\n**Q30.1 (Person 1 - Security Analyst):** AI SOC tools can help reduce the number of false positives, which saves me time investigating alerts that aren't real threats. They can also automate some of the more repetitive tasks, like initial triage, so I can focus on more complex investigations. Hopefully, that would help improve our TTR.\n\n**Q30.2 (Person 2 - Cybersecurity Specialist):** The key benefit for me is enhanced threat detection. Traditional rule-based systems struggle with novel or subtle attacks. AI can learn normal behavior and identify anomalies that would be missed by those rules, especially in an industrial environment like ours. Also, the automation AI provides in incident response is invaluable.\n\n**Q30.3 (Person 3 - Cyber Threat Intelligence/Former SOC Manager):** From a managerial perspective, AI offers significant improvements in efficiency and scalability. It allows us to handle larger volumes of data and alerts with the same or fewer resources. AI can also surface hidden patterns in threat intelligence data, allowing us to proactively anticipate and mitigate risks. Ultimately, it\u2019s about increasing the effectiveness of our security posture, and providing valuable insight to the business.\n\n**Q30.4 (Person 4 - SOC Manager):** For a smaller SOC like ours, AI helps level the playing field. We don't have the resources to hire a large team of highly specialized analysts. AI-powered tools can augment our capabilities, providing advanced threat detection and automated response features that we wouldn't otherwise have. However, for us, AI should be really easy to use and integrate to be of value.\n\n**Q30.5 (Person 5 - Security Investigator):** I think the biggest advantage is the ability to correlate data from multiple sources more effectively. AI can analyze logs, network traffic, and endpoint data to build a more complete picture of a potential threat. This allows for more accurate investigations and faster responses.\n\n**Q30.6 (Person 6 - SOC Manager):** For us, the predictive aspect is crucial. After experiencing an incident, we are really looking at how AI can help us anticipate future attacks by identifying patterns and vulnerabilities. Additionally, the promise of faster and more effective incident response through AI-driven automation is extremely appealing, especially when you consider the pressure of meeting TTR goals post-incident.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.6641013793945313,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 500,
+                    "prompt_token_count": 1300,
+                    "total_token_count": 1800
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q31)": {
+            "question": "(Q31) In your professional opinion, are there any drawbacks or limitations in using AI SOC tools?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the perspectives of our six SOC experts on the drawbacks and limitations of using AI SOC tools:\n\n1.  (Q31) Yes, absolutely. Over-reliance can lead to skill fade in junior analysts. Also, AI bias is a concern if the training data isn't representative or is inherently biased. The \"black box\" nature of some AI also makes it hard to understand *why* a decision was made, hindering trust and making it difficult to refine rules or adjust thresholds. Finally, initial investment and ongoing maintenance costs can be substantial.\n\n2.  (Q31) Definitely. One major drawback is the potential for AI to generate false positives or miss critical threats if not properly trained or configured for our specific environment. There's also the issue of explainability \u2013 understanding *why* an AI made a particular decision is crucial for effective incident response, and some AI solutions lack transparency. Dependency on AI and lack of human oversight may increase impact of novel attacks, especially attacks targeting the AI model itself.\n\n3.  (Q31) Yes, several. A significant drawback is the dependency on high-quality data. AI is only as good as the data it's trained on, so insufficient or biased data can lead to inaccurate or incomplete analysis. The lack of explainability in some AI algorithms (the \"black box\" problem) makes it difficult to understand the rationale behind a decision, which can hinder trust and acceptance by security analysts. We need to understand the \"why\". Cost can also be an obstacle and scalability of systems and data is a point to consider for a real-world application.\n\n4.  (Q31) I see a few. First, the initial investment and integration costs can be a barrier for some organizations, especially in the public sector. Second, AI requires constant monitoring and fine-tuning to maintain accuracy, and that can be resource-intensive. Finally, while AI can automate many tasks, it can\u2019t replace human intuition and critical thinking entirely, especially in complex or novel attack scenarios.\n\n5.  (Q31) Yes, the main limitation I see is the \"black box\" problem. It's sometimes hard to understand how the AI arrived at a conclusion, which makes it difficult to explain findings to other teams or stakeholders. Also, AI can sometimes struggle with context, especially in healthcare where the same activity might be normal in one situation and suspicious in another.\n\n6.  (Q31) Absolutely. We've learned the hard way that AI isn't a silver bullet. One major issue is over-reliance and potentially a false sense of security. AI needs to be constantly monitored and refined, and it's still vulnerable to adversarial attacks (AI attacking AI). The high initial costs and the need for specialized expertise to maintain AI systems are also significant drawbacks. The biggest I see is that it is only as good as the data it is trained on - and that is especially difficult when dealing with constantly evolving threats.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.7521676456227022,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 612,
+                    "prompt_token_count": 1297,
+                    "total_token_count": 1909
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q32)": {
+            "question": "(Q32) As a professional, what concerns do you have about the ethical implications of using AI tools in a SOC environment?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our six SOC experts would answer the question about ethical concerns regarding AI in the SOC:\n\n**Q32. Ethical Implications of AI in SOCs:**\n\n1.  **Person1:** My biggest concern is bias in the AI algorithms. If the training data isn't representative, the AI might miss threats targeting specific groups or systems, or even falsely flag activity from certain regions as malicious. Also, the lack of transparency - it's hard to understand why AI makes certain decisions, making it difficult to validate and trust its recommendations. It's a black box.\n\n2.  **Person2:** I'm worried about the potential for job displacement. While AI can automate tasks, it could also lead to a reduction in the number of human analysts. We need to think about how to reskill or upskill our workforce to adapt to these changes. Also, accountability is a gray area. Who's responsible when an AI makes a mistake that leads to a security breach?\n\n3.  **Person3:** Data privacy is paramount. AI models require large datasets to train effectively. We need to ensure that we are handling sensitive data responsibly, anonymizing it where possible, and complying with relevant regulations like GDPR or CCPA. Over-reliance on AI without human oversight could also lead to complacency and missed subtle cues indicating a sophisticated attack.\n\n4.  **Person4:** I worry that using AI could lead to a decrease in human skills over time. If we rely too much on AI, we might lose the ability to think critically and analyze situations independently. This is especially concerning when dealing with novel or unexpected attacks that AI hasn't been trained on.\n\n5.  **Person5:** My concern revolves around the explainability and transparency of AI's decision-making process. It's crucial to understand why an AI tool flags a particular event as suspicious. Without this insight, it's hard to trust the tool's judgment, especially in sensitive sectors like healthcare where incorrect security alerts could have serious consequences.\n\n6.  **Person6:** Given our recent incident, I'm acutely aware of the potential for AI to be exploited by attackers. They could poison the training data, causing the AI to misclassify malicious activity as benign, or they could use AI to automate and scale their attacks, making them harder to detect. The potential for \"AI arms race\" between attackers and defenders is a major concern. We need robust validation and adversarial testing.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.5979652254006608,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 506,
+                    "prompt_token_count": 1302,
+                    "total_token_count": 1808
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q33)": {
+            "question": "(Q33) In the following statements, rate what applies to you on a scale from 1 to 5, where 1 is the least and 5 is the most you agreed with: There are multiple dashboards and screens I have to monitor in order to see an alert, I use my own scripts to handle an incident, Visualizations help me in incident detecting and handling.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers to the provided statements, rated from 1 to 5 (1 being least agreed with, 5 being most agreed with), from each of the six SOC experts:\n\n**(Q33) There are multiple dashboards and screens I have to monitor in order to see an alert:**\n\n*   **1:** 3\n*   **2:** 4\n*   **3:** 3\n*   **4:** 2\n*   **5:** 2\n*   **6:** 4\n\n**(Q33) I use my own scripts to handle an incident:**\n\n*   **1:** 2\n*   **2:** 3\n*   **3:** 4\n*   **4:** 1\n*   **5:** 3\n*   **6:** 2\n\n**(Q33) Visualizations help me in incident detecting and handling:**\n\n*   **1:** 5\n*   **2:** 5\n*   **3:** 5\n*   **4:** 4\n*   **5:** 5\n*   **6:** 5\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.11422429765973773,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 238,
+                    "prompt_token_count": 1353,
+                    "total_token_count": 1591
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q34)": {
+            "question": "(Q34) How do you stay updated on the latest security threats, vulnerabilities, and trends? Check all that apply: I do not, I read white papers and technical reports, I read articles, I read tweets / social media, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds, RSS feeds, I\u2019d rather not say, or Other",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our 6 SOC experts would answer question Q34:\n\n1.  Q34: I read articles, I read tweets / social media, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds, RSS feeds\n2.  Q34: I read white papers and technical reports, I read articles, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds.\n3.  Q34: I read white papers and technical reports, I read articles, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds, RSS feeds\n4.  Q34: I read white papers and technical reports, I read articles, Through integrated Threat Intelligence and Vulnerability feeds.\n5.  Q34: I read articles, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds, RSS feeds.\n6.  Q34: I read articles, I attend seminars, Through integrated Threat Intelligence and Vulnerability feeds, RSS feeds.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.11860149075286557,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 198,
+                    "prompt_token_count": 1348,
+                    "total_token_count": 1546
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q35)": {
+            "question": "(Q35) How do you stay updated on the new security technologies and best practices? Check all that apply: I do not, I read articles, I read technical reports, I attend seminars, I read scientific papers, I\u2019d rather not say, or Other",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the responses from our six SOC experts on how they stay updated on security technologies and best practices:\n\n1.  (Q35) I read articles, I read technical reports, I attend seminars.\n2.  (Q35) I read articles, I read technical reports, I attend seminars, Other (industry conferences).\n3.  (Q35) I read articles, I read technical reports, I attend seminars, I read scientific papers.\n4.  (Q35) I read articles, I read technical reports, I attend seminars.\n5.  (Q35) I read articles, I read technical reports, I attend seminars.\n6.  (Q35) I read articles, I read technical reports, I attend seminars, Other (Vendor briefings and product demos).\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.15427511138034006,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 173,
+                    "prompt_token_count": 1330,
+                    "total_token_count": 1503
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q36)": {
+            "question": "(Q36) Are there any areas where you feel our SOC is understaffed or under-resourced?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the perspectives of our six SOC experts on the question of understaffing or under-resourcing within their respective SOC environments:\n\n**Q36) Are there any areas where you feel your SOC is understaffed or under-resourced?**\n\n1.  **Person 1 (Security Analyst, Greece):** \"Yes, I think we could use more Tier 2 analysts. We spend a lot of time on initial triage, and more experienced analysts would help with quicker and more effective investigation of complex alerts. Automation tooling also feels a bit lacking; we could use more investment there.\"\n\n2.  **Person 2 (Cybersecurity Specialist, Energy Multinational):** \"Definitely. While we have a decent team, the sheer volume and complexity of threats facing a large energy company require more specialized expertise in areas like OT/ICS security. We could also benefit from more advanced threat hunting platforms and dedicated threat intelligence analysts. We're constantly playing catch-up with new attack vectors.\"\n\n3.  **Person 3 (Cyber Threat Intelligence/Former SOC Manager, Finance, Switzerland):** \"While our team is currently appropriately staffed, the ever-evolving threat landscape demands constant upskilling. Maintaining proficiency in emerging technologies and advanced attack techniques requires ongoing investment in training and specialized tools. Specifically, investment in advanced AI/ML-powered threat intelligence platforms could significantly improve our proactive threat detection capabilities.\"\n\n4.  **Person 4 (SOC Manager, Government, Netherlands):** \"Given our relatively low alert volume, staffing levels are adequate. However, resources for continuous improvement and proactive threat hunting are limited. We need more budget for specialized training and tools to enhance our ability to anticipate and prevent attacks, rather than just react to them.\"\n\n5.  **Person 5 (Security Investigator, Healthcare, Multi-national):** \"Yes, definitely. We're spread thin across multiple countries and the alert handling process should be better documented as well as tools being incorporated for handling alerts for each region. Also, we need more people with skills across the diverse systems in our environment so knowledge is not so centralised.\"\n\n6.  **Person 6 (SOC Manager, Healthcare, Global):** \"Yes, absolutely. Even though we have a global presence, we are still struggling with understaffing and a lack of resources, particularly in areas of data science. We also need more investment in tools like XDR for prediction in our SOC. I believe it is partly the cause of the intrusion we suffered in the past months.\"\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.7781159799682382,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 519,
+                    "prompt_token_count": 1299,
+                    "total_token_count": 1818
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q37)": {
+            "question": "(Q37) In the following statements, please indicate the state that applies to you as a professional. Options include:  Never, Rarely, Sometimes, Most of the time, or Always. Statements: I handle the multi-tasking and the time pressure of incident management, I keep up with the volume of security alerts and incidents, I can differentiate at a glance between a false positive and a true positive alert, I am confident in the decision-making process I follow regarding an incident handling, I keep track of processes by using my memory, I rely on my experience to handle security incidents, I am overwhelmed by the many different procedures I have to follow during an incident.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here are the answers from our six SOC experts to the provided statements, using the specified format:\n\n(Q37)\n\n1.  **Person1:**\n    *   I handle the multi-tasking and the time pressure of incident management: Sometimes\n    *   I keep up with the volume of security alerts and incidents: Sometimes\n    *   I can differentiate at a glance between a false positive and a true positive alert: Sometimes\n    *   I am confident in the decision-making process I follow regarding an incident handling: Most of the time\n    *   I keep track of processes by using my memory: Sometimes\n    *   I rely on my experience to handle security incidents: Most of the time\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Sometimes\n\n2.  **Person2:**\n    *   I handle the multi-tasking and the time pressure of incident management: Most of the time\n    *   I keep up with the volume of security alerts and incidents: Sometimes\n    *   I can differentiate at a glance between a false positive and a true positive alert: Most of the time\n    *   I am confident in the decision-making process I follow regarding an incident handling: Most of the time\n    *   I keep track of processes by using my memory: Rarely\n    *   I rely on my experience to handle security incidents: Most of the time\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Rarely\n\n3.  **Person3:**\n    *   I handle the multi-tasking and the time pressure of incident management: Always\n    *   I keep up with the volume of security alerts and incidents: Most of the time\n    *   I can differentiate at a glance between a false positive and a true positive alert: Always\n    *   I am confident in the decision-making process I follow regarding an incident handling: Always\n    *   I keep track of processes by using my memory: Rarely\n    *   I rely on my experience to handle security incidents: Always\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Never\n\n4.  **Person4:**\n    *   I handle the multi-tasking and the time pressure of incident management: Most of the time\n    *   I keep up with the volume of security alerts and incidents: Always\n    *   I can differentiate at a glance between a false positive and a true positive alert: Most of the time\n    *   I am confident in the decision-making process I follow regarding an incident handling: Always\n    *   I keep track of processes by using my memory: Rarely\n    *   I rely on my experience to handle security incidents: Most of the time\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Never\n\n5.  **Person5:**\n    *   I handle the multi-tasking and the time pressure of incident management: Most of the time\n    *   I keep up with the volume of security alerts and incidents: Always\n    *   I can differentiate at a glance between a false positive and a true positive alert: Sometimes\n    *   I am confident in the decision-making process I follow regarding an incident handling: Most of the time\n    *   I keep track of processes by using my memory: Sometimes\n    *   I rely on my experience to handle security incidents: Most of the time\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Rarely\n\n6.  **Person6:**\n    *   I handle the multi-tasking and the time pressure of incident management: Most of the time\n    *   I keep up with the volume of security alerts and incidents: Sometimes\n    *   I can differentiate at a glance between a false positive and a true positive alert: Most of the time\n    *   I am confident in the decision-making process I follow regarding an incident handling: Most of the time\n    *   I keep track of processes by using my memory: Sometimes\n    *   I rely on my experience to handle security incidents: Most of the time\n    *   I am overwhelmed by the many different procedures I have to follow during an incident: Sometimes\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.02830252896691854,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 899,
+                    "prompt_token_count": 1411,
+                    "total_token_count": 2310
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q38)": {
+            "question": "(Q38) Rate the following statements based on your professional opinion on a scale from 1 to 5, where 1 is the least and 5 is the most you agreed with, or 'I don\u2019t know' , or 'I\u2019d rather not say' for any items you prefer not to answer:  I am comfortable with the idea of using AI tools, I am afraid of AI, I don\u2019t trust the output of an AI model, I need AI tools if I consider the number of incidents I deal with every day, I think that AI tools are a threat to job security in the SOC industry, I am concerned about the ethical and legal implications of using AI in SOC, I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI, I am concerned about the high false positive rate in AI SOC tools, I am concerned about the high false negative rate in AI SOC tools, I am concerned about cyber adversaries utilizing AI in attacks, AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions, Human analysts can detect more effectively a suspicious activity compared to AI, Human analysts can investigate more effectively a suspicious activity compared to AI, Human analysts can remediate more effectively a suspicious activity compared to AI, AI solutions can be complex and difficult to understand, Explainability is important in the context of AI SOC tools, AI tools are expensive to develop and deploy, It is hard to maintain AI tools, Developing and deploying AI solutions requires specialized skills and expertise, Outsourcing the development and deployment of AI solutions can be expensive, AI tools lead to lack of storage in a SOC, AI models require significant computing resources to operate effectively, AI tools are not accurate in incident detection, AI tools lead to difficult data integration, AI tools lead to poor data quality, AI solutions require large amounts of high-quality data for training and testing, Integrating AI solutions into existing SOC workflows and processes is challenging, There are legal or regulatory constraints in my organization regarding the use of AI, AI models can be biased if they are not trained on real-world data, There are limited use cases which are applicable with AI.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Okay, here are the answers to question Q38 from our team of six SOC experts, reflecting their diverse viewpoints and backgrounds:\n\n**Q38**\n\nHere are the answers to each statement, rated on a scale of 1-5 (1=Least Agree, 5=Most Agree), \"I don't know\", or \"I'd rather not say\".\n\n**Person 1 (Tier 1 Security Analyst, Greece):**\n\n*   I am comfortable with the idea of using AI tools: 4\n*   I am afraid of AI: 2\n*   I don\u2019t trust the output of an AI model: 3\n*   I need AI tools if I consider the number of incidents I deal with every day: 4\n*   I think that AI tools are a threat to job security in the SOC industry: 3\n*   I am concerned about the ethical and legal implications of using AI in SOC: 3\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 3\n*   I am concerned about the high false positive rate in AI SOC tools: 4\n*   I am concerned about the high false negative rate in AI SOC tools: 3\n*   I am concerned about cyber adversaries utilizing AI in attacks: 4\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 4\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 3\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 4\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 4\n*   AI solutions can be complex and difficult to understand: 4\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 4\n*   It is hard to maintain AI tools: 3\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 4\n*   AI tools lead to lack of storage in a SOC: 2\n*   AI models require significant computing resources to operate effectively: 4\n*   AI tools are not accurate in incident detection: 3\n*   AI tools lead to difficult data integration: 3\n*   AI tools lead to poor data quality: 2\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 4\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 2\n*   AI models can be biased if they are not trained on real-world data: 5\n*   There are limited use cases which are applicable with AI: 2\n\n**Person 2 (Cybersecurity Specialist, Energy Multinational):**\n\n*   I am comfortable with the idea of using AI tools: 5\n*   I am afraid of AI: 1\n*   I don\u2019t trust the output of an AI model: 2\n*   I need AI tools if I consider the number of incidents I deal with every day: 5\n*   I think that AI tools are a threat to job security in the SOC industry: 2\n*   I am concerned about the ethical and legal implications of using AI in SOC: 4\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 5\n*   I am concerned about the high false positive rate in AI SOC tools: 3\n*   I am concerned about the high false negative rate in AI SOC tools: 4\n*   I am concerned about cyber adversaries utilizing AI in attacks: 5\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 5\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 2\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 3\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 3\n*   AI solutions can be complex and difficult to understand: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 4\n*   It is hard to maintain AI tools: 4\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 3\n*   AI tools lead to lack of storage in a SOC: 2\n*   AI models require significant computing resources to operate effectively: 5\n*   AI tools are not accurate in incident detection: 2\n*   AI tools lead to difficult data integration: 3\n*   AI tools lead to poor data quality: 3\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 4\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 4\n*   AI models can be biased if they are not trained on real-world data: 4\n*   There are limited use cases which are applicable with AI: 2\n\n**Person 3 (Cyber Threat Intelligence / Former SOC Manager, Financial Industry, Switzerland):**\n\n*   I am comfortable with the idea of using AI tools: 5\n*   I am afraid of AI: 1\n*   I don\u2019t trust the output of an AI model: 2\n*   I need AI tools if I consider the number of incidents I deal with every day: 4\n*   I think that AI tools are a threat to job security in the SOC industry: 1\n*   I am concerned about the ethical and legal implications of using AI in SOC: 4\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 4\n*   I am concerned about the high false positive rate in AI SOC tools: 3\n*   I am concerned about the high false negative rate in AI SOC tools: 3\n*   I am concerned about cyber adversaries utilizing AI in attacks: 5\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 5\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 2\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 3\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 3\n*   AI solutions can be complex and difficult to understand: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 3\n*   It is hard to maintain AI tools: 3\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 2\n*   AI tools lead to lack of storage in a SOC: 1\n*   AI models require significant computing resources to operate effectively: 4\n*   AI tools are not accurate in incident detection: 2\n*   AI tools lead to difficult data integration: 2\n*   AI tools lead to poor data quality: 2\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 3\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 5\n*   AI models can be biased if they are not trained on real-world data: 4\n*   There are limited use cases which are applicable with AI: 1\n\n**Person 4 (SOC Manager, Governmental Body, Netherlands):**\n\n*   I am comfortable with the idea of using AI tools: 4\n*   I am afraid of AI: 2\n*   I don\u2019t trust the output of an AI model: 4\n*   I need AI tools if I consider the number of incidents I deal with every day: 2\n*   I think that AI tools are a threat to job security in the SOC industry: 3\n*   I am concerned about the ethical and legal implications of using AI in SOC: 5\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 5\n*   I am concerned about the high false positive rate in AI SOC tools: 3\n*   I am concerned about the high false negative rate in AI SOC tools: 3\n*   I am concerned about cyber adversaries utilizing AI in attacks: 4\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 4\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 4\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 5\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 5\n*   AI solutions can be complex and difficult to understand: 4\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 4\n*   It is hard to maintain AI tools: 4\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 4\n*   AI tools lead to lack of storage in a SOC: 2\n*   AI models require significant computing resources to operate effectively: 4\n*   AI tools are not accurate in incident detection: 3\n*   AI tools lead to difficult data integration: 3\n*   AI tools lead to poor data quality: 3\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 5\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 5\n*   AI models can be biased if they are not trained on real-world data: 5\n*   There are limited use cases which are applicable with AI: 3\n\n**Person 5 (Tier 2 Security Investigator, Healthcare, Multi-National):**\n\n*   I am comfortable with the idea of using AI tools: 3\n*   I am afraid of AI: 3\n*   I don\u2019t trust the output of an AI model: 4\n*   I need AI tools if I consider the number of incidents I deal with every day: 3\n*   I think that AI tools are a threat to job security in the SOC industry: 3\n*   I am concerned about the ethical and legal implications of using AI in SOC: 4\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 4\n*   I am concerned about the high false positive rate in AI SOC tools: 4\n*   I am concerned about the high false negative rate in AI SOC tools: 4\n*   I am concerned about cyber adversaries utilizing AI in attacks: 5\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 5\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 4\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 4\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 4\n*   AI solutions can be complex and difficult to understand: 5\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 5\n*   It is hard to maintain AI tools: 5\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 5\n*   AI tools lead to lack of storage in a SOC: 3\n*   AI models require significant computing resources to operate effectively: 5\n*   AI tools are not accurate in incident detection: 4\n*   AI tools lead to difficult data integration: 4\n*   AI tools lead to poor data quality: 4\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 5\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 4\n*   AI models can be biased if they are not trained on real-world data: 5\n*   There are limited use cases which are applicable with AI: 4\n\n**Person 6 (SOC Manager, Healthcare, Global):**\n\n*   I am comfortable with the idea of using AI tools: 5\n*   I am afraid of AI: 1\n*   I don\u2019t trust the output of an AI model: 3\n*   I need AI tools if I consider the number of incidents I deal with every day: 4\n*   I think that AI tools are a threat to job security in the SOC industry: 2\n*   I am concerned about the ethical and legal implications of using AI in SOC: 4\n*   I am concerned about the regulatory compliance and the alignment to guidelines that my organisation has to follow regarding the use of AI: 5\n*   I am concerned about the high false positive rate in AI SOC tools: 4\n*   I am concerned about the high false negative rate in AI SOC tools: 3\n*   I am concerned about cyber adversaries utilizing AI in attacks: 5\n*   AI models can be vulnerable to adversarial attacks because the model is manipulated and fed malicious data leading to incorrect decisions: 5\n*   Human analysts can detect more effectively a suspicious activity compared to AI: 3\n*   Human analysts can investigate more effectively a suspicious activity compared to AI: 3\n*   Human analysts can remediate more effectively a suspicious activity compared to AI: 3\n*   AI solutions can be complex and difficult to understand: 3\n*   Explainability is important in the context of AI SOC tools: 5\n*   AI tools are expensive to develop and deploy: 4\n*   It is hard to maintain AI tools: 4\n*   Developing and deploying AI solutions requires specialized skills and expertise: 5\n*   Outsourcing the development and deployment of AI solutions can be expensive: 4\n*   AI tools lead to lack of storage in a SOC: 2\n*   AI models require significant computing resources to operate effectively: 5\n*   AI tools are not accurate in incident detection: 3\n*   AI tools lead to difficult data integration: 3\n*   AI tools lead to poor data quality: 3\n*   AI solutions require large amounts of high-quality data for training and testing: 5\n*   Integrating AI solutions into existing SOC workflows and processes is challenging: 4\n*   There are legal or regulatory constraints in my organization regarding the use of AI: 4\n*   AI models can be biased if they are not trained on real-world data: 5\n*   There are limited use cases which are applicable with AI: 2\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.02963227518335637,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 3357,
+                    "prompt_token_count": 1722,
+                    "total_token_count": 5079
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q39)": {
+            "question": "(Q39) In your professional opinion, what do you think AI is capable of? Rate the following statements based on your professional opinion on a scale from 1 to 5, where 1 is the least and 5 is the most you agreed with, or 'I don\u2019t know' , or 'I\u2019d rather not say' for any items you prefer not to answer:  Fully replace analysts / replace the need for human professionals, Helping analysts, Reduce workload, Affect decision-making process, Replace human decision-making, Support and augment human decision-making, Replace human intuition, Evolve the role of human professionals, Affect team's dynamics, Affect team collaboration, Improve overall security posture, Introduce new risks.",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our SOC experts would respond to question Q39:\n\n*   **1. (Q39) Person1 (Security Analyst, Tier 1):** Fully replace analysts: 1, Helping analysts: 5, Reduce workload: 5, Affect decision-making process: 4, Replace human decision-making: 2, Support and augment human decision-making: 5, Replace human intuition: 1, Evolve the role of human professionals: 4, Affect team's dynamics: 3, Affect team collaboration: 3, Improve overall security posture: 4, Introduce new risks: 4.\n*   **2. (Q39) Person2 (Cybersecurity Specialist):** Fully replace analysts: 2, Helping analysts: 5, Reduce workload: 5, Affect decision-making process: 4, Replace human decision-making: 3, Support and augment human decision-making: 5, Replace human intuition: 2, Evolve the role of human professionals: 5, Affect team's dynamics: 4, Affect team collaboration: 4, Improve overall security posture: 5, Introduce new risks: 4.\n*   **3. (Q39) Person3 (Cyber Threat Intelligence / Former SOC Manager):** Fully replace analysts: 1, Helping analysts: 5, Reduce workload: 5, Affect decision-making process: 4, Replace human decision-making: 2, Support and augment human decision-making: 5, Replace human intuition: 1, Evolve the role of human professionals: 5, Affect team's dynamics: 3, Affect team collaboration: 4, Improve overall security posture: 5, Introduce new risks: 5.\n*   **4. (Q39) Person4 (SOC Manager):** Fully replace analysts: 1, Helping analysts: 5, Reduce workload: 4, Affect decision-making process: 3, Replace human decision-making: 2, Support and augment human decision-making: 5, Replace human intuition: 1, Evolve the role of human professionals: 4, Affect team's dynamics: 3, Affect team collaboration: 3, Improve overall security posture: 4, Introduce new risks: 3.\n*   **5. (Q39) Person5 (Security Investigator, Tier 2):** Fully replace analysts: 2, Helping analysts: 4, Reduce workload: 4, Affect decision-making process: 3, Replace human decision-making: 2, Support and augment human decision-making: 5, Replace human intuition: 2, Evolve the role of human professionals: 4, Affect team's dynamics: 3, Affect team collaboration: 3, Improve overall security posture: 4, Introduce new risks: 4.\n*   **6. (Q39) Person6 (SOC Manager):** Fully replace analysts: 1, Helping analysts: 5, Reduce workload: 5, Affect decision-making process: 5, Replace human decision-making: 2, Support and augment human decision-making: 5, Replace human intuition: 1, Evolve the role of human professionals: 5, Affect team's dynamics: 4, Affect team collaboration: 4, Improve overall security posture: 5, Introduce new risks: 5.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.049564324173272827,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 714,
+                    "prompt_token_count": 1424,
+                    "total_token_count": 2138
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        },
+        "(Q40)": {
+            "question": "(Q40) How do you think the use of AI tools will impact the skills and expertise needed by SOC professionals?",
+            "response": {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "video_metadata": null,
+                                    "thought": null,
+                                    "code_execution_result": null,
+                                    "executable_code": null,
+                                    "file_data": null,
+                                    "function_call": null,
+                                    "function_response": null,
+                                    "inline_data": null,
+                                    "text": "Here's how our six SOC experts would likely answer question Q40:\n\n1.  **Q40** AI will definitely shift the focus. Tier 1 analysts might need less hands-on investigation skills in some areas, but more skills in interpreting AI output, understanding its limitations, and knowing when to escalate. Overall, we'll need people who can validate AI findings and think critically. There will be a greater need for skills related to tuning, retraining and improving AI models.\n2.  **Q40** I agree. The impact will be significant. While AI can automate many mundane tasks, it requires SOC professionals to develop expertise in areas like AI model management, algorithm explainability, and understanding the biases that might exist within AI-driven systems. Furthermore, soft skills like critical thinking and communication will be crucial for interpreting AI insights and communicating them to stakeholders.\n3.  **Q40** AI will elevate the required skill set. Think less about alert fatigue and more about strategic analysis. SOC professionals will need a stronger understanding of data science principles, machine learning algorithms, and threat modeling to effectively leverage AI and interpret its outputs. We'll need people who can design and optimize AI-driven security workflows. The focus shifts from reacting to alerts to proactively hunting for threats and improving the overall security posture using AI-driven insights.\n4.  **Q40** I anticipate a change, but not a complete replacement. AI can assist with tasks like anomaly detection and threat prioritization, but SOC professionals will still need the skills to investigate complex incidents, understand the context behind alerts, and make informed decisions based on the AI's recommendations. Knowing how to interpret the \u201cwhy\u201d behind an AI finding will be a key skill.\n5.  **Q40** From my experience, AI will allow us to focus on more complex investigations, and reduce the time spent on repetitive tasks. It will probably raise the barrier of entry to become a SOC professional since people need to be able to understand the AI output and to correlate it with their knowledge. I also think that the continuous learning required to stay on top of the new AI-related trends will be very important.\n6.  **Q40** I believe AI will require SOC professionals to upskill in several areas. Not only will they need to understand how to interpret AI-driven insights and make informed decisions based on those insights, but they will also need to possess skills in areas such as AI model management, bias detection, and adversarial AI. I think that traditional security skills will continue to be valuable, but professionals will need to complement these skills with a new set of AI-related competencies.\n"
+                                }
+                            ],
+                            "role": "model"
+                        },
+                        "citation_metadata": null,
+                        "finish_message": null,
+                        "token_count": null,
+                        "avg_logprobs": -0.8538542247953869,
+                        "finish_reason": "STOP",
+                        "grounding_metadata": null,
+                        "index": null,
+                        "logprobs_result": null,
+                        "safety_ratings": null
+                    }
+                ],
+                "create_time": null,
+                "response_id": null,
+                "model_version": "gemini-2.0-flash",
+                "prompt_feedback": null,
+                "usage_metadata": {
+                    "cached_content_token_count": null,
+                    "candidates_token_count": 546,
+                    "prompt_token_count": 1300,
+                    "total_token_count": 1846
+                },
+                "automatic_function_calling_history": [],
+                "parsed": null
+            }
+        }
+    }
+}

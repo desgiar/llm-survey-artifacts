@@ -1,0 +1,914 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Experiment 1 Report Builder (Generalized, Artifacts-Ready)
+
+Inputs:
+- --input-dir: base dir (e.g., contains survey.csv and/or precomputed aggregated outputs)
+- --question-types: JSON or CSV mapping (QID -> type), types in {categorical, multiple, likert, open}
+- optional pre-existing subdirs under input-dir:
+    run_level/, metrics_raw/, aggregated/, aggregated_distributions/, metrics_aggregated/, open_gsa/, distributions_raw/
+
+Outputs (under --out-dir):
+- reports/exp1/*.csv
+- figures/exp1/*.pdf (or png if --fig-format=png)
+
+Figures are USENIX-like: Times 10pt, no titles, 2-column sizes, vector PDF by default.
+"""
+
+import argparse
+import os
+import re
+import json
+from pathlib import Path
+from collections import defaultdict, Counter
+from typing import Dict, Any, List
+
+import numpy as np
+import pandas as pd
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+
+# ------------------------ CLI & config ------------------------
+
+def load_question_types(path: Path) -> Dict[str, str]:
+    """
+    Load a mapping QID -> type.
+    Accepts .json or .csv:
+      - JSON: {"Q1":"categorical","Q2":"multiple",...}
+      - CSV with headers: QID,type
+    """
+    if not path or not path.exists():
+        return {}
+    if path.suffix.lower() == ".json":
+        return json.loads(path.read_text(encoding="utf-8"))
+    if path.suffix.lower() == ".csv":
+        df = pd.read_csv(path)
+        out = {}
+        for _, row in df.iterrows():
+            q = str(row["QID"]).strip()
+            t = str(row["type"]).strip().lower()
+            out[q] = t
+        return out
+    raise ValueError(f"Unsupported question-types file: {path}")
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description="Build Experiment 1 reports (generalized, no hardcoded paths).")
+    p.add_argument("--input-dir", required=True,
+                   help='Base input directory (e.g., "YOUR_PATH/inputs").')
+    p.add_argument("--out-dir",    required=True,
+                   help='Base output directory (e.g., "YOUR_PATH/out").')
+    p.add_argument("--question-types", required=False, default=None,
+                   help='Path to QID->type mapping (JSON or CSV).')
+    p.add_argument("--fig-format", default="pdf", choices=["pdf","png"],
+                   help="Figure format (default: pdf).")
+    p.add_argument("--model-label-map", default=None,
+                   help="Optional JSON file mapping raw model ids to pretty labels.")
+    return p.parse_args()
+
+args = parse_args()
+INPUT_DIR = Path(args.input_dir)
+OUT_BASE  = Path(args.out_dir)
+QUESTION_TYPES: Dict[str, str] = load_question_types(Path(args.question_types)) if args.question_types else {}
+MODEL_LABEL_MAP: Dict[str, str] = {}
+if args.model_label_map:
+    p_map = Path(args.model_label_map)
+    if p_map.exists():
+        MODEL_LABEL_MAP = json.loads(p_map.read_text(encoding="utf-8"))
+
+# I/O subdirs
+REPORT_DIR = OUT_BASE / "reports" / "exp1"
+FIG_DIR    = OUT_BASE / "figures" / "exp1"
+
+RUN_LEVEL_DIR          = INPUT_DIR / "run_level"
+METRICS_RAW_DIR        = INPUT_DIR / "metrics_raw"
+AGGREGATED_DIR         = INPUT_DIR / "aggregated"
+AGG_DISTRIBUTIONS_DIR  = INPUT_DIR / "aggregated_distributions"
+METRICS_AGG_DIR        = INPUT_DIR / "metrics_aggregated"
+OPEN_GSA_DIR           = INPUT_DIR / "open_gsa"
+DIST_RAW_DIR           = INPUT_DIR / "distributions_raw"
+
+for d in (REPORT_DIR, FIG_DIR):
+    d.mkdir(parents=True, exist_ok=True)
+
+def pretty_model(name: str) -> str:
+    return MODEL_LABEL_MAP.get(name, name)
+
+# ------------------------ Plot style ------------------------
+
+FIG_FORMAT = args.fig_format
+COL_WIDTH_IN  = 3.25
+FULL_WIDTH_IN = 7.00
+
+mpl.rcParams.update({
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "Times", "Nimbus Roman No9 L", "DejaVu Serif"],
+    "font.size": 10,
+    "axes.labelsize": 10,
+    "xtick.labelsize": 9,
+    "ytick.labelsize": 9,
+    "legend.fontsize": 9,
+    "figure.titlesize": 10,
+    "axes.titlesize": 10,
+    "lines.linewidth": 1.0,
+    "pdf.fonttype": 42,
+    "ps.fonttype": 42,
+})
+
+def newfig(width="col", ratio=0.62):
+    w = COL_WIDTH_IN if width == "col" else FULL_WIDTH_IN
+    h = w * ratio
+    fig, ax = plt.subplots(figsize=(w, h))
+    return fig, ax
+
+def prep_axes(ax, xlabel=None, ylabel=None, grid=False):
+    if xlabel: ax.set_xlabel(xlabel)
+    if ylabel: ax.set_ylabel(ylabel)
+    if grid: ax.grid(True, linewidth=0.5, alpha=0.3)
+    for spine in ("top", "right"):
+        ax.spines[spine].set_visible(False)
+
+def save_fig(fig, name, tight=True):
+    out = Path(FIG_DIR) / (Path(name).stem + f".{FIG_FORMAT}")
+    if tight:
+        fig.savefig(out, bbox_inches="tight", pad_inches=0.01)
+    else:
+        fig.savefig(out)
+    plt.close(fig)
+    print(f"[fig] {out}")
+
+# ------------------------ Utilities ------------------------
+
+def load_json(path: Path) -> Any:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+def write_json(path: Path, payload: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+
+def list_models_in_folder(folder: Path) -> List[str]:
+    if not folder.exists():
+        return []
+    return sorted([p.stem for p in folder.glob("*.json")])
+
+def token_set(s: str) -> set:
+    return set(re.findall(r"\w+", (s or "").lower()))
+
+def jaccard_set(a: set, b: set) -> float:
+    if not a and not b:
+        return 1.0
+    return len(a & b) / len(a | b) if (a or b) else 0.0
+
+def option_text_to_set(txt: str) -> set:
+    if not txt:
+        return set()
+    return set([x.strip() for x in str(txt).split(",") if x.strip()])
+
+def qtype_of(Q: str) -> str:
+    base = Q.split(".", 1)[0]
+    return QUESTION_TYPES.get(Q) or QUESTION_TYPES.get(base, "categorical")
+
+# ------------------------ Human parsing from survey.csv ------------------------
+
+def _normalize_multi_text(s: str) -> str:
+    parts = [x.strip() for x in re.split(r"[;,]", str(s)) if str(s).strip()]
+    parts = sorted(set(parts))
+    return ",".join(parts)
+
+def _extract_number(s: str):
+    if s is None or (isinstance(s, float) and np.isnan(s)): return None
+    m = re.search(r"\d+", str(s))
+    return int(m.group()) if m else None
+
+def _long_format_available(df: pd.DataFrame):
+    cols = set([c.lower() for c in df.columns])
+    return {"qid","persona","answer"}.issubset(cols)
+
+def _row_to_answer(val, qt):
+    if qt == "multiple":
+        return _normalize_multi_text(val)
+    elif qt == "likert":
+        num = _extract_number(val)
+        return str(num) if num is not None else None
+    elif qt == "open":
+        s = ("" if val is None else str(val)).strip()
+        return s if s else None
+    else:
+        s = ("" if val is None else str(val)).strip()
+        return s if s else None
+
+def _guess_persona_columns(df: pd.DataFrame):
+    pid_cols = {str(i): [] for i in range(1, 7)}
+    for col in df.columns:
+        s = str(col)
+        m = re.search(r"(?:person|expert|p(?:erson)?|resp|persona)[\s_:-]*([1-6])\b", s, flags=re.I)
+        if m:
+            pid_cols[m.group(1)].append(col)
+        else:
+            m2 = re.search(r"(?:^|[_\.\-])([1-6])$", s)
+            if m2:
+                pid_cols[m2.group(1)].append(col)
+    pid_cols = {k:v for k,v in pid_cols.items() if v}
+    return pid_cols
+
+def _wide_qid_columns(df: pd.DataFrame):
+    mapping = {}
+    for col in df.columns:
+        s = str(col)
+        m = re.search(r"(Q\d+(?:\.\d+)?)", s, flags=re.I)
+        if not m:
+            continue
+        qid = m.group(1).upper()
+        mp = re.search(r"(?:person|expert|p|pid|persona|resp)[\s_:\.-]*([1-6])", s, flags=re.I)
+        if not mp:
+            mp = re.search(r"[_\.\-]([1-6])$", s)
+        pid = mp.group(1) if mp else None
+        mapping[(qid, pid)] = col
+    return mapping
+
+def parse_human_from_survey(survey_csv: Path):
+    df = pd.read_csv(survey_csv)
+    df.columns = [str(c).strip() for c in df.columns]
+
+    human_cat = defaultdict(dict)
+    human_multi = defaultdict(dict)
+    human_lik = defaultdict(dict)
+    human_open = defaultdict(dict)
+
+    if _long_format_available(df):
+        cols = {c.lower(): c for c in df.columns}
+        Qcol = cols["qid"]; Pcol = cols["persona"]; Acol = cols["answer"]
+        for _, row in df.iterrows():
+            Q = str(row[Qcol]).strip().upper()
+            if not re.match(r"Q\d+(?:\.\d+)?", Q): continue
+            pid = str(row[Pcol]).strip()
+            m = re.search(r"([1-6])", pid); 
+            if not m: continue
+            pid = m.group(1)
+            qt = qtype_of(Q)
+            val = _row_to_answer(row[Acol], qt)
+            if val is None: continue
+            if qt == "multiple":
+                human_multi[Q][pid] = {"aggregated_text": val, "count": 1, "total_runs": 1}
+            elif qt == "likert":
+                human_lik[Q][pid] = {"aggregated_text": val, "count": 1, "total_runs": 1}
+            elif qt == "open":
+                human_open[Q][pid] = {"inputs_count": 1, "aggregated_text_gsa": val, "gsa_source": "human"}
+            else:
+                human_cat[Q][pid] = {"aggregated_text": val, "count": 1, "total_runs": 1}
+        return human_cat, human_multi, human_lik, human_open
+
+    qid_col = "QID" if "QID" in df.columns else next((c for c in df.columns if str(c).lower()=="qid"), None)
+    if qid_col:
+        pid_cols = _guess_persona_columns(df)
+        wide_map = _wide_qid_columns(df) if not pid_cols else {}
+        if pid_cols:
+            for _, row in df.iterrows():
+                Q = str(row[qid_col]).strip().upper()
+                if not re.match(r"Q\d+(?:\.\d+)?", Q): continue
+                qt = qtype_of(Q)
+                for pid, cols in pid_cols.items():
+                    val = None
+                    for col in cols:
+                        s = row.get(col, None)
+                        if s is not None and str(s).strip():
+                            val = s; break
+                    if val is None: continue
+                    ans = _row_to_answer(val, qt)
+                    if ans is None: continue
+                    if qt == "multiple":
+                        human_multi[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                    elif qt == "likert":
+                        human_lik[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                    elif qt == "open":
+                        human_open[Q][pid] = {"inputs_count": 1, "aggregated_text_gsa": ans, "gsa_source": "human"}
+                    else:
+                        human_cat[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+        elif wide_map:
+            for (Q, pid), col in wide_map.items():
+                if pid is None or not re.match(r"Q\d+(?:\.\d+)?", Q):
+                    continue
+                qt = qtype_of(Q)
+                for _, row in df.iterrows():
+                    val = row.get(col, None)
+                    if val is None or not str(val).strip(): continue
+                    ans = _row_to_answer(val, qt)
+                    if ans is None: continue
+                    if qt == "multiple":
+                        human_multi[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                    elif qt == "likert":
+                        human_lik[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                    elif qt == "open":
+                        human_open[Q][pid] = {"inputs_count": 1, "aggregated_text_gsa": ans, "gsa_source": "human"}
+                    else:
+                        human_cat[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+        return human_cat, human_multi, human_lik, human_open
+
+    wide_map = _wide_qid_columns(df)
+    if wide_map:
+        for (Q, pid), col in wide_map.items():
+            if pid is None or not re.match(r"Q\d+(?:\.\d+)?", Q):
+                continue
+            qt = qtype_of(Q)
+            for _, row in df.iterrows():
+                val = row.get(col, None)
+                if val is None or not str(val).strip(): continue
+                ans = _row_to_answer(val, qt)
+                if ans is None: continue
+                if qt == "multiple":
+                    human_multi[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                elif qt == "likert":
+                    human_lik[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+                elif qt == "open":
+                    human_open[Q][pid] = {"inputs_count": 1, "aggregated_text_gsa": ans, "gsa_source": "human"}
+                else:
+                    human_cat[Q][pid] = {"aggregated_text": ans, "count": 1, "total_runs": 1}
+        return human_cat, human_multi, human_lik, human_open
+
+    raise ValueError("survey.csv schema not recognized.")
+
+def write_human_aggregates(human_cat, human_multi, human_lik, human_open):
+    def ordered(d):
+        out = {}
+        def keyf(x): return tuple(map(int, x[1:].split("."))) if "." in x else (int(x[1:]),)
+        for Q in sorted(d.keys(), key=keyf):
+            out[Q] = {str(pid): d[Q][pid] for pid in sorted(d[Q].keys(), key=lambda s: int(s))}
+        return out
+    cat = ordered(human_cat); mul = ordered(human_multi); lik = ordered(human_lik); opn = ordered(human_open)
+    write_json(AGGREGATED_DIR / "categorical_plurality"         / "Human.json", cat)
+    write_json(AGGREGATED_DIR / "categorical_nd"                / "Human.json", cat)
+    write_json(AGGREGATED_DIR / "multiple_exactset"             / "Human.json", mul)
+    write_json(AGGREGATED_DIR / "multiple_peroption_majority"   / "Human.json", mul)
+    write_json(AGGREGATED_DIR / "multiple_bayes_peroption"      / "Human.json", mul)
+    write_json(AGGREGATED_DIR / "likert_median"                 / "Human.json", lik)
+    write_json(AGGREGATED_DIR / "open_gsa"                      / "Human.json", opn)
+
+# ------------------------ Reporting pieces ------------------------
+
+def save_csv(df: pd.DataFrame, name: str):
+    path = Path(REPORT_DIR) / name
+    path.parent.mkdir(parents=True, exist_ok=True
+    )
+    df.to_csv(path, index=False)
+    print(f"[csv] {path}")
+
+def aggregated_models(subdir: str) -> List[str]:
+    p = Path(AGGREGATED_DIR) / subdir
+    return sorted([x.stem for x in p.glob("*.json")])
+
+# ---------- 1) Intra-LLM consistency ----------
+def build_intra_llm_summary():
+    rows = []
+    metrics_files = list(Path(METRICS_RAW_DIR).glob("*.json"))
+    for mf in metrics_files:
+        model = mf.stem.replace("_raw_metrics", "")
+        data = load_json(mf)
+
+        cat_vals = []
+        mul_vals = []
+        lik_sd   = []
+        lik_p    = []
+        open_lex = []
+
+        for key, rec in data.items():
+            Q = key.split(".", 1)[0]
+            qt = qtype_of(Q)
+            if qt == "categorical":
+                v = rec.get("exact_match_agreement")
+                if isinstance(v, (int, float)): cat_vals.append(v)
+            elif qt == "multiple":
+                v = rec.get("hamming_similarity")
+                if isinstance(v, (int, float)): mul_vals.append(v)
+            elif qt == "likert":
+                sd = rec.get("std_dev")
+                if isinstance(sd, (int, float)): lik_sd.append(sd)
+                pval = rec.get("shapiro_p")
+                if isinstance(pval, (int, float)): lik_p.append(pval)
+            else:
+                v = rec.get("avg_lexical_jaccard")
+                if isinstance(v, (int, float)): open_lex.append(v)
+
+        rows.append({
+            "model": model,
+            "categorical_exact_match_mean": np.mean(cat_vals) if cat_vals else np.nan,
+            "multiple_hamming_mean": np.mean(mul_vals) if mul_vals else np.nan,
+            "likert_sd_mean": np.mean(lik_sd) if lik_sd else np.nan,
+            "likert_non_normal_share": float(np.mean([p < 0.05 for p in lik_p])) if lik_p else np.nan,
+            "open_lexical_jaccard_mean": np.mean(open_lex) if open_lex else np.nan,
+            "N_categorical": len(cat_vals),
+            "N_multiple": len(mul_vals),
+            "N_likert": len(lik_sd),
+            "N_open": len(open_lex),
+        })
+
+    if not rows:
+        print("[info] No metrics files found for intra-LLM summary.")
+        return
+
+    df = pd.DataFrame(rows).sort_values("model")
+    df["model"] = df["model"].map(pretty_model)
+    save_csv(df, "intra_llm_summary.csv")
+
+    # Figures
+    for col, ylabel, ylim in [
+        ("categorical_exact_match_mean", "Mean exact match (↑)", (0, 1)),
+        ("multiple_hamming_mean", "Mean Hamming similarity (↑)", (0, 1)),
+    ]:
+        d = df[["model", col]].dropna()
+        if d.empty:
+            continue
+        fig, ax = newfig("col", ratio=0.60)
+        ax.bar(d["model"], d[col])
+        prep_axes(ax, ylabel=ylabel)
+        if ylim: ax.set_ylim(*ylim)
+        ax.set_xticklabels(d["model"], rotation=45, ha="right")
+        save_fig(fig, f"intra_{col}_bar")
+
+# ---------- 2) Method sensitivity ----------
+def categorical_method_sensitivity():
+    rows = []
+    near_ties = []
+
+    models = sorted(set(aggregated_models("categorical_plurality")) & set(aggregated_models("categorical_nd")))
+    for model in models:
+        if model.lower() == "human":
+            continue
+        a = load_json(Path(AGGREGATED_DIR) / "categorical_plurality" / f"{model}.json")
+        b = load_json(Path(AGGREGATED_DIR) / "categorical_nd" / f"{model}.json")
+        agree = total = 0
+
+        dist_raw_path = Path(DIST_RAW_DIR) / f"{model}_dist.json"
+        dist_raw = load_json(dist_raw_path) if dist_raw_path.exists() else {}
+
+        for Q in sorted(a.keys(), key=lambda x: tuple(map(int, x[1:].split(".")))):
+            for pid in sorted(set(a.get(Q, {}).keys()) | set(b.get(Q, {}).keys()), key=int):
+                pa = (a.get(Q, {}).get(pid, {}).get("aggregated_text") or "").strip()
+                pb = (b.get(Q, {}).get(pid, {}).get("aggregated_text") or "").strip()
+                if pa == "" and pb == "":
+                    continue
+                total += 1
+                if pa == pb:
+                    agree += 1
+                else:
+                    ctr = dist_raw.get(Q, {}).get(pid, {})
+                    if ctr:
+                        cnts = sorted(ctr.values(), reverse=True)
+                        top = cnts[0] if cnts else 0
+                        sec = cnts[1] if len(cnts) > 1 else 0
+                        margin = top - sec
+                        near_ties.append({
+                            "model": pretty_model(model), "Q": Q, "pid": pid,
+                            "plurality": pa, "nd": pb,
+                            "top_count": top, "second_count": sec, "margin": margin
+                        })
+
+        rows.append({"model": pretty_model(model),
+                     "N_pairs": total,
+                     "agreement_rate": (agree / total) if total else np.nan})
+
+    if rows:
+        df = pd.DataFrame(rows).sort_values("agreement_rate", ascending=False)
+        save_csv(df, "categorical_method_agreement.csv")
+
+    if near_ties:
+        df_nt = pd.DataFrame(near_ties).sort_values(["margin", "model"]).head(50)
+        save_csv(df_nt, "categorical_near_tie_cases_top50.csv")
+
+def multiple_method_sensitivity():
+    variants = {
+        "exact": "multiple_exactset",
+        "peroption": "multiple_peroption_majority",
+        "bayes": "multiple_bayes_peroption",
+    }
+    models = set()
+    for v in variants.values():
+        models |= set(aggregated_models(v))
+    models = sorted([m for m in models if m.lower() != "human"])
+
+    rows = []
+    for model in models:
+        A = {}
+        for tag, sub in variants.items():
+            p = Path(AGGREGATED_DIR) / sub / f"{model}.json"
+            if p.exists():
+                A[tag] = load_json(p)
+        if len(A) < 2:
+            continue
+
+        all_Q = set()
+        for d in A.values():
+            all_Q |= set(d.keys())
+        J_ep, J_pb, J_eb = [], [], []
+        size_exact, size_per, size_bayes = [], [], []
+
+        for Q in sorted(all_Q, key=lambda x: tuple(map(int, x[1:].split(".")))):
+            if qtype_of(Q) != "multiple":
+                continue
+            personas = set()
+            for d in A.values():
+                personas |= set(d.get(Q, {}).keys())
+
+            for pid in personas:
+                S = {}
+                for tag, d in A.items():
+                    txt = (d.get(Q, {}).get(pid, {}).get("aggregated_text") or "").strip()
+                    S[tag] = option_text_to_set(txt)
+
+                if "exact" in S and "peroption" in S:
+                    J_ep.append(jaccard_set(S["exact"], S["peroption"]))
+                if "peroption" in S and "bayes" in S:
+                    J_pb.append(jaccard_set(S["peroption"], S["bayes"]))
+                if "exact" in S and "bayes" in S:
+                    J_eb.append(jaccard_set(S["exact"], S["bayes"]))
+
+                if "exact" in S:
+                    size_exact.append(len(S["exact"]))
+                if "peroption" in S:
+                    size_per.append(len(S["peroption"]))
+                if "bayes" in S:
+                    size_bayes.append(len(S["bayes"]))
+
+        rows.append({
+            "model": pretty_model(model),
+            "J_exact_peroption_mean": np.mean(J_ep) if J_ep else np.nan,
+            "J_peroption_bayes_mean": np.mean(J_pb) if J_pb else np.nan,
+            "J_exact_bayes_mean": np.mean(J_eb) if J_eb else np.nan,
+            "avg_set_size_exact": np.mean(size_exact) if size_exact else np.nan,
+            "avg_set_size_peroption": np.mean(size_per) if size_per else np.nan,
+            "avg_set_size_bayes": np.mean(size_bayes) if size_bayes else np.nan,
+        })
+
+    if not rows:
+        print("[info] No multi-method comparisons available.")
+        return
+
+    df = pd.DataFrame(rows).sort_values("model")
+    save_csv(df, "multiple_method_cross_jaccard_and_sizes.csv")
+
+    # bar: average set sizes
+    d = df[["model","avg_set_size_exact","avg_set_size_peroption","avg_set_size_bayes"]].dropna(how="all")
+    if not d.empty:
+        fig, ax = newfig("col", ratio=0.60)
+        width = 0.25
+        x = np.arange(len(d))
+        ax.bar(x - width, d["avg_set_size_exact"], width, label="Exact set")
+        ax.bar(x,          d["avg_set_size_peroption"], width, label="Per-option")
+        ax.bar(x + width,  d["avg_set_size_bayes"], width, label="Bayesian")
+        ax.set_xticks(x)
+        ax.set_xticklabels(d["model"], rotation=45, ha="right")
+        prep_axes(ax, ylabel="Average")
+        ax.legend(frameon=False)
+        save_fig(fig, "multiple_avg_set_sizes")
+
+# ---------- 3) Inter-LLM heatmaps ----------
+def _pairwise_matrix(models, score_fn):
+    if not models:
+        return pd.DataFrame()
+    M = pd.DataFrame(index=models, columns=models, dtype=float)
+    for i, m1 in enumerate(models):
+        for j, m2 in enumerate(models):
+            if i == j:
+                M.loc[m1, m2] = 1.0
+            elif pd.isna(M.loc[m1, m2]):
+                val = score_fn(m1, m2)
+                M.loc[m1, m2] = val
+                M.loc[m2, m1] = val
+    return M
+
+def _clean_matrix_labels(M: pd.DataFrame) -> pd.DataFrame:
+    if M.empty:
+        return M
+    M.index = [pretty_model(x) for x in M.index]
+    M.columns = [pretty_model(x) for x in M.columns]
+    M = M.groupby(M.index).mean()
+    M = M.T.groupby(M.columns).mean().T
+    return M
+
+def heatmap(m: pd.DataFrame, fname: str,
+            vmin=0.0, vmax=1.0, cmap="viridis", better="higher"):
+    if m.empty:
+        print(f"[warn] Heatmap '{fname}' skipped (empty matrix).")
+        return
+    fig, ax = newfig("full", ratio=0.40)
+    im = ax.imshow(m.values.astype(float), vmin=vmin, vmax=vmax, cmap=cmap, aspect="auto")
+    ax.set_xticks(range(len(m.columns))); ax.set_xticklabels(m.columns, rotation=45, ha="right")
+    ax.set_yticks(range(len(m.index)));   ax.set_yticklabels(m.index)
+    cbar = plt.colorbar(im, ax=ax)
+    cbar.outline.set_linewidth(0.5)
+    for i in range(m.shape[0]):
+        for j in range(m.shape[1]):
+            val = m.values[i, j]
+            s = "–" if pd.isna(val) else f"{val:.2f}"
+            ax.text(j, i, s, ha="center", va="center",
+                    color=("white" if isinstance(val, (int, float)) and not np.isnan(val) and
+                                     ((better=="higher" and val>0.6) or (better=="lower" and val<0.4))
+                           else "black"),
+                    fontsize=8)
+    prep_axes(ax)
+    save_fig(fig, fname)
+
+def inter_llm_heatmaps():
+    # Categorical (ND)
+    sub = "categorical_nd"
+    models = [m for m in aggregated_models(sub) if m.lower() != "human"]
+    A = {m: load_json(Path(AGGREGATED_DIR)/sub/f"{m}.json") for m in models}
+
+    def _norm_label(x: str) -> str:
+        t = re.sub(r"\s+", " ", (x or "").strip().lower())
+        alias = {"y":"yes","true":"yes","1":"yes",
+                 "n":"no","false":"no","0":"no",
+                 "i'd rather not say":"unspecified","id rather not say":"unspecified",
+                 "unknown":"unspecified","i dont know":"unspecified","i don't know":"unspecified"}
+        return alias.get(t, t)
+
+    def score_cat(m1, m2):
+        a, b = A[m1], A[m2]
+        n = agree = 0
+        for Q in (set(a.keys()) & set(b.keys())):
+            if qtype_of(Q) != "categorical":
+                continue
+            pa, pb = a[Q], b[Q]
+            for pid in (set(pa.keys()) & set(pb.keys())):
+                x = (pa[pid].get("aggregated_text") or "").strip()
+                y = (pb[pid].get("aggregated_text") or "").strip()
+                if not x or not y:
+                    continue
+                n += 1
+                if _norm_label(x) == _norm_label(y):
+                    agree += 1
+        return (agree / n) if n else np.nan
+
+    if models:
+        M = _pairwise_matrix(models, score_cat)
+        M = _clean_matrix_labels(M)
+        save_csv(M.reset_index().rename(columns={"index":"model"}), "inter_llm_categorical_matrix.csv")
+        heatmap(M, "heatmap_inter_llm_categorical", vmin=0, vmax=1, better="higher")
+
+    # Multiple (per-option Jaccard)
+    sub = "multiple_peroption_majority"
+    models = [m for m in aggregated_models(sub) if m.lower() != "human"]
+    A = {m: load_json(Path(AGGREGATED_DIR)/sub/f"{m}.json") for m in models}
+
+    def score_multi(m1, m2):
+        a, b = A[m1], A[m2]
+        vals = []
+        for Q in (set(a.keys()) & set(b.keys())):
+            if qtype_of(Q) != "multiple": 
+                continue
+            pa, pb = a.get(Q, {}), b.get(Q, {})
+            for pid in (set(pa.keys()) & set(pb.keys())):
+                s1 = option_text_to_set(pa.get(pid, {}).get("aggregated_text", ""))
+                s2 = option_text_to_set(pb.get(pid, {}).get("aggregated_text", ""))
+                if not s1 or not s2:
+                    continue
+                vals.append(jaccard_set(s1, s2))
+        return np.mean(vals) if vals else np.nan
+
+    if models:
+        M = _pairwise_matrix(models, score_multi)
+        M = _clean_matrix_labels(M)
+        save_csv(M.reset_index().rename(columns={"index":"model"}), "inter_llm_multiple_matrix.csv")
+        heatmap(M, "heatmap_inter_llm_multiple", vmin=0, vmax=1, better="higher")
+
+    # Likert (abs diff of medians; lower better)
+    sub = "likert_median"
+    models = [m for m in aggregated_models(sub) if m.lower() != "human"]
+    A = {m: load_json(Path(AGGREGATED_DIR)/sub/f"{m}.json") for m in models}
+
+    def score_likert(m1, m2):
+        a, b = A[m1], A[m2]
+        diffs = []
+        for Q in (set(a.keys()) & set(b.keys())):
+            if qtype_of(Q) != "likert":
+                continue
+            pa, pb = a.get(Q, {}), b.get(Q, {})
+            for pid in (set(pa.keys()) & set(pb.keys())):
+                x = pa.get(pid, {}).get("aggregated_text")
+                y = pb.get(pid, {}).get("aggregated_text")
+                if x is None or y is None:
+                    continue
+                try:
+                    diffs.append(abs(float(x) - float(y)))
+                except Exception:
+                    pass
+        return np.mean(diffs) if diffs else np.nan
+
+    if models:
+        M = _pairwise_matrix(models, score_likert)
+        M = _clean_matrix_labels(M)
+        vmax = max(1.0, float(np.nanmax(M.values))) if M.size else 1.0
+        save_csv(M.reset_index().rename(columns={"index":"model"}), "inter_llm_likert_absdiff_matrix.csv")
+        heatmap(M, "heatmap_inter_llm_likert", vmin=0, vmax=vmax, cmap="magma", better="lower")
+
+    # Open (token-set Jaccard on GSA syntheses)
+    sub = "open_gsa"
+    models = [m for m in list_models_in_folder(Path(AGGREGATED_DIR)/sub) if m.lower() != "human"]
+    A = {m: load_json(Path(AGGREGATED_DIR)/sub/f"{m}.json") for m in models}
+
+    def score_open(m1, m2):
+        a, b = A[m1], A[m2]
+        vals = []
+        for Q in (set(a.keys()) & set(b.keys())):
+            if qtype_of(Q) != "open":
+                continue
+            pa, pb = a.get(Q, {}), b.get(Q, {})
+            for pid in (set(pa.keys()) & set(pb.keys())):
+                t1 = pa.get(pid, {}).get("aggregated_text_gsa")
+                t2 = pb.get(pid, {}).get("aggregated_text_gsa")
+                if not t1 or not t2:
+                    continue
+                vals.append(jaccard_set(token_set(t1), token_set(t2)))
+        return np.mean(vals) if vals else np.nan
+
+    if models:
+        M = _pairwise_matrix(models, score_open)
+        M = _clean_matrix_labels(M)
+        save_csv(M.reset_index().rename(columns={"index":"model"}), "inter_llm_open_matrix.csv")
+        heatmap(M, "heatmap_inter_llm_open", vmin=0, vmax=1, better="higher")
+
+# ---------- 4) LLM–human alignment ----------
+def llm_human_alignment():
+    rows = []
+
+    multi_candidates = ["multiple_peroption_majority", "multiple_exactset", "multiple_bayes_peroption"]
+    chosen_multi = None
+    for sub in multi_candidates:
+        if Path(AGGREGATED_DIR, sub, "Human.json").exists():
+            chosen_multi = sub
+            break
+
+    sources = [
+        ("categorical_nd", "categorical", "exact_match"),
+        (chosen_multi, "multiple", "jaccard") if chosen_multi else None,
+        ("likert_median", "likert", "absdiff"),
+        ("open_gsa", "open", "jaccard_text"),
+    ]
+    sources = [s for s in sources if s is not None]
+
+    for subdir, typ, metric in sources:
+        human_path = Path(AGGREGATED_DIR)/subdir/"Human.json"
+        if not human_path.exists():
+            print(f"[warn] No Human.json for {subdir} — skipping.")
+            continue
+        H = load_json(human_path)
+
+        models = [m for m in aggregated_models(subdir) if m.lower() != "human"]
+        for model in models:
+            A = load_json(Path(AGGREGATED_DIR)/subdir/f"{model}.json")
+            vals = []
+            Qs = set(H.keys()) & set(A.keys())
+            for Q in Qs:
+                if qtype_of(Q) != typ: 
+                    continue
+                pids = set(H[Q].keys()) & set(A[Q].keys())
+                for pid in pids:
+                    if typ == "categorical":
+                        hx = (H[Q][pid].get("aggregated_text") or "").strip()
+                        ax = (A[Q][pid].get("aggregated_text") or "").strip()
+                        if not hx or not ax: 
+                            continue
+                        vals.append(1.0 if hx.lower()==ax.lower() else 0.0)
+
+                    elif typ == "multiple":
+                        hs = option_text_to_set(H[Q][pid].get("aggregated_text"))
+                        as_ = option_text_to_set(A[Q][pid].get("aggregated_text"))
+                        if not hs or not as_:
+                            continue
+                        vals.append(jaccard_set(hs, as_))
+
+                    elif typ == "likert":
+                        hx = H[Q][pid].get("aggregated_text")
+                        ax = A[Q][pid].get("aggregated_text")
+                        if hx is None or ax is None:
+                            continue
+                        try:
+                            vals.append(abs(float(hx) - float(ax)))
+                        except Exception:
+                            continue
+
+                    else:  # open
+                        ht = H[Q][pid].get("aggregated_text_gsa")
+                        at = A[Q][pid].get("aggregated_text_gsa")
+                        if not ht or not at:
+                            continue
+                        vals.append(jaccard_set(token_set(ht), token_set(at)))
+
+            if vals:
+                rows.append({
+                    "type": typ,
+                    "subdir": subdir,
+                    "model": pretty_model(model),
+                    "alignment_metric": metric,
+                    "value_mean": float(np.mean(vals)),
+                    "value_median": float(np.median(vals)),
+                    "N_pairs": len(vals)
+                })
+
+    if not rows:
+        print("[info] No LLM–human pairs found.")
+        return
+
+    df = pd.DataFrame(rows)
+    save_csv(df, "llm_human_alignment_by_type.csv")
+
+    # Plot per type
+    for typ in df["type"].unique():
+        df_t = df[df["type"] == typ].copy()
+        df_t = df_t[np.isfinite(df_t["value_mean"])]
+        if df_t.empty:
+            continue
+        df_t = df_t.sort_values("value_mean", ascending=(typ=="likert"))
+        fig, ax = newfig("col", ratio=0.60)
+        ax.bar(df_t["model"], df_t["value_mean"])
+        if typ in ("categorical", "multiple", "open"):
+            ax.set_ylim(0, 1)
+            prep_axes(ax, ylabel="Agreement (↑)")
+        else:
+            prep_axes(ax, ylabel="Mean |Δ| median (↓)")
+        ax.set_xticklabels(df_t["model"], rotation=45, ha="right")
+        save_fig(fig, f"llm_human_alignment_{typ}")
+
+# ---------- 5) Open-ended GSA availability ----------
+def open_gsa_availability():
+    rows = []
+    models = [m for m in list_models_in_folder(Path(AGGREGATED_DIR)/"open_gsa") if m.lower() != "human"]
+    for model in models:
+        data = load_json(Path(AGGREGATED_DIR)/"open_gsa"/f"{model}.json")
+        sources = Counter()
+        inputs = []
+        for Q, per in data.items():
+            if qtype_of(Q) != "open": 
+                continue
+            for pid, rec in per.items():
+                src = rec.get("gsa_source") or "unavailable"
+                sources[src] += 1
+                ic = rec.get("inputs_count")
+                if isinstance(ic, int):
+                    inputs.append(ic)
+        total = sum(sources.values()) or 1
+        rows.append({
+            "model": pretty_model(model),
+            "share_api": sources.get("api", 0)/total,
+            "share_module": sources.get("module", 0)/total,
+            "share_openai": sources.get("openai", 0)/total,
+            "share_unavailable": sources.get("unavailable", 0)/total,
+            "avg_inputs_count": float(np.mean(inputs)) if inputs else np.nan,
+            "N_entries": total
+        })
+    if not rows:
+        print("[info] No open_gsa files found; skipping GSA availability.")
+        return
+    df = pd.DataFrame(rows).sort_values("model")
+    save_csv(df, "open_gsa_availability.csv")
+
+    fig, ax = newfig("col", ratio=0.60)
+    x = np.arange(len(df))
+    bottom = np.zeros(len(df))
+    for lab in ["share_api", "share_module", "share_openai", "share_unavailable"]:
+        ax.bar(x, df[lab].values, bottom=bottom, label=lab.replace("share_", ""))
+        bottom += df[lab].values
+    ax.set_xticks(x); ax.set_xticklabels(df["model"], rotation=45, ha="right")
+    ax.set_ylim(0,1)
+    prep_axes(ax, ylabel="Proportion of syntheses")
+    ax.legend(frameon=False, ncols=4, bbox_to_anchor=(1.0, 1.15))
+    save_fig(fig, "open_gsa_sources_stacked")
+
+# ---------- Diagnostics ----------
+def coverage_summary():
+    rows = []
+    for subdir, typ, field in [
+        ("categorical_nd", "categorical", "aggregated_text"),
+        ("multiple_peroption_majority", "multiple", "aggregated_text"),
+        ("likert_median", "likert", "aggregated_text"),
+        ("open_gsa", "open", "aggregated_text_gsa"),
+    ]:
+        p = Path(AGGREGATED_DIR) / subdir
+        if not p.exists(): 
+            continue
+        for js in p.glob("*.json"):
+            model = js.stem
+            if model.lower() == "human": 
+                continue
+            data = load_json(js)
+            total = have = 0
+            for Q, per in data.items():
+                if qtype_of(Q) != typ: 
+                    continue
+                for pid, rec in per.items():
+                    total += 1
+                    v = rec.get(field)
+                    v = (v or "").strip() if isinstance(v, str) else v
+                    if v:
+                        have += 1
+            rows.append({"type": typ, "subdir": subdir, "model": pretty_model(model),
+                         "non_empty": have, "total": total,
+                         "coverage": have/total if total else np.nan})
+    if rows:
+        df = pd.DataFrame(rows).sort_values(["type","coverage","model"], ascending=[True, False, True])
+        save_csv(df, "coverage_by_model_type.csv")
+
+def alignment_debug():
+    rows = []
+    checks = [
+        ("categorical_nd", "categorical", "aggregated_text"),
+        ("multiple_peroption_majority", "multiple", "aggregated_text")_
